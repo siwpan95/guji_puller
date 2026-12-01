@@ -58,6 +58,26 @@
       "enabled": false,
       "requires_proxy": true,
       "note": "zh.wikisource.org 实测被网络阻断；配置标准代理环境变量（HTTPS_PROXY）后手工启用。串行抓取、明确 UA，遵守 WMF API 使用指引。"
+    },
+    {
+      "id": "hlm-xg",
+      "title": "紅樓夢",
+      "source": "noveldown",
+      "ref": "https://www.xuges.com/gdwx/hlm/index.htm",
+      "license": "public-domain-claim",
+      "lang": "zh-hans",
+      "enabled": true,
+      "note": "虚阁网（noveldown 引擎桥接，120 回全本）。需 noveldown 依赖：pip install -r noveldown/requirements.txt。"
+    },
+    {
+      "id": "twxs-zd",
+      "title": "唐文續拾",
+      "source": "noveldown",
+      "ref": "https://gj.zdic.net/jibu/1252/",
+      "license": "public-domain-claim",
+      "lang": "zh-hant",
+      "enabled": true,
+      "note": "汉典古籍·集部（noveldown 引擎桥接）。依赖同上。"
     }
   ]
 }

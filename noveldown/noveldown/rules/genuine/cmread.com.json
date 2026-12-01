@@ -1,0 +1,16 @@
+{
+  "id": "cmread.com",
+  "name": "咪咕阅读 / 咪咕悦看（仅支持移动端，PC 端无阅读入口 → 不做）",
+  "pool": "正版",
+  "enabled": false,
+  "free_only": true,
+  "predecode": false,
+  "requires_js": true,
+  "fetch_mode": "browser",
+  "demo_url": "https://wap.cmread.com/nap/1104525688/index.htm",
+  "disabled_reason": "【根因（全哥实测更正，比我原先的猜测准确）：**仅支持移动端 —— PC 端根本没有提供阅读**】\n（2026-09-21 实测，P1 正版站扩展）\n\n⚠⚠ **不是「需要登录态」**（那是我根据 bundle 里的 `isLogin` 做的推测，只是**次要线索**）。\n真正的原因是：**试读要扫码**（用手机 App 看），**PC 端压根不提供阅读能力**。\n这一条恰好解释了本轮观察到的**全部**现象：\n  · `wap.` / `n.` 都是**移动端页面** → PC 浏览器打开只有壳；\n  · 阅读页在 PC 上 **0 条 XHR** → 因为 PC 端**不给你阅读**（不是参数不对）；\n  · `www.migu.cn/read.html` 302 → `www.cmread.com/wenxuenew/`（也是壳）；\n  · 书籍页 DOM 只有第一章标题（那是**预览**，不是目录）。\n\n## 已确认的成果（都有实测，将来可复用）\n\n| 项 | 内容 |\n|---|---|\n| 入口 | `wap.cmread.com` / `n.cmread.com`（前身「咪咕阅读」，现「咪咕悦看」）；⚠ `migu.cn` 根域是公司门户页 |\n| 书籍页 | `/nap/{bookId}/index.htm` ✓ 200，渲染后 1.2MB |\n| API 基址 | `/nap/{f\\|a}/ms.<服务>.<Service>/<方法>.json` ✓ |\n| 列表接口 | `/r/f/ms.external.externalService/getBIDataFor78.json` → `bookList[].bookDetailUrl` ✓ |\n| ⭐ **付费判据** | `GET /nap/f/ms.content.ContentService/getLockStatus.json?bid={bid}&chapterids={cid}` → `data.lockStatus`（`nolock`/`lock`）。**实测 200 成功** ✓ |\n| 阅读页 | `/r/p/miguread.jsp` —— **纯 SPA 壳**（61365 字符 / **仅 161 汉字**） |\n| 章节 ID | 10 位数字（如 `1104525964`）✓ |\n\n## 已排除的路径（三轮逆向）\n\n① 书籍页真浏览器监听：**15 个接口**全是营销/评论/角标/黑名单，**无目录接口**；\n② 书籍页渲染后 DOM：1.2MB / 7135 汉字，**章节名只命中 1 个**；\n③ 阅读页监听：**0 条 XHR**（PC 端不提供阅读 → 已由全哥的信息解释）；\n④ bundle 提取（547KB）：`/nap/f/ms.content.ContentService/` 下只有 3 个端点，\n   猜的 `getCommonToReadPage.json?bid=` → 「图书ID不存在」（参数名不对）；\n⑤ PC 版：`migu.cn/read.html` 与 `n.cmread.com` **都是壳**。\n\n## 结论与触发条件\n\n**不做**。理由从「接口没找到」升级为「**PC 端不提供阅读入口**」——\n本项目定位是 **PC 端 HTTP / 浏览器抓取**，**不具备移动端 App 能力**，\n也**不做绕过「仅限移动端」限制**的事（那既超能力边界，也不合本项目「用站点自身方式免费阅读」的口径）。\n\n**将来若重试**：需先确认该平台**开放了移动端以外的阅读路径**（网页版改版 / 官方 API 授权）；\n否则不在本项目的能力与合规边界内。\n\n⚠ 法律：正版平台，只涉及其**免费/试读章节**。",
+  "match": [
+    "cmread.com",
+    "migu.cn"
+  ]
+}

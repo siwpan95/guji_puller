@@ -35,10 +35,17 @@
 | 殆知阁 daizhige-org | GitHub contents/blobs API | 公有领域主张，无明示许可，仅存档不重分发 | 周易 / 论语 / 孟子（简体） |
 | Kanripo 漢籍リポジトリ | git clone --depth 1 | **CC BY-SA 4.0** | 史記 130 篇 / 周易（文渊阁本，繁体） |
 | 中文维基文库 | MediaWiki API（需代理，默认禁用） | CC BY-SA 3.0 | 待启用 |
+| **noveldown 引擎**（原 novel-down 并入） | 子进程桥接：虚阁网 / 汉典古籍 | MIT（原作 siwpan） | 紅樓夢（虚阁网 121 章）/ 唐文續拾（汉典 16 卷） |
 
 ```bash
 python kanseki/pull.py list|pull|verify   # 列书目 / 拉取 / 对账
 ```
+
+**noveldown 子系统**（`noveldown/`）：原 novel-down 网文爬虫引擎整树并入
+（dev-toolkit `archive/novel-down` @20ed66dd，原仓 siwpan/novel-down 退役归档）。
+161 条站点规则含文库型古籍站（虚阁网 = 胡适日记同源站、汉典古籍经史子集），
+字体反爬解码 / 六层免费拦截 / 断点续爬能力随引擎收入。依赖独立
+（`pip install -r noveldown/requirements.txt`），GUI 与打包已裁剪，不影响主线零依赖。
 
 ## 目录结构
 
@@ -54,8 +61,9 @@ guji_puller/
 ├── kanseki/                    ← 古籍拉取子系统（manifest 选书制）
 │   ├── manifest.json           ← 书目清单
 │   ├── pull.py / verify.py     ← 统一 CLI 与对账
-│   ├── sources/                ← daizhige / kanripo / wikisource 适配器
+│   ├── sources/                ← daizhige / kanripo / wikisource / noveldown 适配器
 │   └── library/                ← 落地（一书一目录，进 git）
+├── noveldown/                  ← 原 novel-down 引擎（规则驱动拉取，161 站点规则）
 └── pdf/                        ← 影印本与 OCR 脚本（gitignore）
 ```
 

@@ -76,11 +76,11 @@ def verify_book(book_dir: Path) -> tuple[list[str], list[str]]:
     bid = book_dir.name
     idx_f = book_dir / "index.json"
     if not idx_f.is_file():
-        return [f"{bid}: 缺 index.json"]
+        return [f"{bid}: 缺 index.json"], []
     try:
         idx = json.loads(idx_f.read_text(encoding="utf-8"))
     except Exception as e:  # noqa: BLE001
-        return [f"{bid}: index.json 解析失败 {e}"]
+        return [f"{bid}: index.json 解析失败 {e}"], []
 
     entries = idx.get("entries", [])
     md_dir = book_dir / "markdown"

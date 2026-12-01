@@ -10,7 +10,8 @@
 | **殆知阁** `daizhige-org/daizhigev20`（data 分支） | GitHub contents/blobs API（raw.githubusercontent 被阻断，api.github.com 可达；全树 sha 缓存 `.cache/daizhige_tree.json`） | 原文公有领域主张；**数据集本体无明示开源许可** | 按书拉取、本地存档，**不重分发** |
 | **Kanripo 漢籍リポジトリ** `github.com/kanripo`（一书一仓，KR 号） | git clone --depth 1（git https 直连实测可达） | **CC BY-SA 4.0**（明示） | 按书拉取；重分发需署名 + 同方式共享 |
 | **中文维基文库** `zh.wikisource.org` | MediaWiki Action API（extracts 纯文本）；**实测被网络阻断**，需标准代理环境变量（`HTTPS_PROXY`），manifest 标 `requires_proxy` 默认禁用 | CC BY-SA 3.0（部分页公有领域） | 单页提取；重分发需署名 + 同方式共享 |
-| ctext.org CTP API | 未接入。条款禁止系统性复制/再分发，仅适合检索引用级集成 | 条款受限 | 本期不做，仅备忘 |
+| **noveldown 引擎**（原 novel-down，dev-toolkit `archive/novel-down` @20ed66dd 并入） | 子进程桥接 `python -m noveldown.cli`；站点规则 161 条，文库型古籍站：**虚阁网**（xuges.com，胡适日记同源站）、**汉典古籍**（经史子集四部） | **MIT**（全哥 siwpan 原作） | 引擎整树收进 `../noveldown/`；依赖独立（requests/bs4/soupsieve），不进 kanseki 零依赖主线 |
+| ctext.org CTP API | 未接入。noveldown 规则库有 Cloudflare Turnstile 拦截实测存根（`noveldown/noveldown/rules/genuine/ctext.org.json`）；API 线条款禁止系统性复制/再分发 | 条款受限 | 仅备忘 |
 
 明确不做：书格 / 国图中华古籍资源库（影印影像无全文，与仓内 OCR 管线重复）、
 古诗文网（无 API、防爬严）、国学大师（与殆知阁同文本源且非首选版本）。
@@ -36,9 +37,15 @@ kanseki/
 ├── sources/
 │   ├── daizhige.py      contents/blobs API + 全树 sha 缓存 + frontmatter/缩进卷拆分
 │   ├── kanripo.py       git clone + org-mode(mandoku) 解析（*** 篇题为条目）
-│   └── wikisource.py    extracts API，串行 ≥1s、明确 UA（WMF 合规）
+│   ├── wikisource.py    extracts API，串行 ≥1s、明确 UA（WMF 合规）
+│   └── noveldown.py     原引擎桥接（子进程 fetch --formats txt → 章拆条）
 └── library/<id>/        落地（进 git）：index.json + markdown/ + 全集.md/.txt + 来源许可.md
 ```
+
+noveldown 子系统（`../noveldown/`）：原 novel-down 引擎整树（engine/parser/rules/freeguard/
+fontdecode 字体反爬/ratelimit 断点续爬等），161 条站点规则中古籍可用线 = 虚阁网（GB2312/UTF-8
+分区混合，规则按响应头解码）+ 汉典古籍（`div.article-body`，cid 单调递增即书序）；
+ctext.org 为 Turnstile 存根记录了完整实测调研（先秦至清全文库，与 kanseki CTP API 线互补）。
 
 ## 已知限制
 

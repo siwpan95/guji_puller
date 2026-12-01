@@ -31,11 +31,13 @@ sys.path.insert(0, str(HERE))
 from sources import daizhige as src_daizhige      # noqa: E402
 from sources import kanripo as src_kanripo        # noqa: E402
 from sources import wikisource as src_wikisource  # noqa: E402
+from sources import noveldown as src_noveldown    # noqa: E402
 
 SOURCES = {
     "daizhige": src_daizhige,
     "kanripo": src_kanripo,
     "wikisource": src_wikisource,
+    "noveldown": src_noveldown,
 }
 
 LICENSE_LINES = {
