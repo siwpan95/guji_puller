@@ -1,0 +1,427 @@
+{
+ "book": {
+  "id": "zhouyi-kr",
+  "title": "周易（文淵閣四庫全書本）",
+  "source": "kanripo",
+  "ref": "KR1a0001",
+  "license": "CC-BY-SA-4.0",
+  "lang": "zh-hant"
+ },
+ "pulled_at": "2026-12-01 18:25:50",
+ "entries": [
+  {
+   "seq": 1,
+   "title": "《乾第一》",
+   "path": "markdown/0001_《乾第一》.md",
+   "chars": 1915
+  },
+  {
+   "seq": 2,
+   "title": "《坤第二》",
+   "path": "markdown/0002_《坤第二》.md",
+   "chars": 1094
+  },
+  {
+   "seq": 3,
+   "title": "《屯第三》",
+   "path": "markdown/0003_《屯第三》.md",
+   "chars": 484
+  },
+  {
+   "seq": 4,
+   "title": "《蒙第四》",
+   "path": "markdown/0004_《蒙第四》.md",
+   "chars": 496
+  },
+  {
+   "seq": 5,
+   "title": "《需第五》",
+   "path": "markdown/0005_《需第五》.md",
+   "chars": 491
+  },
+  {
+   "seq": 6,
+   "title": "《訟第六》",
+   "path": "markdown/0006_《訟第六》.md",
+   "chars": 505
+  },
+  {
+   "seq": 7,
+   "title": "《師第七》",
+   "path": "markdown/0007_《師第七》.md",
+   "chars": 466
+  },
+  {
+   "seq": 8,
+   "title": "《比第八》",
+   "path": "markdown/0008_《比第八》.md",
+   "chars": 494
+  },
+  {
+   "seq": 9,
+   "title": "《小畜第九》",
+   "path": "markdown/0009_《小畜第九》.md",
+   "chars": 445
+  },
+  {
+   "seq": 10,
+   "title": "《履第十》",
+   "path": "markdown/0010_《履第十》.md",
+   "chars": 458
+  },
+  {
+   "seq": 11,
+   "title": "《泰第十一》",
+   "path": "markdown/0011_《泰第十一》.md",
+   "chars": 495
+  },
+  {
+   "seq": 12,
+   "title": "《否第十二》",
+   "path": "markdown/0012_《否第十二》.md",
+   "chars": 442
+  },
+  {
+   "seq": 13,
+   "title": "《同人第十三》",
+   "path": "markdown/0013_《同人第十三》.md",
+   "chars": 496
+  },
+  {
+   "seq": 14,
+   "title": "《大有第十四》",
+   "path": "markdown/0014_《大有第十四》.md",
+   "chars": 416
+  },
+  {
+   "seq": 15,
+   "title": "《謙第十五》",
+   "path": "markdown/0015_《謙第十五》.md",
+   "chars": 451
+  },
+  {
+   "seq": 16,
+   "title": "《豫第十六》",
+   "path": "markdown/0016_《豫第十六》.md",
+   "chars": 457
+  },
+  {
+   "seq": 17,
+   "title": "《隨第十七》",
+   "path": "markdown/0017_《隨第十七》.md",
+   "chars": 446
+  },
+  {
+   "seq": 18,
+   "title": "《蠱第十八》（",
+   "path": "markdown/0018_《蠱第十八》（.md",
+   "chars": 441
+  },
+  {
+   "seq": 19,
+   "title": "《臨第十九》",
+   "path": "markdown/0019_《臨第十九》.md",
+   "chars": 410
+  },
+  {
+   "seq": 20,
+   "title": "《觀第二十》",
+   "path": "markdown/0020_《觀第二十》.md",
+   "chars": 394
+  },
+  {
+   "seq": 21,
+   "title": "《噬嗑第二十一》",
+   "path": "markdown/0021_《噬嗑第二十一》.md",
+   "chars": 380
+  },
+  {
+   "seq": 22,
+   "title": "《賁第二十二》",
+   "path": "markdown/0022_《賁第二十二》.md",
+   "chars": 441
+  },
+  {
+   "seq": 23,
+   "title": "《剝第二十三》",
+   "path": "markdown/0023_《剝第二十三》.md",
+   "chars": 381
+  },
+  {
+   "seq": 24,
+   "title": "《復第二十四》",
+   "path": "markdown/0024_《復第二十四》.md",
+   "chars": 490
+  },
+  {
+   "seq": 25,
+   "title": "《无妄第二十五》",
+   "path": "markdown/0025_《无妄第二十五》.md",
+   "chars": 458
+  },
+  {
+   "seq": 26,
+   "title": "《大畜第二十六》",
+   "path": "markdown/0026_《大畜第二十六》.md",
+   "chars": 393
+  },
+  {
+   "seq": 27,
+   "title": "《頤第二十七》",
+   "path": "markdown/0027_《頤第二十七》.md",
+   "chars": 453
+  },
+  {
+   "seq": 28,
+   "title": "《大過第二十八》",
+   "path": "markdown/0028_《大過第二十八》.md",
+   "chars": 445
+  },
+  {
+   "seq": 29,
+   "title": "《習坎第二十九》（",
+   "path": "markdown/0029_《習坎第二十九》（.md",
+   "chars": 486
+  },
+  {
+   "seq": 30,
+   "title": "《離第三十》",
+   "path": "markdown/0030_《離第三十》.md",
+   "chars": 439
+  },
+  {
+   "seq": 31,
+   "title": "《咸第三十一》",
+   "path": "markdown/0031_《咸第三十一》.md",
+   "chars": 446
+  },
+  {
+   "seq": 32,
+   "title": "《恆第三十二》",
+   "path": "markdown/0032_《恆第三十二》.md",
+   "chars": 488
+  },
+  {
+   "seq": 33,
+   "title": "《遯第三十三》",
+   "path": "markdown/0033_《遯第三十三》.md",
+   "chars": 412
+  },
+  {
+   "seq": 34,
+   "title": "《大壯第三十四》",
+   "path": "markdown/0034_《大壯第三十四》.md",
+   "chars": 425
+  },
+  {
+   "seq": 35,
+   "title": "《晉第三十五》",
+   "path": "markdown/0035_《晉第三十五》.md",
+   "chars": 430
+  },
+  {
+   "seq": 36,
+   "title": "《明夷第三十六》",
+   "path": "markdown/0036_《明夷第三十六》.md",
+   "chars": 471
+  },
+  {
+   "seq": 37,
+   "title": "《家人第三十七》",
+   "path": "markdown/0037_《家人第三十七》.md",
+   "chars": 442
+  },
+  {
+   "seq": 38,
+   "title": "《睽第三十八》",
+   "path": "markdown/0038_《睽第三十八》.md",
+   "chars": 519
+  },
+  {
+   "seq": 39,
+   "title": "《蹇第三十九》（",
+   "path": "markdown/0039_《蹇第三十九》（.md",
+   "chars": 436
+  },
+  {
+   "seq": 40,
+   "title": "《解第四十》",
+   "path": "markdown/0040_《解第四十》.md",
+   "chars": 474
+  },
+  {
+   "seq": 41,
+   "title": "《損第四十一》",
+   "path": "markdown/0041_《損第四十一》.md",
+   "chars": 498
+  },
+  {
+   "seq": 42,
+   "title": "《益第四十二》",
+   "path": "markdown/0042_《益第四十二》.md",
+   "chars": 518
+  },
+  {
+   "seq": 43,
+   "title": "《夬第四十三》",
+   "path": "markdown/0043_《夬第四十三》.md",
+   "chars": 516
+  },
+  {
+   "seq": 44,
+   "title": "《姤第四十四》",
+   "path": "markdown/0044_《姤第四十四》.md",
+   "chars": 450
+  },
+  {
+   "seq": 45,
+   "title": "《萃第四十五》",
+   "path": "markdown/0045_《萃第四十五》.md",
+   "chars": 477
+  },
+  {
+   "seq": 46,
+   "title": "《升第四十六》",
+   "path": "markdown/0046_《升第四十六》.md",
+   "chars": 376
+  },
+  {
+   "seq": 47,
+   "title": "《困第四十七》",
+   "path": "markdown/0047_《困第四十七》.md",
+   "chars": 536
+  },
+  {
+   "seq": 48,
+   "title": "《井第四十八》",
+   "path": "markdown/0048_《井第四十八》.md",
+   "chars": 480
+  },
+  {
+   "seq": 49,
+   "title": "《革第四十九》",
+   "path": "markdown/0049_《革第四十九》.md",
+   "chars": 484
+  },
+  {
+   "seq": 50,
+   "title": "《鼎第五十》",
+   "path": "markdown/0050_《鼎第五十》.md",
+   "chars": 467
+  },
+  {
+   "seq": 51,
+   "title": "《震第五十一》",
+   "path": "markdown/0051_《震第五十一》.md",
+   "chars": 517
+  },
+  {
+   "seq": 52,
+   "title": "《艮第五十二》",
+   "path": "markdown/0052_《艮第五十二》.md",
+   "chars": 435
+  },
+  {
+   "seq": 53,
+   "title": "《漸第五十三》",
+   "path": "markdown/0053_《漸第五十三》.md",
+   "chars": 475
+  },
+  {
+   "seq": 54,
+   "title": "《歸妹第五十四》",
+   "path": "markdown/0054_《歸妹第五十四》.md",
+   "chars": 485
+  },
+  {
+   "seq": 55,
+   "title": "《豐第五十五》",
+   "path": "markdown/0055_《豐第五十五》.md",
+   "chars": 562
+  },
+  {
+   "seq": 56,
+   "title": "《旅第五十六》",
+   "path": "markdown/0056_《旅第五十六》.md",
+   "chars": 480
+  },
+  {
+   "seq": 57,
+   "title": "《巽第五十七》",
+   "path": "markdown/0057_《巽第五十七》.md",
+   "chars": 453
+  },
+  {
+   "seq": 58,
+   "title": "《兌第五十八》",
+   "path": "markdown/0058_《兌第五十八》.md",
+   "chars": 386
+  },
+  {
+   "seq": 59,
+   "title": "《渙第五十九》",
+   "path": "markdown/0059_《渙第五十九》.md",
+   "chars": 397
+  },
+  {
+   "seq": 60,
+   "title": "《節第六十》",
+   "path": "markdown/0060_《節第六十》.md",
+   "chars": 423
+  },
+  {
+   "seq": 61,
+   "title": "《中孚第六十一》",
+   "path": "markdown/0061_《中孚第六十一》.md",
+   "chars": 424
+  },
+  {
+   "seq": 62,
+   "title": "《小過第六十二》",
+   "path": "markdown/0062_《小過第六十二》.md",
+   "chars": 563
+  },
+  {
+   "seq": 63,
+   "title": "《既濟第六十三》",
+   "path": "markdown/0063_《既濟第六十三》.md",
+   "chars": 434
+  },
+  {
+   "seq": 64,
+   "title": "《未濟第六十四》",
+   "path": "markdown/0064_《未濟第六十四》.md",
+   "chars": 441
+  },
+  {
+   "seq": 65,
+   "title": "《繫辭上》",
+   "path": "markdown/0065_《繫辭上》.md",
+   "chars": 3838
+  },
+  {
+   "seq": 66,
+   "title": "《繫辭下》",
+   "path": "markdown/0066_《繫辭下》.md",
+   "chars": 3785
+  },
+  {
+   "seq": 67,
+   "title": "《說卦》",
+   "path": "markdown/0067_《說卦》.md",
+   "chars": 1759
+  },
+  {
+   "seq": 68,
+   "title": "《序卦》",
+   "path": "markdown/0068_《序卦》.md",
+   "chars": 1698
+  },
+  {
+   "seq": 69,
+   "title": "《雜卦》",
+   "path": "markdown/0069_《雜卦》.md",
+   "chars": 673
+  }
+ ]
+}

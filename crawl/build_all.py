@@ -71,9 +71,46 @@ if os.path.exists(os.path.join(ROOT, "全编OCR-1954-1962", "index.json")):
                 title=str(x.get("title")) + f"（册{x.get('vol')}·原书第{x.get('pages',[0])[0]}页）")
            for x in oc2]
 
+# ---- kanseki 古籍分册（选书制拉取，进 git 的 library/） ----
+KJ_SRC_URL = {
+    "daizhige": "https://github.com/daizhige-org/daizhigev20/blob/data/{ref}",
+    "kanripo": "https://github.com/kanripo/{ref}",
+    "wikisource": "https://zh.wikisource.org/wiki/{ref}",
+}
+kj_items, kj_books = [], []
+KJ = os.path.join(ROOT, "kanseki", "library")
+if os.path.isdir(KJ):
+    for d in sorted(os.listdir(KJ)):
+        p = os.path.join(KJ, d)
+        idx_f = os.path.join(p, "index.json")
+        if not os.path.isfile(idx_f):
+            continue
+        meta = json.load(open(idx_f, encoding="utf-8"))
+        book, entries = meta["book"], meta["entries"]
+        bid = f"K-{d}"
+        src_url = KJ_SRC_URL.get(book["source"], "").format(ref=book.get("ref", ""))
+        for e in entries:
+            f = os.path.join(p, e["path"].replace("/", os.sep))
+            if not os.path.isfile(f):
+                continue
+            t = open(f, encoding="utf-8").read()
+            body = t.split("\n", 1)[1].strip() if t.startswith("#") else t
+            kj_items.append({
+                "id": f"{bid}-{e['seq']}", "seq": e["seq"],
+                "title": e["title"], "group": "篇目", "year": None,
+                "year_span": "", "chars": e["chars"], "url": src_url,
+                "body": body, "book": book["title"],
+            })
+        kj_books.append({
+            "id": bid, "name": f"{book['title']}（{book['source']}）",
+            "note": f"{book.get('lang','')} · {book['license']} · 来源 {book['source']}",
+            "count": len(entries), "chars": sum(e["chars"] for e in entries),
+        })
+
 allitems = (lx + bl + tw
             + sorted(oc, key=lambda x: (x["year"] or 9999, x["seq"]))
-            + sorted(oc2, key=lambda x: (x["year"] or 9999, x["seq"])))
+            + sorted(oc2, key=lambda x: (x["year"] or 9999, x["seq"]))
+            + kj_items)
 books = [
     {"id": "lx", "name": "留学日记（1910—1917）",
      "note": "原名《藏晖室札记》· 十七卷 · 附《归国记》",
@@ -94,9 +131,10 @@ if oc2:
     books.append({"id": "oc2", "name": "全编 OCR（1954—1962）",
                   "note": "《胡适日记全编》册 8 影印本 OCR，未经人工校对，引用请核对原件",
                   "count": len(oc2), "chars": sum(x["chars"] for x in oc2)})
+books.extend(kj_books)
 
 payload = {
-    "title": "胡适日记",
+    "title": "古籍存档",
     "crawled_at": datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
     "books": books,
     "items": allitems,
@@ -109,7 +147,7 @@ HTML = """<!DOCTYPE html>
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>胡适日记 · 离线阅读器</title>
+<title>古籍存档 · 离线阅读器</title>
 <style>
 :root{--paper:#f6f2e9;--card:#fffdf7;--ink:#2a241d;--ink-soft:#5c5348;--line:#e2dbcc;
       --accent:#8c2f26;--accent-soft:#f0e3dd;--hover:#f3ece0}
@@ -181,20 +219,20 @@ mark{background:#ffe9a8;color:inherit;padding:0 1px}
 <div id="app">
  <aside id="side">
   <header>
-   <h1>胡适日记</h1>
-   <div class="sub">共 <b id="tt">0</b> 篇 · <span id="tc"></span> 字<br>本地离线版 · 来源：虚阁网</div>
+   <h1>古籍存档</h1>
+   <div class="sub">共 <b id="tt">0</b> 篇 · <span id="tc"></span> 字<br>本地离线版 · guji_puller</div>
    <input id="q" placeholder="搜索标题或正文关键词…" autocomplete="off" />
   </header>
   <div id="stat"></div>
   <nav id="toc"></nav>
  </aside>
  <main id="main"><div id="wrap">
-  <div class="hd"><h2>胡适日记 · 本地存档</h2>
-  <div class="meta">收录 <b>1910—1917</b> 留学日记（十七卷，原名《藏晖室札记》）、
-   <b>1919—1949</b> 与 <b>1954—1962</b> 全编 OCR 卷、<b>1921—1938</b> 辑补卷
-   与 <b>1950—1953</b> 晚年日记，合计 <b id="tt2">0</b> 篇。<br>
+  <div class="hd"><h2>古籍存档 · 本地阅读</h2>
+  <div class="meta">收录 <b>胡适日记全集</b>（1910—1962：留学日记、全编 OCR 卷、晚年日记、辑补卷）
+   与 <b>kanseki 古籍拉取</b>分册（殆知阁 / Kanripo / 维基文库多来源），合计 <b id="tt2">0</b> 篇。<br>
    <b>辑补卷</b>辑自网络连载，系网友据纸质本转抄的片段，属二手来源，引用前请核对纸本。<br>
    <b>全编 OCR 卷</b>由《胡适日记全编》影印本识别而来，识别率约 95—97%、未经人工校对，引用前请核对原件。<br>
+   <b>kanseki 古籍</b>许可各异（公有领域主张 / CC BY-SA），随书附来源许可标注，重分发前请查阅 kanseki/README。<br>
     正编来源：<a href="https://www.xuges.com/xdmj/hushi/index.htm" target="_blank" rel="noopener">虚阁网</a>
     　抓取于 __CRAWL__</div>
   </div>
@@ -341,5 +379,6 @@ var h=location.hash.replace('#',''); if(h&&map[h]) show(h,true);
 HTML = HTML.replace("__DATA__", data_json).replace("__CRAWL__", payload["crawled_at"])
 open(OUT, "w", encoding="utf-8", newline="\n").write(HTML)
 print(f"总集阅读器: {OUT}  ({len(HTML.encode('utf-8'))/1024/1024:.2f} MB)")
-print(f"留学日记 {len(lx)} 篇 / 辑补卷 {len(bl)} 篇 / 晚年日记 {len(tw)} 篇 / 合计 {len(allitems)} 篇")
+print(f"留学日记 {len(lx)} 篇 / 辑补卷 {len(bl)} 篇 / 晚年日记 {len(tw)} 篇 / "
+      f"kanseki 古籍 {len(kj_items)} 篇（{len(kj_books)} 书）/ 合计 {len(allitems)} 篇")
 print(f"总字数 {sum(x['chars'] for x in allitems):,}")

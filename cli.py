@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""hushi_twrj · 命令行接口。
+"""guji_puller · 命令行接口。
 
 由 allin 仓 `tools/publish_area_cli.py` 生成（2026-11-21）。
 本文件只暴露**能从本仓自身事实推导**的能力，不含臆造的业务子命令：
@@ -26,7 +26,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-NAME = 'hushi_twrj'
+NAME = 'guji_puller'
 VERSION = ''
 VERSION_SOURCE = '未声明'
 ENTRY = ''

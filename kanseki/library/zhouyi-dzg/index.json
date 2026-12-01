@@ -1,0 +1,397 @@
+{
+ "book": {
+  "id": "zhouyi-dzg",
+  "title": "周易",
+  "source": "daizhige",
+  "ref": "易藏/易经/周易.md",
+  "license": "public-domain-claim",
+  "lang": "zh-hans"
+ },
+ "pulled_at": "2026-12-01 18:36:10",
+ "entries": [
+  {
+   "seq": 1,
+   "title": "乾（卦一）",
+   "path": "markdown/0001_乾（卦一）.md",
+   "chars": 1472
+  },
+  {
+   "seq": 2,
+   "title": "坤（卦二）",
+   "path": "markdown/0002_坤（卦二）.md",
+   "chars": 821
+  },
+  {
+   "seq": 3,
+   "title": "屯（卦三）",
+   "path": "markdown/0003_屯（卦三）.md",
+   "chars": 372
+  },
+  {
+   "seq": 4,
+   "title": "蒙（卦四）",
+   "path": "markdown/0004_蒙（卦四）.md",
+   "chars": 385
+  },
+  {
+   "seq": 5,
+   "title": "需（卦五）",
+   "path": "markdown/0005_需（卦五）.md",
+   "chars": 385
+  },
+  {
+   "seq": 6,
+   "title": "讼（卦六）",
+   "path": "markdown/0006_讼（卦六）.md",
+   "chars": 392
+  },
+  {
+   "seq": 7,
+   "title": "师（卦七）",
+   "path": "markdown/0007_师（卦七）.md",
+   "chars": 371
+  },
+  {
+   "seq": 8,
+   "title": "比（卦八）",
+   "path": "markdown/0008_比（卦八）.md",
+   "chars": 366
+  },
+  {
+   "seq": 9,
+   "title": "小畜（卦九）",
+   "path": "markdown/0009_小畜（卦九）.md",
+   "chars": 355
+  },
+  {
+   "seq": 10,
+   "title": "履（卦十）",
+   "path": "markdown/0010_履（卦十）.md",
+   "chars": 368
+  },
+  {
+   "seq": 11,
+   "title": "泰（卦十一）",
+   "path": "markdown/0011_泰（卦十一）.md",
+   "chars": 405
+  },
+  {
+   "seq": 12,
+   "title": "否（卦十二）",
+   "path": "markdown/0012_否（卦十二）.md",
+   "chars": 361
+  },
+  {
+   "seq": 13,
+   "title": "同人（卦十三）",
+   "path": "markdown/0013_同人（卦十三）.md",
+   "chars": 385
+  },
+  {
+   "seq": 14,
+   "title": "大有（卦十四）",
+   "path": "markdown/0014_大有（卦十四）.md",
+   "chars": 336
+  },
+  {
+   "seq": 15,
+   "title": "谦（卦十五）",
+   "path": "markdown/0015_谦（卦十五）.md",
+   "chars": 363
+  },
+  {
+   "seq": 16,
+   "title": "豫（卦十六）",
+   "path": "markdown/0016_豫（卦十六）.md",
+   "chars": 366
+  },
+  {
+   "seq": 17,
+   "title": "随（卦十七）",
+   "path": "markdown/0017_随（卦十七）.md",
+   "chars": 345
+  },
+  {
+   "seq": 18,
+   "title": "蛊（卦十八）",
+   "path": "markdown/0018_蛊（卦十八）.md",
+   "chars": 346
+  },
+  {
+   "seq": 19,
+   "title": "临（卦十九）",
+   "path": "markdown/0019_临（卦十九）.md",
+   "chars": 328
+  },
+  {
+   "seq": 20,
+   "title": "观（卦二十）",
+   "path": "markdown/0020_观（卦二十）.md",
+   "chars": 333
+  },
+  {
+   "seq": 21,
+   "title": "噬嗑（卦二十一）",
+   "path": "markdown/0021_噬嗑（卦二十一）.md",
+   "chars": 312
+  },
+  {
+   "seq": 22,
+   "title": "贲（卦二十二）",
+   "path": "markdown/0022_贲（卦二十二）.md",
+   "chars": 353
+  },
+  {
+   "seq": 23,
+   "title": "剥（卦二十三）",
+   "path": "markdown/0023_剥（卦二十三）.md",
+   "chars": 324
+  },
+  {
+   "seq": 24,
+   "title": "复（卦二十四）",
+   "path": "markdown/0024_复（卦二十四）.md",
+   "chars": 379
+  },
+  {
+   "seq": 25,
+   "title": "无妄（卦二十五）",
+   "path": "markdown/0025_无妄（卦二十五）.md",
+   "chars": 354
+  },
+  {
+   "seq": 26,
+   "title": "大畜（卦二十六）",
+   "path": "markdown/0026_大畜（卦二十六）.md",
+   "chars": 326
+  },
+  {
+   "seq": 27,
+   "title": "颐（卦二十七）",
+   "path": "markdown/0027_颐（卦二十七）.md",
+   "chars": 355
+  },
+  {
+   "seq": 28,
+   "title": "大过（卦二十八）",
+   "path": "markdown/0028_大过（卦二十八）.md",
+   "chars": 355
+  },
+  {
+   "seq": 29,
+   "title": "坎（卦二十九）",
+   "path": "markdown/0029_坎（卦二十九）.md",
+   "chars": 379
+  },
+  {
+   "seq": 30,
+   "title": "离（卦三十）",
+   "path": "markdown/0030_离（卦三十）.md",
+   "chars": 348
+  },
+  {
+   "seq": 31,
+   "title": "咸（卦三十一）",
+   "path": "markdown/0031_咸（卦三十一）.md",
+   "chars": 360
+  },
+  {
+   "seq": 32,
+   "title": "恒（卦三十二）",
+   "path": "markdown/0032_恒（卦三十二）.md",
+   "chars": 386
+  },
+  {
+   "seq": 33,
+   "title": "遯（卦三十三）",
+   "path": "markdown/0033_遯（卦三十三）.md",
+   "chars": 333
+  },
+  {
+   "seq": 34,
+   "title": "大壮（卦三十四）",
+   "path": "markdown/0034_大壮（卦三十四）.md",
+   "chars": 342
+  },
+  {
+   "seq": 35,
+   "title": "晋（卦三十五）",
+   "path": "markdown/0035_晋（卦三十五）.md",
+   "chars": 353
+  },
+  {
+   "seq": 36,
+   "title": "明夷（卦三十六）",
+   "path": "markdown/0036_明夷（卦三十六）.md",
+   "chars": 376
+  },
+  {
+   "seq": 37,
+   "title": "家人（卦三十七）",
+   "path": "markdown/0037_家人（卦三十七）.md",
+   "chars": 353
+  },
+  {
+   "seq": 38,
+   "title": "睽（卦三十八）",
+   "path": "markdown/0038_睽（卦三十八）.md",
+   "chars": 408
+  },
+  {
+   "seq": 39,
+   "title": "蹇（卦三十九）",
+   "path": "markdown/0039_蹇（卦三十九）.md",
+   "chars": 354
+  },
+  {
+   "seq": 40,
+   "title": "解（卦四十）",
+   "path": "markdown/0040_解（卦四十）.md",
+   "chars": 375
+  },
+  {
+   "seq": 41,
+   "title": "损（卦四十一）",
+   "path": "markdown/0041_损（卦四十一）.md",
+   "chars": 385
+  },
+  {
+   "seq": 42,
+   "title": "益（卦四十二）",
+   "path": "markdown/0042_益（卦四十二）.md",
+   "chars": 420
+  },
+  {
+   "seq": 43,
+   "title": "夬（卦四十三）",
+   "path": "markdown/0043_夬（卦四十三）.md",
+   "chars": 406
+  },
+  {
+   "seq": 44,
+   "title": "姤（卦四十四）",
+   "path": "markdown/0044_姤（卦四十四）.md",
+   "chars": 347
+  },
+  {
+   "seq": 45,
+   "title": "萃（卦四十五）",
+   "path": "markdown/0045_萃（卦四十五）.md",
+   "chars": 396
+  },
+  {
+   "seq": 46,
+   "title": "升（卦四十六）",
+   "path": "markdown/0046_升（卦四十六）.md",
+   "chars": 308
+  },
+  {
+   "seq": 47,
+   "title": "困（卦四十七）",
+   "path": "markdown/0047_困（卦四十七）.md",
+   "chars": 436
+  },
+  {
+   "seq": 48,
+   "title": "井（卦四十八）",
+   "path": "markdown/0048_井（卦四十八）.md",
+   "chars": 370
+  },
+  {
+   "seq": 49,
+   "title": "革（卦四十九）",
+   "path": "markdown/0049_革（卦四十九）.md",
+   "chars": 385
+  },
+  {
+   "seq": 50,
+   "title": "鼎（卦五十）",
+   "path": "markdown/0050_鼎（卦五十）.md",
+   "chars": 370
+  },
+  {
+   "seq": 51,
+   "title": "震（卦五十一）",
+   "path": "markdown/0051_震（卦五十一）.md",
+   "chars": 405
+  },
+  {
+   "seq": 52,
+   "title": "艮（卦五十二）",
+   "path": "markdown/0052_艮（卦五十二）.md",
+   "chars": 355
+  },
+  {
+   "seq": 53,
+   "title": "渐（卦五十三）",
+   "path": "markdown/0053_渐（卦五十三）.md",
+   "chars": 380
+  },
+  {
+   "seq": 54,
+   "title": "归妹（卦五十四）",
+   "path": "markdown/0054_归妹（卦五十四）.md",
+   "chars": 375
+  },
+  {
+   "seq": 55,
+   "title": "丰（卦五十五）",
+   "path": "markdown/0055_丰（卦五十五）.md",
+   "chars": 436
+  },
+  {
+   "seq": 56,
+   "title": "旅（卦五十六）",
+   "path": "markdown/0056_旅（卦五十六）.md",
+   "chars": 371
+  },
+  {
+   "seq": 57,
+   "title": "巽（卦五十七）",
+   "path": "markdown/0057_巽（卦五十七）.md",
+   "chars": 347
+  },
+  {
+   "seq": 58,
+   "title": "兑（卦五十八）",
+   "path": "markdown/0058_兑（卦五十八）.md",
+   "chars": 297
+  },
+  {
+   "seq": 59,
+   "title": "涣（卦五十九）",
+   "path": "markdown/0059_涣（卦五十九）.md",
+   "chars": 321
+  },
+  {
+   "seq": 60,
+   "title": "节（卦六十）",
+   "path": "markdown/0060_节（卦六十）.md",
+   "chars": 329
+  },
+  {
+   "seq": 61,
+   "title": "中孚（卦六十一）",
+   "path": "markdown/0061_中孚（卦六十一）.md",
+   "chars": 350
+  },
+  {
+   "seq": 62,
+   "title": "小过（卦六十二）",
+   "path": "markdown/0062_小过（卦六十二）.md",
+   "chars": 430
+  },
+  {
+   "seq": 63,
+   "title": "既济（卦六十三）",
+   "path": "markdown/0063_既济（卦六十三）.md",
+   "chars": 350
+  },
+  {
+   "seq": 64,
+   "title": "未济（卦六十四）",
+   "path": "markdown/0064_未济（卦六十四）.md",
+   "chars": 9265
+  }
+ ]
+}

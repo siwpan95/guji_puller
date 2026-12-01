@@ -1,13 +1,15 @@
-# 胡适日记 · 本地存档
+# guji_puller · 古籍拉取器（原 hushi_twrj 胡适日记）
 
 ## 仓库角色定位（投资组合分级 ②）
 
-> 本仓在 siwpan 投资组合（D:/projects/repos，共 133 仓）中定级为 **② 保留**，领域 **爬虫/采集**。
-> **角色**：爬虫（归档级）。
-> **维护策略**：② 旗舰 / 枢纽仓库打磨保留，作为能力展示或收敛点；② 保留类仓库低优先维持、不主动扩张。
+> 本仓在 siwpan 投资组合（共 133 仓）中定级为 **② 保留**，领域 **爬虫/采集**。
+> **角色**：爬虫（归档级）。**2026-12-01 转型**：在胡适日记全档基础上扩展
+> 多来源古籍拉取能力（kanseki 子系统），成为「古籍拉取」能力的收敛点。
 > 投资组合统一分级索引（多机可查）：[组合分级决策索引 · allin 事实源](https://gitee.com/siwpan/allin/blob/master/docs/事实源/组合分级决策索引.md)。
 
-来源：[虚阁网 · 胡适集](https://www.xuges.com/xdmj/hushi/index.htm)（台北商务印书馆版《胡适留学日记》+ 日记抄本）；辑补卷另见下方说明。
+## 一、胡适日记全档（1910—1962，4603 篇 / 237 万字）
+
+来源：[虚阁网 · 胡适集](https://www.xuges.com/xdmj/hushi/index.htm)（台北商务印书馆版《胡适留学日记》+ 日记抄本）；全编 OCR 卷由《胡适日记全编》影印本识别。
 抓取日期：2026-09-08　全部采用 Python 标准库，零第三方依赖。
 
 | 分册 | 年代 | 篇数 | 字数 | 质量 |
@@ -19,92 +21,56 @@
 | 辑补卷（网络连载） | 1921—1938 片段 | 69 | 31,586 | 网友转抄 |
 | **合计** | **1910—1962** | **4603** | **2,368,950** | |
 
-**入口：`阅读器.html`**（双击即用，单文件离线，含全部正文 + 216 张插图）
+**入口：`阅读器.html`**（双击即用，单文件离线，含全部正文 + 216 张插图 + kanseki 古籍分册）
 
-> 全编 OCR 卷由《胡适日记全编》影印本识别而来，**识别率约 95–97%、未经人工校对**；
-> 辑补卷系 B 站专栏转抄，**二手来源**。引用前均需核对原件，详见各自 README。
+> 全编 OCR 卷识别率约 95–97%、未经人工校对；辑补卷系 B 站专栏转抄，二手来源。
+> 引用前均需核对原件，详见各自 README。
+
+## 二、kanseki · 古籍拉取子系统（2026-12-01 新增）
+
+选书制：只拉 `manifest.json` 清单内书目，不做全量镜像。详见 [kanseki/README.md](kanseki/README.md)。
+
+| 来源 | 通道（实测） | 许可 | 首批书目 |
+|---|---|---|---|
+| 殆知阁 daizhige-org | GitHub contents/blobs API | 公有领域主张，无明示许可，仅存档不重分发 | 周易 / 论语 / 孟子（简体） |
+| Kanripo 漢籍リポジトリ | git clone --depth 1 | **CC BY-SA 4.0** | 史記 130 篇 / 周易（文渊阁本，繁体） |
+| 中文维基文库 | MediaWiki API（需代理，默认禁用） | CC BY-SA 3.0 | 待启用 |
+
+```bash
+python kanseki/pull.py list|pull|verify   # 列书目 / 拉取 / 对账
+```
 
 ## 目录结构
 
 ```
-胡适日记/
-├── 阅读器.html                 ← 总集阅读器（4061 篇，可搜索/翻页/调字号）
-├── crawl/build_all.py          ← 构建总集阅读器
-├── crawl/verify_all.py         ← 端到端校验（JSON/图片/HTML残留/JS语法/分册计数）
-├── 1910-1917/                  ← 留学日记分册
-│   ├── 胡适留学日记_1910-1917_全集.md / .txt
-│   ├── index.json  markdown/  images/(202张)  raw/(1006页)
-│   ├── README.md
-│   └── crawl/{fetch,parse,dl_images,gen_txt}.py
-├── 1950-1953/                  ← 晚年日记分册
-│   ├── 胡适日记_1950-1953_全集.md / .txt
-│   ├── index.json  markdown/  images/(11张)  raw/(235页)
-│   ├── README.md
-│   └── crawl/{fetch,parse,verify,build_reader}.py
-├── 全编OCR-1919-1949/           ← 全编 OCR 卷（影印本识别，1919—1949）
-│   ├── index.json  markdown/(2913篇)
-│   └── README.md               ← OCR 管线、分篇规则、已知局限
-├── 全编OCR-1954-1962/           ← 全编 OCR 晚年卷（1954—1962）
-│   ├── index.json  markdown/(380篇)
-│   └── README.md
-└── 辑补-网络连载/               ← 辑补卷（B 站专栏转抄，二手来源）
-    ├── 胡适日记_辑补卷_网络连载.md / .txt
-    ├── index.json  markdown/  images/(4张正文插图)  raw/(69篇)
-    ├── README.md               ← 含 B 站 412 指纹风控的完整踩坑记录
-    └── crawl/{fetch_bili_browser,dl_images,parse_bili}.py
+guji_puller/
+├── 阅读器.html                 ← 总集阅读器（4898 篇 = 胡适日记 + kanseki 古籍）
+├── cli.py                      ← allin 生成 CLI（info/version/selfcheck/launch）
+├── selfcheck.py                ← 无头自检（含 kanseki 条目一致性校验）
+├── 1910-1917/ 1950-1953/       ← 胡适日记结构化分册
+├── 全编OCR-1919-1949/ 全编OCR-1954-1962/   ← 全编 OCR 卷
+├── 辑补-网络连载/               ← 辑补卷（B 站 412 指纹风控踩坑记录见其 README）
+├── crawl/                      ← 总集构建 + 端到端校验
+├── kanseki/                    ← 古籍拉取子系统（manifest 选书制）
+│   ├── manifest.json           ← 书目清单
+│   ├── pull.py / verify.py     ← 统一 CLI 与对账
+│   ├── sources/                ← daizhige / kanripo / wikisource 适配器
+│   └── library/                ← 落地（一书一目录，进 git）
+└── pdf/                        ← 影印本与 OCR 脚本（gitignore）
 ```
-
-影印本与 OCR 脚本在同级目录 `../pdf/`（8 册 PDF + `ocr_run.py` / `parse_ocr.py`）。
-
-## 留学日记：卷 — 年份 — 条数
-
-年份由**各卷卷首页自带的日期范围**自动提取（不靠外部推定，可复现）。
-
-| 卷 | 年份 | 条数 | 卷 | 年份 | 条数 |
-|---|---|---|---|---|---|
-| 序跋附录 | — | 4 | 卷十 | 1915 | 29 |
-| 卷一 | 1911 | 274 | 卷十一 | 1915 | 52 |
-| 卷二 | 1912 | 83 | 卷十二 | 1915–1916 | 49 |
-| 卷三 | 1913–1914 | 54 | 卷十三 | 1916 | 34 |
-| 卷四 | 1914 | 54 | 卷十四 | 1916 | 49 |
-| 卷五 | 1914 | 42 | 卷十五 | 1917 | 54 |
-| 卷六 | 1914 | 32 | 卷十六 | 1917 | 31 |
-| 卷七 | 1914 | 53 | 卷十七（归国记） | 1917 | 2 |
-| 卷八 | 1914–1915 | 32 | | | |
-| 卷九 | 1915 | 78 | | | |
-
-## 1917—1949：已由《胡适日记全编》影印本 OCR 补齐
-
-虚阁网《胡适集》只到 1917 年，这段原本是空缺。现已用**《胡适日记全编》第 3–7 册影印本 OCR**
-补齐（册 3–7 共 3934 页，识别 2751 条 / 159.8 万字），详见 `全编OCR-1919-1949/README.md`。
-
-当年排查过的其他渠道（供参考）：
-
-| 渠道 | 结论 |
-|---|---|
-| 虚阁网胡适集 | 仅有留学日记 1–4 + 1950-53 日记，无此段 |
-| Wikimedia Commons | 有《胡適留學日記》《藏暉室札記》扫描 PDF（1296 页 / 947 页），但**与已抓留学日记重复**，且为影印件 |
-| 安徽教育版《胡适日记全编》3–7 册（1919–1949） | 内容完整（全编 8 册 2.44 GB），但只经由付费网盘/论坛传播，**无公开直链**，且为扫描件需 OCR |
-| 山西教育版《胡适日记》（沈卫威编，1997） | 选本，覆盖 1910–1948 但为节选 |
-| 安徽教育版《胡适日记全编》3–7 册 PDF | ✅ **已获取并完成 OCR**，即本目录「全编 OCR 卷」 |
-| B 站专栏连载（readlist/rl692101） | **69 条转抄片段，已全部抓取入库**（辑补卷）；**二手转抄、非全本** |
-| 搜狐"梅轩夜读"等博客连载 | 零散抄录，不成体系 |
-
-> **勘误**：此前曾报「B 站 552 条」为误。B 站列表接口 `page` 参数无效，8 个分页全部返回同一批
-> 69 条，累加后得到 552 的假数字；去重后实际唯一条目为 **69**，现已全部抓取。
-
-**仍缺**：1945（已确认原书册 7 全文中「1945」零出现，这一年本就没有日记）、
-1949—1950（册 7 末到册 8 首之间）、1917—1918（原书本身即无日记）。
 
 ## 技术要点
 
-- **编码**：站点 `charset=gb2312`，统一按 **GB18030** 解码。
-- **Brotli 坑**：请求头强制 `Accept-Encoding: identity` —— 标准库 urllib 不认 br，否则会「200 但乱码、正文全空」的静默失败。
-- **正文定位**：`<td class="t50">`（标题）之后**第一个无 class 且非空的 `<td>`**；两分册均通过「每篇恰好命中 1 个正文单元格」校验。
-- **卷号继承**：留学日记条目标题多数不带卷号，故按文件顺序从前一个「卷 X」卷首页**继承卷号**；年份取自卷首页的日期范围文本。
-- **跨卷图片重名**：保存为 `{卷目录}_{原名}`（如 `lx2_t05.jpg`），避免覆盖。
-- **礼貌抓取**：4–5 线程、失败指数退避重试 + 串行补抓，1241 页 0 失败。
-- **B 站 412 指纹风控**：`/x/article/view` 对非浏览器 TLS 指纹一律 412，纯 HTTP 库（urllib/requests）无论怎么伪装头部都无解；改用**无头 Edge `--dump-dom`** 打 API URL 再解析 `<pre>`，零第三方依赖搞定。详见 `辑补-网络连载/README.md`。
+- **零第三方依赖**：urllib / json / git 子进程，兼容原胡适日记管线
+- **编码**：老站 GB18030 解码；daizhige / kanripo 均 UTF-8
+- **Brotli 坑**：请求头强制 `Accept-Encoding: identity`（200 但乱码的静默失败）
+- **网络实测**（2026-12-01）：api.github.com 可达、raw.githubusercontent.com 被阻断
+  （daizhige 改走 contents/blobs API）；git https 直连 github.com 可达（kanripo clone）；
+  zh.wikisource.org 被阻断（适配器透传标准代理环境变量，manifest 标 `requires_proxy`）
+- **礼貌抓取**：串行 + 指数退避 + 明确 UA；Wikimedia 遵守 API 使用指引（≥1s 间隔）
+- **卷拆分规则**基于实测形态：daizhige 全角缩进短行（无句读 + 第N/卷N/括注/序号）；
+  kanripo org-mode `**`/`***` 篇题与 `N.M《篇名》` 普通行双轨
+- **卷号跳号告警**：verify 检测源数据缺标题行（如《孟子》卷三/卷十），内容保留、缺陷显性化
 
 ## 复现
 
@@ -112,28 +78,30 @@
 cd 1910-1917/crawl && python fetch.py --all && python parse.py && python dl_images.py && python gen_txt.py
 cd ../../1950-1953/crawl && python fetch.py && python verify.py --dl-img && python parse.py
 cd ../../辑补-网络连载/crawl && python fetch_bili_browser.py && python dl_images.py && python parse_bili.py
-cd ../../crawl && python build_all.py && python verify_all.py
+python kanseki/pull.py pull --all && python kanseki/pull.py verify
+cd crawl && python build_all.py && python verify_all.py
+python selfcheck.py
 ```
 
 ## 阅读器功能
 
-- 侧边栏：分册 → 卷/年份 → 条目，三级可折叠（辑补卷按年份分组）
+- 侧边栏：分册 → 卷/年份 → 条目，三级可折叠；kanseki 古籍按「篇目」分组
 - 全文搜索（标题 + 正文），命中高亮，实时显示匹配数
 - `←` `→` 翻上一篇/下一篇；`A-` `A+` 调字号；窄屏抽屉式目录
 - 通过 `#id` 锚点记忆当前篇目
 
 ## 说明
 
-内容为第三方站点已公开的文献资料，仅作个人学习研究用的本地存档。
-
+内容为第三方站点/开源数据集已公开的文献资料，仅作个人学习研究用的本地存档。
+古籍来源许可各异（公有领域主张 / CC BY-SA），随书附「来源许可.md」标注，重分发前查阅 kanseki/README。
 
 ## 许可
 
 - MIT-0，见 [LICENSE](LICENSE)。
-- MIT No Attribution —— 无署名义务。
+- MIT No Attribution —— 无署名义务。library/ 内古籍数据的许可以各书「来源许可.md」为准。
 
 ## 快速开始
 
-- 本项目为免安装形态：克隆后直接运行（见下方用法）。
+- 本项目为免安装形态：克隆后直接运行（见上方用法）。
 
-<!-- 补写记账：hushi_twrj · 本段由 allin 仓 tools/publish_area_readme_sections.py 依据本仓自身事实补写 -->
+<!-- 补写记账：guji_puller（原 hushi_twrj，2026-12-01 转型更名） · 本段由 allin 仓 tools/publish_area_readme_sections.py 依据本仓自身事实补写 -->

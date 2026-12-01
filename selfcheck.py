@@ -1,4 +1,4 @@
-"""Headless self-check for 胡适日记 · 本地存档.
+"""Headless self-check for guji_puller（原 hushi_twrj，胡适日记 + kanseki 古籍）.
 
 The project's only logic entry is ``crawl/build_all.py``: it merges every
 ``index.json`` + ``markdown/*.md`` into the single-file reader
@@ -185,8 +185,10 @@ def check_payload(namespace):
     """build_all payload aggregates, ordering and group normalisation."""
     payload = namespace["payload"]
     items = payload["items"]
-    _check([b["id"] for b in payload["books"]] == ["lx", "oc", "bl", "tw", "oc2"],
+    _check([b["id"] for b in payload["books"][:5]] == ["lx", "oc", "bl", "tw", "oc2"],
            f"unexpected book order: {[b['id'] for b in payload['books']]}")
+    _check(all(b["id"].startswith("K-") for b in payload["books"][5:]),
+           "books after the five Hu Shi volumes must all be kanseki (K-*)")
     total_chars = 0
     for book_id, book_dir, _group_key, _prefix, count, chars in BOOKS:
         index_items = load_index(book_dir)
@@ -215,12 +217,27 @@ def check_payload(namespace):
                 _check(it["group"].endswith("年") or it["group"] == "日期未标",
                        f"{it['id']}: bad group {it['group']!r}")
 
-    _check(len(items) == sum(b[4] for b in BOOKS),
+    kj_items = [it for it in items if it["id"].startswith("K-")]
+    _check(len(items) == sum(b[4] for b in BOOKS) + len(kj_items),
            f"payload has {len(items)} items")
-    _check(sum(it["chars"] for it in items) == total_chars,
+    _check(sum(it["chars"] for it in items if not it["id"].startswith("K-"))
+           == total_chars,
            "item chars do not add up to the book chars")
     _check(total_chars == 2368950,
            f"total chars {total_chars} != documented 2368950")
+    # kanseki 古籍条目：chars 与 library index.json 一致、正文非空
+    import glob as _glob
+    kj_expected = {}
+    for p in _glob.glob(os.path.join(ROOT, "kanseki", "library", "*", "index.json")):
+        m = json.load(open(p, encoding="utf-8"))
+        for e in m["entries"]:
+            kj_expected[f"K-{os.path.basename(os.path.dirname(p))}-{e['seq']}"] = e["chars"]
+    _check(all(it["id"] in kj_expected for it in kj_items),
+           "kanseki items not present in kanseki/library index.json")
+    _check(all(kj_expected[it["id"]] == it["chars"] for it in kj_items),
+           "kanseki item chars diverge from library index.json")
+    _check(all(it["body"].strip() for it in kj_items),
+           "empty kanseki bodies")
     ids = [it["id"] for it in items]
     _check(len(set(ids)) == len(ids), "duplicate item ids in the payload")
     nonempty = sum(1 for it in items if it["body"].strip())
@@ -247,7 +264,7 @@ def check_html_round_trip(payload, html):
     """The payload embedded in the generated HTML parses back unchanged."""
     _check('__DATA__' not in html, "unreplaced __DATA__ placeholder")
     _check('__CRAWL__' not in html, "unreplaced __CRAWL__ placeholder")
-    _check("胡适日记 · 离线阅读器" in html, "generated HTML lost its title")
+    _check("古籍存档 · 离线阅读器" in html, "generated HTML lost its title")
     match = DATA_RE.search(html)
     _check(match is not None, "generated HTML has no DATA block")
     parsed = json.loads(match.group(1))
@@ -280,8 +297,9 @@ def check_bodies_and_images(payload):
             _check(item["body"] in bodies,
                    f"{item['id']}: body is not derived from its markdown source")
             verified += 1
-    _check(verified == len(items),
-           f"verified {verified} bodies, payload has {len(items)}")
+    kj_count = sum(1 for it in items if it["id"].startswith("K-"))
+    _check(verified == len(items) - kj_count,
+           f"verified {verified} bodies, payload has {len(items) - kj_count} non-kanseki")
 
     refs = set()
     bodies = []

@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "updated": "2026-12-01",
+  "notes": "选书制：只拉 manifest 内书目，不做全量镜像。ref 为来源仓内定位符。enabled=false 的条目需要满足条件后手工启用。",
+  "books": [
+    {
+      "id": "zhouyi-dzg",
+      "title": "周易",
+      "source": "daizhige",
+      "ref": "易藏/易经/周易.md",
+      "license": "public-domain-claim",
+      "lang": "zh-hans",
+      "enabled": true
+    },
+    {
+      "id": "lunyu-dzg",
+      "title": "论语",
+      "source": "daizhige",
+      "ref": "儒藏/四书/论语.md",
+      "license": "public-domain-claim",
+      "lang": "zh-hans",
+      "enabled": true
+    },
+    {
+      "id": "mengzi-dzg",
+      "title": "孟子",
+      "source": "daizhige",
+      "ref": "儒藏/四书/孟子.md",
+      "license": "public-domain-claim",
+      "lang": "zh-hans",
+      "enabled": true
+    },
+    {
+      "id": "shiji-kr",
+      "title": "史記",
+      "source": "kanripo",
+      "ref": "KR2a0001",
+      "license": "CC-BY-SA-4.0",
+      "lang": "zh-hant",
+      "enabled": true
+    },
+    {
+      "id": "zhouyi-kr",
+      "title": "周易（文淵閣四庫全書本）",
+      "source": "kanripo",
+      "ref": "KR1a0001",
+      "license": "CC-BY-SA-4.0",
+      "lang": "zh-hant",
+      "enabled": true
+    },
+    {
+      "id": "lunyu-ws",
+      "title": "論語（維基文庫）",
+      "source": "wikisource",
+      "ref": "論語",
+      "license": "CC-BY-SA-3.0",
+      "lang": "zh-hant",
+      "enabled": false,
+      "requires_proxy": true,
+      "note": "zh.wikisource.org 实测被网络阻断；配置标准代理环境变量（HTTPS_PROXY）后手工启用。串行抓取、明确 UA，遵守 WMF API 使用指引。"
+    }
+  ]
+}
