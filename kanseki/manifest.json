@@ -78,6 +78,36 @@
       "lang": "zh-hant",
       "enabled": true,
       "note": "汉典古籍·集部（noveldown 引擎桥接）。依赖同上。"
+    },
+    {
+      "id": "luxun-nahan",
+      "title": "呐喊",
+      "source": "noveldown",
+      "ref": "https://www.xuges.com/xdmj/luxun/nahan/index.htm",
+      "license": "public-domain-claim",
+      "lang": "zh-hans",
+      "enabled": true,
+      "note": "鲁迅（1936 卒，中国境内公有领域）。虚阁网小说集目录（noveldown 桥接）；需 noveldown 依赖。"
+    },
+    {
+      "id": "laoshe-ltxz",
+      "title": "骆驼祥子",
+      "source": "noveldown",
+      "ref": "https://www.xuges.com/xdmj/laoshe/ltxz/index.htm",
+      "license": "public-domain-claim",
+      "lang": "zh-hans",
+      "enabled": true,
+      "note": "老舍（1966 卒，中国境内公有领域）。虚阁网（noveldown 桥接）。"
+    },
+    {
+      "id": "zhuqizq-by",
+      "title": "背影（朱自清散文集）",
+      "source": "noveldown",
+      "ref": "https://www.xuges.com/xdmj/zzq/by/index.htm",
+      "license": "public-domain-claim",
+      "lang": "zh-hans",
+      "enabled": true,
+      "note": "朱自清（1948 卒，中国境内公有领域）。虚阁网散文集目录（noveldown 桥接）。"
     }
   ]
 }

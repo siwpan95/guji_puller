@@ -1,0 +1,97 @@
+{
+ "book": {
+  "id": "luxun-nahan",
+  "title": "呐喊",
+  "source": "noveldown",
+  "ref": "https://www.xuges.com/xdmj/luxun/nahan/index.htm",
+  "license": "public-domain-claim",
+  "lang": "zh-hans"
+ },
+ "pulled_at": "2026-12-04 02:58:36",
+ "entries": [
+  {
+   "seq": 1,
+   "title": "自序",
+   "path": "markdown/0001_自序.md",
+   "chars": 3343
+  },
+  {
+   "seq": 2,
+   "title": "一件小事",
+   "path": "markdown/0002_一件小事.md",
+   "chars": 1177
+  },
+  {
+   "seq": 3,
+   "title": "狂人日记",
+   "path": "markdown/0003_狂人日记.md",
+   "chars": 5859
+  },
+  {
+   "seq": 4,
+   "title": "鸭的喜剧",
+   "path": "markdown/0004_鸭的喜剧.md",
+   "chars": 1940
+  },
+  {
+   "seq": 5,
+   "title": "端午节",
+   "path": "markdown/0005_端午节.md",
+   "chars": 4998
+  },
+  {
+   "seq": 6,
+   "title": "故乡",
+   "path": "markdown/0006_故乡.md",
+   "chars": 5809
+  },
+  {
+   "seq": 7,
+   "title": "孔乙己",
+   "path": "markdown/0007_孔乙己.md",
+   "chars": 3379
+  },
+  {
+   "seq": 8,
+   "title": "药",
+   "path": "markdown/0008_药.md",
+   "chars": 4987
+  },
+  {
+   "seq": 9,
+   "title": "兔和猫",
+   "path": "markdown/0009_兔和猫.md",
+   "chars": 2696
+  },
+  {
+   "seq": 10,
+   "title": "社戏",
+   "path": "markdown/0010_社戏.md",
+   "chars": 6215
+  },
+  {
+   "seq": 11,
+   "title": "风波",
+   "path": "markdown/0011_风波.md",
+   "chars": 4834
+  },
+  {
+   "seq": 12,
+   "title": "头发的故事",
+   "path": "markdown/0012_头发的故事.md",
+   "chars": 3410
+  },
+  {
+   "seq": 13,
+   "title": "明天",
+   "path": "markdown/0013_明天.md",
+   "chars": 3845
+  },
+  {
+   "seq": 14,
+   "title": "白光",
+   "path": "markdown/0014_白光.md",
+   "chars": 3144
+  }
+ ]
+}

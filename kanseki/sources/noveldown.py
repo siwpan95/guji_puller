@@ -13,6 +13,7 @@ ctext.org 为 Cloudflare 存根）。引擎与规则整树收进 guji_puller/nov
 """
 from __future__ import annotations
 
+import json
 import re
 import subprocess
 import sys
@@ -66,6 +67,25 @@ RE_VOL = re.compile(r"^(卷[一二三四五六七八九十百零\d]+)$")   # 汉
 RE_SECTION = re.compile(r"^【(正文|简介|校记)】$")
 
 
+def _cached_titles(raw_path: Path) -> set[str]:
+    """从 noveldown 章节缓存取标题集合。
+
+    新版导出 txt 不再带 ``·`` 前缀，章题是「前后空行的短行」；
+    单靠形状会误判，所以用缓存的 title 做白名单。
+    """
+    cache = raw_path.parent.parent / "cache"
+    titles: set[str] = set()
+    for path in cache.glob("*/*.json"):
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            continue
+        title = str(data.get("title") or "").strip()
+        if title:
+            titles.add(title)
+    return titles
+
+
 def parse(book: dict, raw_path: Path, out_dir: Path) -> list[dict]:
     lines = raw_path.read_text(encoding="utf-8").splitlines()
     # 跳过头部 ==== 包裹的元数据块
@@ -79,6 +99,7 @@ def parse(book: dict, raw_path: Path, out_dir: Path) -> list[dict]:
         i += 1
 
     entries: list[dict] = []
+    titles = _cached_titles(raw_path)
     cur_title, cur = "简介", []       # 元数据块后的前置内容（简介等）也保留
 
     def flush():
@@ -95,6 +116,13 @@ def parse(book: dict, raw_path: Path, out_dir: Path) -> list[dict]:
             i += 1
             if i < len(lines) and RE_HEADER.match(lines[i]):
                 i += 1                               # 跳过块标记后的 ==== 行
+            continue
+        prev_blank = i == 0 or not lines[i - 1].strip()
+        if titles and ln.strip() in titles and prev_blank:
+            flush()
+            cur_title = ln.strip()
+            cur = []
+            i += 1
             continue
         m = RE_CHAPTER.match(ln) or RE_VOL.match(ln)
         if m:

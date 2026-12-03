@@ -13,7 +13,7 @@
     "xuges.com"
   ],
   "book": {
-    "url_pattern": "^https?://www\\.xuges\\.com/([a-z0-9_]+/[a-z0-9_]+)/index\\.htm$",
+    "url_pattern": "^https?://www\\.xuges\\.com/([a-z0-9_]+(?:/[a-z0-9_]+)*)/index\\.htm$",
     "info_url": "https://www.xuges.com/{bid}/index.htm",
     "title": [
       "td.t50",
