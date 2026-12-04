@@ -1,0 +1,58 @@
+{
+  "id": "biquge.com.co",
+  "name": "笔趣阁 biquge.com.co（免费镜像）",
+  "pool": "免费镜像",
+  "enabled": true,
+  "free_only": true,
+  "predecode": false,
+  "demo_url": "https://www.biquge.com.co/book/55428",
+  "notes": "★ 免费阅读镜像站（新式笔趣阁模板），2026-12-03 为拉取《召唤梦魇》实测新增。\n\n【形态】\n  · 书籍页 `/book/{bid}` 服务端渲染，**全量目录内联在书籍页**（约 940 条 `<li><a href=\"/read/{bid}/{cid}.html\">`），\n    另有「最新章节」回显（与列表同 cid → dedupe 消解）。\n  · 书名 `.novel_info_title h1`；作者 `.novel_info_title i`（「作者：滚开」）。\n  · 章节页 `/read/{bid}/{cid}.html`：标题在 `div.text_title p.style_h1`\n    （带「（1 / 1）」页数后缀——引擎以目录标题为准，此标题仅回退用，不污染目录）；\n    正文 `<article id=\"article\" class=\"content\">` 内 `<p>` 逐段，容器外才是 tips 脚本，干净。\n  · 实测章节页无「下一页」分页（整章单页下发）。\n【书源实测】《召唤梦魇》/book/55428：目录 940 条、第 401 章正文 2372 字（站点自报）与页内文本一致。\n  ⚠ **站点级数据缺陷**（2026-12-03 全量 924 章实测）：末章「新书等休息一个月后，再开啦」\n  （cid 31575978）正文与「926 跳出 3」（cid 31575977）**完全相同**（不同 cid → 引擎 dedupe 拦不住，\n  校对第 5 层判「正文重复」）——站点把后记章错误指到了最后一章正文。该章真实内容只是作者完结告示，\n  处理：从 state/cache 剔除该 cid 后 `export` 重导，924 → 923 章校对 PASS。",
+  "match": [
+    "biquge.com.co"
+  ],
+  "book": {
+    "url_pattern": "/book/(\\d+)",
+    "info_url": "{origin}/book/{bid}",
+    "title": [
+      ".novel_info_title h1",
+      "h1"
+    ],
+    "author": [
+      ".novel_info_title i"
+    ],
+    "author_pattern": "作者[:：]\\s*(.+)"
+  },
+  "catalog": {
+    "pages": {
+      "mode": "single",
+      "url": "{origin}/book/{bid}"
+    },
+    "item_selector": "a[href*='/read/']",
+    "id_from": {
+      "mode": "href",
+      "pattern": "/read/\\d+/(?P<cid>\\d+)\\.html"
+    },
+    "url_template": "{origin}/read/{bid}/{cid}.html",
+    "sort": "cid_numeric_asc",
+    "dedupe": "keep_first"
+  },
+  "chapter": {
+    "title_selector": "p.style_h1, h1",
+    "content_selector": "article#article",
+    "content_selectors": [
+      "article#article",
+      "article.content",
+      "div.content"
+    ],
+    "strip_selectors": [
+      "script",
+      "style"
+    ],
+    "ad_patterns": [
+      "笔趣阁",
+      "请记住本站",
+      "最新网址",
+      "手机版阅读"
+    ]
+  }
+}

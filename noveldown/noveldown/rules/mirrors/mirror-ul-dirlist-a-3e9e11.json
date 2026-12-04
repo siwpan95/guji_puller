@@ -2,7 +2,7 @@
   "id": "mirror-ul-dirlist-a-3e9e11",
   "name": "免费镜像族 · 目录 ul.dirlist a",
   "pool": "免费镜像",
-  "enabled": true,
+  "enabled": false,
   "free_only": true,
   "predecode": false,
   "requires_js": false,
@@ -86,5 +86,6 @@
       "收藏本页",
       "加入收藏"
     ]
-  }
+  },
+  "disabled_reason": "2026-12-03 两轮引擎复验均失败：HTTPError: 404 Client Error: Not Found for url: https://sequge.com/book/117848/。站点已死或不可达（复验条件：目录≥20章+正文≥300字）。保留存根供回溯。"
 }

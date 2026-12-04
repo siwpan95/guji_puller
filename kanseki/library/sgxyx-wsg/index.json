@@ -1,0 +1,229 @@
+{
+ "book": {
+  "id": "sgxyx-wsg",
+  "title": "世说新语（文硕阁）",
+  "source": "wenshuoge",
+  "ref": "https://www.wenshuoge.com/book/4/%E4%B8%96%E8%AF%B4%E6%96%B0%E8%AF%AD",
+  "license": "public-domain-claim",
+  "lang": "zh-hans"
+ },
+ "pulled_at": "2026-12-03 15:43:45",
+ "entries": [
+  {
+   "seq": 1,
+   "title": "德行",
+   "path": "markdown/0001_德行.md",
+   "chars": 3514
+  },
+  {
+   "seq": 2,
+   "title": "言语",
+   "path": "markdown/0002_言语.md",
+   "chars": 7753
+  },
+  {
+   "seq": 3,
+   "title": "政事",
+   "path": "markdown/0003_政事.md",
+   "chars": 1946
+  },
+  {
+   "seq": 4,
+   "title": "文学",
+   "path": "markdown/0004_文学.md",
+   "chars": 7494
+  },
+  {
+   "seq": 5,
+   "title": "方正",
+   "path": "markdown/0005_方正.md",
+   "chars": 5750
+  },
+  {
+   "seq": 6,
+   "title": "雅量",
+   "path": "markdown/0006_雅量.md",
+   "chars": 3560
+  },
+  {
+   "seq": 7,
+   "title": "识鉴",
+   "path": "markdown/0007_识鉴.md",
+   "chars": 2349
+  },
+  {
+   "seq": 8,
+   "title": "赏誉",
+   "path": "markdown/0008_赏誉.md",
+   "chars": 6729
+  },
+  {
+   "seq": 9,
+   "title": "品藻",
+   "path": "markdown/0009_品藻.md",
+   "chars": 4588
+  },
+  {
+   "seq": 10,
+   "title": "规箴",
+   "path": "markdown/0010_规箴.md",
+   "chars": 2395
+  },
+  {
+   "seq": 11,
+   "title": "捷悟",
+   "path": "markdown/0011_捷悟.md",
+   "chars": 715
+  },
+  {
+   "seq": 12,
+   "title": "夙惠",
+   "path": "markdown/0012_夙惠.md",
+   "chars": 743
+  },
+  {
+   "seq": 13,
+   "title": "豪爽",
+   "path": "markdown/0013_豪爽.md",
+   "chars": 897
+  },
+  {
+   "seq": 14,
+   "title": "容止",
+   "path": "markdown/0014_容止.md",
+   "chars": 1900
+  },
+  {
+   "seq": 15,
+   "title": "自新",
+   "path": "markdown/0015_自新.md",
+   "chars": 373
+  },
+  {
+   "seq": 16,
+   "title": "企羡",
+   "path": "markdown/0016_企羡.md",
+   "chars": 277
+  },
+  {
+   "seq": 17,
+   "title": "伤逝",
+   "path": "markdown/0017_伤逝.md",
+   "chars": 1174
+  },
+  {
+   "seq": 18,
+   "title": "栖逸",
+   "path": "markdown/0018_栖逸.md",
+   "chars": 1157
+  },
+  {
+   "seq": 19,
+   "title": "贤媛",
+   "path": "markdown/0019_贤媛.md",
+   "chars": 3231
+  },
+  {
+   "seq": 20,
+   "title": "术解",
+   "path": "markdown/0020_术解.md",
+   "chars": 924
+  },
+  {
+   "seq": 21,
+   "title": "巧蓺",
+   "path": "markdown/0021_巧蓺.md",
+   "chars": 773
+  },
+  {
+   "seq": 22,
+   "title": "宠礼",
+   "path": "markdown/0022_宠礼.md",
+   "chars": 373
+  },
+  {
+   "seq": 23,
+   "title": "任诞",
+   "path": "markdown/0023_任诞.md",
+   "chars": 4012
+  },
+  {
+   "seq": 24,
+   "title": "简傲",
+   "path": "markdown/0024_简傲.md",
+   "chars": 1553
+  },
+  {
+   "seq": 25,
+   "title": "排调",
+   "path": "markdown/0025_排调.md",
+   "chars": 4511
+  },
+  {
+   "seq": 26,
+   "title": "轻诋",
+   "path": "markdown/0026_轻诋.md",
+   "chars": 2024
+  },
+  {
+   "seq": 27,
+   "title": "假谲",
+   "path": "markdown/0027_假谲.md",
+   "chars": 1763
+  },
+  {
+   "seq": 28,
+   "title": "黜免",
+   "path": "markdown/0028_黜免.md",
+   "chars": 611
+  },
+  {
+   "seq": 29,
+   "title": "俭啬",
+   "path": "markdown/0029_俭啬.md",
+   "chars": 492
+  },
+  {
+   "seq": 30,
+   "title": "汰侈",
+   "path": "markdown/0030_汰侈.md",
+   "chars": 1085
+  },
+  {
+   "seq": 31,
+   "title": "忿狷",
+   "path": "markdown/0031_忿狷.md",
+   "chars": 637
+  },
+  {
+   "seq": 32,
+   "title": "谗险",
+   "path": "markdown/0032_谗险.md",
+   "chars": 362
+  },
+  {
+   "seq": 33,
+   "title": "尤悔",
+   "path": "markdown/0033_尤悔.md",
+   "chars": 1347
+  },
+  {
+   "seq": 34,
+   "title": "纰漏",
+   "path": "markdown/0034_纰漏.md",
+   "chars": 781
+  },
+  {
+   "seq": 35,
+   "title": "惑溺",
+   "path": "markdown/0035_惑溺.md",
+   "chars": 690
+  },
+  {
+   "seq": 36,
+   "title": "仇隙",
+   "path": "markdown/0036_仇隙.md",
+   "chars": 831
+  }
+ ]
+}

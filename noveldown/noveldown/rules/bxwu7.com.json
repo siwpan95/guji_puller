@@ -1,0 +1,66 @@
+{
+  "id": "bxwu7.com",
+  "name": "笔下文学 bxwu7（免费镜像）",
+  "pool": "免费镜像",
+  "enabled": true,
+  "free_only": true,
+  "predecode": false,
+  "demo_url": "https://www.bxwu7.com/book_22655",
+  "notes": "★ 免费阅读镜像站（笔下文学系，老式笔趣阁模板变体），2026-12-03 为拉取《召唤梦魇》实测新增。\n\n【形态】\n  · 书籍页 `/book_{bid}` 服务端渲染：`div#info h1` 是书名（带「笔趣阁」后缀，title_pattern 清洗）；\n    作者在 `div#info` 第一个 `<p>` 内的 `<a>`（「滚开」）。\n  · 全量目录内联在书籍页：`<dd class=\"bx-*\"> <a href=\"/article/{aid}/{cid}.html\" rel=\"chapter\">`\n    （aid 为站内书号 918，cid 数字递增）。书籍页 info 区的「最新章节」不在 dd 内 → item_selector 天然排除。\n  · 章节页 `/article/{aid}/{cid}.html`：标题 `<h1 style=\"display: initial;\">` **未闭合**\n    （内嵌空 `div#readSet`，html.parser 容错后 get_text 仍可得标题）；\n    正文 `#chaptercontent > div#booktxt`，`<p>` 逐段。\n  · **长章分页**：页尾 `a[rel=next]` 文案「下一页」→ `/article/{aid}/{cid}_2.html`；\n    整章抓完（最后一页）同一位置文案变「下一章」指向下一章 cid → `same_base_id` 自动停止。\n【族站点】封面图域 bxwn7.com、bxwz7.com/article/918/ 同书同模板 → 一并收入 match。\n【书源实测】《召唤梦魇》/book_22655：目录 926 条（2026-11-30 更新，已完结）；\n  第 453 章带 _2 分页，正文 `<p>` 段落干净、无广告行残留。",
+  "match": [
+    "bxwu7.com",
+    "bxwn7.com",
+    "bxwz7.com"
+  ],
+  "book": {
+    "url_pattern": "/book_(\\d+)",
+    "info_url": "{origin}/book_{bid}",
+    "title": [
+      "div#info h1",
+      "h1"
+    ],
+    "title_pattern": "^(.*?)笔趣阁",
+    "author": [
+      "div#info p a"
+    ]
+  },
+  "catalog": {
+    "pages": {
+      "mode": "single",
+      "url": "{origin}/book_{bid}"
+    },
+    "item_selector": "dd a[rel=chapter]",
+    "id_from": {
+      "mode": "href",
+      "pattern": "/article/\\d+/(?P<cid>\\d+)\\.html"
+    },
+    "sort": "cid_numeric_asc",
+    "dedupe": "keep_first"
+  },
+  "chapter": {
+    "title_selector": "h1",
+    "content_selector": "div#booktxt",
+    "content_selectors": [
+      "div#booktxt",
+      "div#chaptercontent"
+    ],
+    "strip_selectors": [
+      "script",
+      "style",
+      "div#readSet"
+    ],
+    "next_page": {
+      "selector": "a",
+      "text_contains": "下一页",
+      "continue_when": "same_base_id",
+      "href_pattern": "/article/\\d+/(?P<cid>\\d+)(?:_\\d+)?\\.html"
+    },
+    "ad_patterns": [
+      "笔趣阁",
+      "请记住本站",
+      "最新网址",
+      "手机版阅读",
+      "笔下文学"
+    ]
+  }
+}

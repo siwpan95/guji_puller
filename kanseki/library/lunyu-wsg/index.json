@@ -1,0 +1,133 @@
+{
+ "book": {
+  "id": "lunyu-wsg",
+  "title": "论语（文硕阁）",
+  "source": "wenshuoge",
+  "ref": "https://www.wenshuoge.com/book/2/%E8%AE%BA%E8%AF%AD",
+  "license": "public-domain-claim",
+  "lang": "zh-hans"
+ },
+ "pulled_at": "2026-12-03 15:42:14",
+ "entries": [
+  {
+   "seq": 1,
+   "title": "学而篇",
+   "path": "markdown/0001_学而篇.md",
+   "chars": 691
+  },
+  {
+   "seq": 2,
+   "title": "为政篇",
+   "path": "markdown/0002_为政篇.md",
+   "chars": 854
+  },
+  {
+   "seq": 3,
+   "title": "八佾篇",
+   "path": "markdown/0003_八佾篇.md",
+   "chars": 1011
+  },
+  {
+   "seq": 4,
+   "title": "里仁篇",
+   "path": "markdown/0004_里仁篇.md",
+   "chars": 734
+  },
+  {
+   "seq": 5,
+   "title": "公冶长篇",
+   "path": "markdown/0005_公冶长篇.md",
+   "chars": 1252
+  },
+  {
+   "seq": 6,
+   "title": "雍也篇",
+   "path": "markdown/0006_雍也篇.md",
+   "chars": 1166
+  },
+  {
+   "seq": 7,
+   "title": "述而篇",
+   "path": "markdown/0007_述而篇.md",
+   "chars": 1269
+  },
+  {
+   "seq": 8,
+   "title": "泰伯篇",
+   "path": "markdown/0008_泰伯篇.md",
+   "chars": 853
+  },
+  {
+   "seq": 9,
+   "title": "子罕篇",
+   "path": "markdown/0009_子罕篇.md",
+   "chars": 1143
+  },
+  {
+   "seq": 10,
+   "title": "乡党篇",
+   "path": "markdown/0010_乡党篇.md",
+   "chars": 893
+  },
+  {
+   "seq": 11,
+   "title": "先进篇",
+   "path": "markdown/0011_先进篇.md",
+   "chars": 1497
+  },
+  {
+   "seq": 12,
+   "title": "颜渊篇",
+   "path": "markdown/0012_颜渊篇.md",
+   "chars": 1392
+  },
+  {
+   "seq": 13,
+   "title": "子路篇",
+   "path": "markdown/0013_子路篇.md",
+   "chars": 1493
+  },
+  {
+   "seq": 14,
+   "title": "宪问篇",
+   "path": "markdown/0014_宪问篇.md",
+   "chars": 1911
+  },
+  {
+   "seq": 15,
+   "title": "卫灵公篇",
+   "path": "markdown/0015_卫灵公篇.md",
+   "chars": 1306
+  },
+  {
+   "seq": 16,
+   "title": "季氏篇",
+   "path": "markdown/0016_季氏篇.md",
+   "chars": 1143
+  },
+  {
+   "seq": 17,
+   "title": "阳货篇",
+   "path": "markdown/0017_阳货篇.md",
+   "chars": 1418
+  },
+  {
+   "seq": 18,
+   "title": "微子篇",
+   "path": "markdown/0018_微子篇.md",
+   "chars": 837
+  },
+  {
+   "seq": 19,
+   "title": "子张篇",
+   "path": "markdown/0019_子张篇.md",
+   "chars": 1124
+  },
+  {
+   "seq": 20,
+   "title": "尧曰篇",
+   "path": "markdown/0020_尧曰篇.md",
+   "chars": 486
+  }
+ ]
+}

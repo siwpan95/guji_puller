@@ -2,7 +2,7 @@
   "id": "mirror-div-main-a-d0f42a",
   "name": "免费镜像 · 目录 div.main a",
   "pool": "免费镜像",
-  "enabled": true,
+  "enabled": false,
   "free_only": true,
   "predecode": false,
   "requires_js": false,
@@ -82,5 +82,6 @@
       "推荐阅读地址",
       "全文阅读推荐"
     ]
-  }
+  },
+  "disabled_reason": "2026-12-03 两轮引擎复验均失败：正文仅 253 字。站点已死或不可达（复验条件：目录≥20章+正文≥300字）。保留存根供回溯。"
 }

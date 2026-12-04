@@ -2,7 +2,7 @@
   "id": "mirror-div-div-l2-a-26cf68",
   "name": "免费镜像族 · 目录 div.div_l2 a",
   "pool": "免费镜像",
-  "enabled": true,
+  "enabled": false,
   "free_only": true,
   "predecode": false,
   "requires_js": false,
@@ -86,5 +86,6 @@
       "收藏本页",
       "加入收藏"
     ]
-  }
+  },
+  "disabled_reason": "2026-12-03 两轮引擎复验均失败：首章未抓成（empty）｜正文仅 30 字，低于阈值 50。站点已死或不可达（复验条件：目录≥20章+正文≥300字）。保留存根供回溯。"
 }

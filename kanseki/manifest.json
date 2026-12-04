@@ -55,9 +55,8 @@
       "ref": "論語",
       "license": "CC-BY-SA-3.0",
       "lang": "zh-hant",
-      "enabled": false,
-      "requires_proxy": true,
-      "note": "zh.wikisource.org 实测被网络阻断；配置标准代理环境变量（HTTPS_PROXY）后手工启用。串行抓取、明确 UA，遵守 WMF API 使用指引。"
+      "enabled": true,
+      "note": "2026-12-01 实测 zh.wikisource.org 被网络阻断（标 requires_proxy）；2026-12-03 复测直连 200 可达，启用。串行抓取、明确 UA，遵守 WMF API 使用指引。"
     },
     {
       "id": "hlm-xg",
@@ -108,6 +107,106 @@
       "lang": "zh-hans",
       "enabled": true,
       "note": "朱自清（1948 卒，中国境内公有领域）。虚阁网散文集目录（noveldown 桥接）。"
+    },
+    {
+      "id": "shijing-cp",
+      "title": "诗经（chinese-poetry）",
+      "source": "chinese-poetry",
+      "ref": "诗经/shijing.json",
+      "license": "MIT",
+      "lang": "zh-hans",
+      "enabled": true,
+      "note": "GitHub chinese-poetry/chinese-poetry（MIT）。305 篇，含国风/雅/颂分层。"
+    },
+    {
+      "id": "lunyu-cp",
+      "title": "论语（chinese-poetry）",
+      "source": "chinese-poetry",
+      "ref": "论语/lunyu.json",
+      "license": "MIT",
+      "lang": "zh-hans",
+      "enabled": true,
+      "note": "GitHub chinese-poetry/chinese-poetry（MIT）。20 篇。"
+    },
+    {
+      "id": "chuci-cp",
+      "title": "楚辞（chinese-poetry）",
+      "source": "chinese-poetry",
+      "ref": "楚辞/chuci.json",
+      "license": "MIT",
+      "lang": "zh-hans",
+      "enabled": true,
+      "note": "GitHub chinese-poetry/chinese-poetry（MIT）。"
+    },
+    {
+      "id": "caocao-cp",
+      "title": "曹操诗集（chinese-poetry）",
+      "source": "chinese-poetry",
+      "ref": "曹操诗集/caocao.json",
+      "license": "MIT",
+      "lang": "zh-hans",
+      "enabled": true,
+      "note": "GitHub chinese-poetry/chinese-poetry（MIT）。"
+    },
+    {
+      "id": "youmengying-cp",
+      "title": "幽梦影（chinese-poetry）",
+      "source": "chinese-poetry",
+      "ref": "幽梦影/youmengying.json",
+      "license": "MIT",
+      "lang": "zh-hans",
+      "enabled": true,
+      "note": "GitHub chinese-poetry/chinese-poetry（MIT）。清·张潮。"
+    },
+    {
+      "id": "gwgz-cp",
+      "title": "古文观止（chinese-poetry）",
+      "source": "chinese-poetry",
+      "ref": "蒙学/guwenguanzhi.json",
+      "license": "MIT",
+      "lang": "zh-hans",
+      "enabled": true,
+      "note": "GitHub chinese-poetry/chinese-poetry（MIT）。分卷 dict 结构，parse 拍平。"
+    },
+    {
+      "id": "tslbs-cp",
+      "title": "唐诗三百首（chinese-poetry）",
+      "source": "chinese-poetry",
+      "ref": "蒙学/tangshisanbaishou.json",
+      "license": "MIT",
+      "lang": "zh-hans",
+      "enabled": true,
+      "note": "GitHub chinese-poetry/chinese-poetry（MIT）。"
+    },
+    {
+      "id": "szbf-wsg",
+      "title": "孙子兵法（文硕阁）",
+      "source": "wenshuoge",
+      "ref": "https://www.wenshuoge.com/book/1/%E5%AD%99%E5%AD%90%E5%85%B5%E6%B3%95",
+      "license": "public-domain-claim",
+      "lang": "zh-hans",
+      "enabled": true,
+      "note": "文硕阁（约 1.4 万本公版书，站方明示可下载与二次分享）。bootstrap→index→bodyUrl 全 JSON/HTML 片段接口，2026-12-03 实测 13 章。"
+    },
+    {
+      "id": "lunyu-wsg",
+      "title": "论语（文硕阁）",
+      "source": "wenshuoge",
+      "ref": "https://www.wenshuoge.com/book/2/%E8%AE%BA%E8%AF%AD",
+      "license": "public-domain-claim",
+      "lang": "zh-hans",
+      "enabled": true,
+      "note": "文硕阁（同上）。"
+    },
+    {
+      "id": "sgxyx-wsg",
+      "title": "世说新语（文硕阁）",
+      "source": "wenshuoge",
+      "ref": "https://www.wenshuoge.com/book/4/%E4%B8%96%E8%AF%B4%E6%96%B0%E8%AF%AD",
+      "license": "public-domain-claim",
+      "lang": "zh-hans",
+      "enabled": true,
+      "note": "文硕阁（同上）。"
     }
   ]
 }

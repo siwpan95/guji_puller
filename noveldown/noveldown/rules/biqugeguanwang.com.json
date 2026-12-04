@@ -1,0 +1,59 @@
+{
+  "id": "biqugeguanwang.com",
+  "name": "笔趣阁官网 biqugeguanwang（免费镜像）",
+  "pool": "免费镜像",
+  "enabled": true,
+  "free_only": true,
+  "predecode": false,
+  "demo_url": "https://www.biqugeguanwang.com/zhm/1.html",
+  "notes": "★ 免费阅读镜像站（老式笔趣阁模板变体），2026-12-03 手工精读新增。\n\n【背景】本域在 deep 深探 + gen_family_rule 流水线中探得 43 章书籍（/quanben/11_1/），\n但生成的族草稿未过引擎复验（0 章中止）——因流水线选的样例书页形态与本域主力形态\n（/zhm/ 系）不同。改按《召唤梦魇》/zhm/1.html 手工精读建规则（该书上轮实测 924 章目录）。\n\n【形态】\n  · 书籍页 `/zhm/{bid}.html`（bid=站内书号，如 77589 系书的入口为 /zhm/1.html）：\n    书名 `h2 a`；作者在 `.info` 文本（「作者:滚开 | 更新时间:…」→ author_pattern 抽取）。\n  · 全量目录内联在书籍页：`<li data=\"N\"><a href=\"/zhm/{cid}.html\" title=\"…\">`；\n    页内 TXT/ZIP 下载链接为 /txt/11/{bid}/ 形态，item_selector 按 /zhm/ 过滤天然排除；\n    「倒序排列」是 JS 按钮，静态 HTML 顺序即正序。\n  · 章节页 `/zhm/{cid}.html`：标题取**第一个** `h2`（第二个 h2 是侧栏推荐区，select_first 天然排除）；\n    正文 `div#bodybox` 内 `<p>` 逐段（实测 93 段、无广告行混入）。\n  · 「下一页」链接指向**下一章** cid → next_page 用 same_base_id 守卫，单页章自动停。\n\n【书源实测】《召唤梦魇》/zhm/1.html：目录 926 条；第 462 章正文 30KB 页面 93 段。",
+  "match": [
+    "biqugeguanwang.com"
+  ],
+  "book": {
+    "url_pattern": "/zhm/(\\d+)\\.html",
+    "info_url": "{origin}/zhm/{bid}.html",
+    "title": [
+      "h2 a",
+      "h1"
+    ],
+    "author": [
+      ".info"
+    ],
+    "author_pattern": "作者[:：]\\s*([^\\s|　]+)"
+  },
+  "catalog": {
+    "pages": {
+      "mode": "single",
+      "url": "{origin}/zhm/{bid}.html"
+    },
+    "item_selector": "li[data] a[href*='/zhm/']",
+    "id_from": {
+      "mode": "href",
+      "pattern": "/zhm/(?P<cid>\\d+)\\.html"
+    },
+    "url_template": "{origin}/zhm/{cid}.html",
+    "sort": "cid_numeric_asc",
+    "dedupe": "keep_first"
+  },
+  "chapter": {
+    "title_selector": "h2",
+    "content_selector": "div#bodybox",
+    "strip_selectors": [
+      "script",
+      "style"
+    ],
+    "next_page": {
+      "selector": "a",
+      "text_contains": "下一页",
+      "continue_when": "same_base_id",
+      "href_pattern": "/zhm/(?P<cid>\\d+)\\.html"
+    },
+    "ad_patterns": [
+      "笔趣阁",
+      "请记住本站",
+      "最新网址",
+      "手机版阅读"
+    ]
+  }
+}

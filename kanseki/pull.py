@@ -32,12 +32,16 @@ from sources import daizhige as src_daizhige      # noqa: E402
 from sources import kanripo as src_kanripo        # noqa: E402
 from sources import wikisource as src_wikisource  # noqa: E402
 from sources import noveldown as src_noveldown    # noqa: E402
+from sources import chinese_poetry as src_chinese_poetry  # noqa: E402
+from sources import wenshuoge as src_wenshuoge    # noqa: E402
 
 SOURCES = {
     "daizhige": src_daizhige,
     "kanripo": src_kanripo,
     "wikisource": src_wikisource,
     "noveldown": src_noveldown,
+    "chinese-poetry": src_chinese_poetry,
+    "wenshuoge": src_wenshuoge,
 }
 
 LICENSE_LINES = {
@@ -50,6 +54,9 @@ LICENSE_LINES = {
     "CC-BY-SA-3.0": (
         "CC BY-SA 3.0（维基文库默认许可，部分页面为公有领域）；"
         "如重分发需署名并以同方式共享。"),
+    "MIT": (
+        "MIT（chinese-poetry/chinese-poetry 仓库明示许可）；"
+        "可自由使用、修改、再分发，须保留许可与版权声明。"),
 }
 
 

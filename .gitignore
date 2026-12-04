@@ -4,3 +4,4 @@ kanseki/.cache/
 noveldown/output/
 __pycache__/
 *.pyc
+.sources/
