@@ -1,3 +1,15 @@
+> ⚠️ **2026-12-06 语料已剥离**：本仓现在只是**抓取器**，不再存放语料。
+>
+> | 原来 | 现在 |
+> |---|---|
+> | 胡适日记五册（1910–1962，4603 篇 / 237 万字） | → [allin-PKM](https://gitee.com/siwpan98/allin-PKM)（公有领域，公开可读） |
+> | kanseki 古籍库 27 MB | → 仓外存档 `../_archive-guji_puller/library`（来源不重分发，**不公开**） |
+> | noveldown 小说语料 56 MB | → 仓外存档 `../_archive-guji_puller/output`（有版权，**不公开**） |
+>
+> 本仓保留：`cli.py`（胡适日记抓取）、`kanseki/pull.py`（按 manifest 选书拉取）、
+> `noveldown/` 引擎（已归档）、`selfcheck.py`。语料去哪了、为什么这么分，见
+> [allin-PKM 的 DATASHEET](https://gitee.com/siwpan98/allin-PKM/blob/master/DATASHEET.md)。
+
 # guji_puller · 古籍拉取器（原 hushi_twrj 胡适日记）
 
 ## 仓库角色定位（投资组合分级 ②）
