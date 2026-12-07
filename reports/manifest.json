@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "updated": "2026-12-07",
+  "source": "openalex-reports",
+  "api": "https://api.openalex.org/works",
+  "query": "China",
+  "filter": "type:report,open_access.is_oa:true",
+  "mailto": "siwpan@users.noreply.gitee.com",
+  "per_page": 50,
+  "expected_count": 50,
+  "policy": "只索引 OA 报告题录与合法链接；全文/PDF 不下载、不入库",
+  "dimensions": {
+    "content_type": "REPORT",
+    "channel": "JSON_API",
+    "rights": "OA",
+    "access": "PUBLIC_OA_LINK_ONLY",
+    "granularity": "ARTICLE"
+  }
+}

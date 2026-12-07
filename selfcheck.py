@@ -24,16 +24,18 @@ INDEX_MD = ROOT / "索引清单.md"
 PAPER_INDEX = ROOT / "papers" / "index.json"
 ESSAY_INDEX = ROOT / "essays" / "index.json"
 MAGAZINE_INDEX = ROOT / "magazines" / "index.json"
+REPORT_INDEX = ROOT / "reports" / "index.json"
 READER = ROOT / "索引阅读器.html"
 DATA_RE = re.compile(
     r'<script id="INDEX_DATA" type="application/json">(.*?)</script>', re.S)
 CHECK_NAMES = (
     "index metadata", "one-to-one mapping", "paper OA index",
     "essay metadata index", "magazine metadata index",
-    "no fulltext artifacts", "index reader",
+    "report metadata index", "no fulltext artifacts", "index reader",
 )
 FORBIDDEN = taxonomy.FORBIDDEN_CONTENT_KEYS + (
-    "abstract_inverted_index", "essay_text", "article_text", "journal_text")
+    "abstract_inverted_index", "essay_text", "article_text",
+    "journal_text", "report_text")
 
 
 def _check(condition: bool, message: str) -> None:
@@ -66,6 +68,16 @@ def _load_magazines_module():
         "guji_magazines_pull", ROOT / "magazines" / "pull.py")
     if spec is None or spec.loader is None:
         raise RuntimeError("无法加载 magazines/pull.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def _load_reports_module():
+    spec = importlib.util.spec_from_file_location(
+        "guji_reports_pull", ROOT / "reports" / "pull.py")
+    if spec is None or spec.loader is None:
+        raise RuntimeError("无法加载 reports/pull.py")
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     return mod
@@ -164,11 +176,24 @@ def check_magazine_metadata_index(payload: dict) -> None:
            "期刊题录缺 source_ref 一一映射")
 
 
+def check_report_metadata_index(payload: dict) -> None:
+    mod = _load_reports_module()
+    cfg = mod.manifest()
+    n, errors = mod.verify_index(REPORT_INDEX, cfg)
+    _check(not errors, f"报告题录校验失败: {errors[:3]}（{n} 项）")
+    report = json.loads(REPORT_INDEX.read_text(encoding="utf-8"))
+    actual = {r["id"] for r in payload["records"] if r["content_type"] == "REPORT"}
+    expected = {r["id"] for r in report["records"]}
+    _check(actual == expected, "报告题录 ↔ 统一索引未一一对应")
+    _check(all(r.get("mapping", {}).get("oa_url") for r in report["records"]),
+           "报告题录缺 OA 链接")
+
+
 def check_no_fulltext_artifacts() -> None:
     allowed = {"README.md", "manifest.json", "index.json", "pull.py"}
     for folder, index_path in (
         ("papers", PAPER_INDEX), ("essays", ESSAY_INDEX),
-        ("magazines", MAGAZINE_INDEX),
+        ("magazines", MAGAZINE_INDEX), ("reports", REPORT_INDEX),
     ):
         directory = ROOT / folder
         actual = {p.name for p in directory.iterdir() if p.is_file()}
@@ -207,6 +232,7 @@ def main() -> int:
         ("paper OA index", lambda: check_paper_oa_index(payload)),
         ("essay metadata index", lambda: check_essay_metadata_index(payload)),
         ("magazine metadata index", lambda: check_magazine_metadata_index(payload)),
+        ("report metadata index", lambda: check_report_metadata_index(payload)),
         ("no fulltext artifacts", check_no_fulltext_artifacts),
         ("index reader", lambda: check_index_reader(payload)),
     )

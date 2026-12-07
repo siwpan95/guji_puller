@@ -79,9 +79,9 @@ python -m unittest discover -s tests -v     # 分类 / 索引 / 题录 / 阅读�
 **入口改为 `索引阅读器.html`**（双击即用、按四维筛选、外链直达来源）。旧 `阅读器.html`
 依赖已剥离的语料目录，保留为历史构建脚本产物，不再作为当前入口。
 
-本机实测（2026-12-07）：索引共 **678 条 / 启用 640**，其中胡适日记 5、
-kanseki 21、noveldown 规则 312、论文 OA 题录 20、作文题录 300、期刊题录 20。索引记录禁止出现
-`body/text/content/fulltext/abstract_inverted_index/essay_text/article_text/journal_text` 键；测试样本可保留，全文一律不入库。
+本机实测（2026-12-07）：索引共 **728 条 / 启用 690**，其中胡适日记 5、
+kanseki 21、noveldown 规则 312、论文 OA 题录 20、作文题录 300、期刊题录 20、报告题录 50。索引记录禁止出现
+`body/text/content/fulltext/abstract_inverted_index/essay_text/article_text/journal_text/report_text` 键；测试样本可保留，全文一律不入库。
 
 ### 论文 OA 题录（P1）
 
@@ -123,6 +123,19 @@ python magazines/pull.py verify
 留作后续浏览器路线；本链路以 OpenAlex Sources 的可复现 200 响应为准。
 题录落位 `MAGAZINE / JSON_API / UNKNOWN / BOOK`（刊级记录，不是单篇）。
 
+### 报告 / 白皮书题录（P2-B）
+
+`reports/` 走 OpenAlex Works 的 `type:report,open_access.is_oa:true`，只索引题录 + OA 链接，
+不下载 PDF / 全文：
+
+```bash
+python reports/pull.py fetch --limit 50
+python reports/pull.py verify
+```
+
+百科/工具书原方案本机不可复现（`zh.wikipedia.org` API 超时、`wikidata.org` 连接重置），
+故 P2-B 改选报告线。样本查询 `China`，50 条；`type` 字段原样保留以区分报告/工作论文。
+
 ## 目录结构
 
 ```
@@ -136,7 +149,8 @@ guji_puller/
 ├── papers/                     ← 论文 OA 题录（只题录 + OA 链接）
 ├── essays/                     ← 作文题录（只 scores.txt，无正文）
 ├── magazines/                  ← 期刊题录（刊级元数据，无正文/PDF/影像）
-├── tests/                      ← 分类 / 索引 / 论文 / 作文 / 期刊 / 阅读器测试
+├── reports/                    ← 报告题录（只 OA 题录，无全文/PDF）
+├── tests/                      ← 分类 / 索引 / 论文 / 作文 / 期刊 / 报告 / 阅读器测试
 ├── selfcheck.py                ← 无头自检（抓取器 + 索引 + 阅读器）
 ├── crawl/                      ← build_all.py（历史语料构建）+ build_index_reader.py
 ├── kanseki/                    ← 古籍拉取子系统（manifest 选书制）
@@ -169,6 +183,7 @@ guji_puller/
 python papers/pull.py fetch --limit 20   # 论文 OA 题录（只题录）
 python essays/pull.py fetch              # 作文题录（只 scores.txt）
 python magazines/pull.py fetch           # 期刊题录（刊级元数据）
+python reports/pull.py fetch             # 报告题录（只 OA 题录）
 python index.py build                    # 统一索引清单
 python crawl/build_index_reader.py       # 索引阅读器
 python selfcheck.py                      # 全量自检
