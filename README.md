@@ -57,7 +57,8 @@ python kanseki/pull.py list|pull|verify   # 列书目 / 拉取 / 对账
 
 **noveldown 子系统**（`noveldown/`）：原 novel-down 网文爬虫引擎整树并入
 （dev-toolkit `archive/novel-down` @20ed66dd，原仓 siwpan/novel-down 退役归档）。
-**311 条站点规则**（273 启用，覆盖 570+ 域名；2026-12-03 镜像池大扩容）含文库型古籍站
+本机实测（2026-12-07）：规则 JSON **312 条**（274 启用；正版 37 / 镜像 272 / 根级 3）。
+README 旧值 311/273 已陈旧，**以实测为准**。规则含文库型古籍站
 （虚阁网 = 胡适日记同源站、汉典古籍经史子集），
 字体反爬解码 / 六层免费拦截 / 断点续爬能力随引擎收入。依赖独立
 （`pip install -r noveldown/requirements.txt`），GUI 与打包已裁剪，不影响主线零依赖。
@@ -70,8 +71,13 @@ python kanseki/pull.py list|pull|verify   # 列书目 / 拉取 / 对账
 
 ```bash
 python index.py build                       # 生成 索引清单.json + 索引清单.md
-python -m unittest discover -s tests -v     # 分类与索引机械自检
+python crawl/build_index_reader.py          # 生成单文件 索引阅读器.html（零外链）
+python selfcheck.py                         # 抓取器 + 索引 + 阅读器自检
+python -m unittest discover -s tests -v     # 分类 / 索引 / 题录 / 阅读器单元测试
 ```
+
+**入口改为 `索引阅读器.html`**（双击即用、按四维筛选、外链直达来源）。旧 `阅读器.html`
+依赖已剥离的语料目录，保留为历史构建脚本产物，不再作为当前入口。
 
 本机实测（2026-12-07）：索引共 **358 条 / 启用 320**，其中胡适日记 5、
 kanseki 21、noveldown 规则 312、论文 OA 题录 20。索引记录禁止出现
@@ -93,26 +99,25 @@ python papers/pull.py verify
 
 ```
 guji_puller/
-├── 阅读器.html                 ← 总集阅读器（4898 篇 = 胡适日记 + kanseki 古籍）
-├── cli.py                      ← allin 生成 CLI（info/version/selfcheck/launch）
+├── 索引阅读器.html              ← 当前入口：四维筛选 + 一一映射（只索引，无正文）
+├── cli.py                      ← allin 生成 CLI（info/version/index/selfcheck/launch）
 ├── taxonomy.py                 ← 四维分类口径与来源映射
 ├── index.py                    ← 索引清单生成器（只元数据，无正文）
 ├── 索引清单.json / .md          ← 一一对应索引（机器 / 人读）
 ├── docs/内容分类体系.md         ← 分类口径与数据纪律
 ├── papers/                     ← 论文 OA 题录（只题录 + OA 链接）
-├── tests/                      ← 分类、索引、论文题录单元测试
-├── selfcheck.py                ← 无头自检（抓取器 + 索引一致性）
-├── 1910-1917/ 1950-1953/       ← 胡适日记结构化分册
-├── 全编OCR-1919-1949/ 全编OCR-1954-1962/   ← 全编 OCR 卷
-├── 辑补-网络连载/               ← 辑补卷（B 站 412 指纹风控踩坑记录见其 README）
-├── crawl/                      ← 总集构建 + 端到端校验
+├── tests/                      ← 分类 / 索引 / 题录 / 阅读器单元测试
+├── selfcheck.py                ← 无头自检（抓取器 + 索引 + 阅读器）
+├── crawl/                      ← build_all.py（历史语料构建）+ build_index_reader.py
 ├── kanseki/                    ← 古籍拉取子系统（manifest 选书制）
 │   ├── manifest.json           ← 书目清单
 │   ├── pull.py / verify.py     ← 统一 CLI 与对账
 │   ├── sources/                ← daizhige / kanripo / wikisource / noveldown 适配器
-│   └── library/                ← 落地（一书一目录，进 git）
-├── noveldown/                  ← 原 novel-down 引擎（规则驱动拉取，161 站点规则）
+│   └── library/                ← 本地语料留档，gitignore，不重分发
+├── noveldown/                  ← 原 novel-down 引擎（本机实测 312 条规则 JSON）
 └── pdf/                        ← 影印本与 OCR 脚本（gitignore）
+
+# 胡适日记分册、全编 OCR、辑补卷及 kanseki/library 已剥离出仓；本仓不再存放语料。
 ```
 
 ## 技术要点
@@ -131,25 +136,28 @@ guji_puller/
 ## 复现
 
 ```bash
-cd 1910-1917/crawl && python fetch.py --all && python parse.py && python dl_images.py && python gen_txt.py
-cd ../../1950-1953/crawl && python fetch.py && python verify.py --dl-img && python parse.py
-cd ../../辑补-网络连载/crawl && python fetch_bili_browser.py && python dl_images.py && python parse_bili.py
-python kanseki/pull.py pull --all && python kanseki/pull.py verify
-cd crawl && python build_all.py && python verify_all.py
-python selfcheck.py
+python papers/pull.py fetch --limit 20   # 论文 OA 题录（只题录）
+python index.py build                    # 统一索引清单
+python crawl/build_index_reader.py       # 索引阅读器
+python selfcheck.py                      # 全量自检
+python -m unittest discover -s tests -v
 ```
 
-## 阅读器功能
+历史语料抓取命令（`1910-1917/crawl` 等）随语料剥离不再在本仓复现；抓取器代码保留。
 
-- 侧边栏：分册 → 卷/年份 → 条目，三级可折叠；kanseki 古籍按「篇目」分组
-- 全文搜索（标题 + 正文），命中高亮，实时显示匹配数
-- `←` `→` 翻上一篇/下一篇；`A-` `A+` 调字号；窄屏抽屉式目录
-- 通过 `#id` 锚点记忆当前篇目
+## 阅读器功能（索引阅读器）
+
+- 四维筛选：内容体裁 / 来源通道 / 权利 / 粒度，chip 可多选
+- 搜索：标题 / id / 来源 / DOI / OA 链接，实时显示命中数
+- 每条记录展示一一映射，可点击直达来源 / OA 链接
+- 单文件零外链、窄屏单列、按钮 ≥44px、输入框 ≥16px、适配底部安全区
+- **不展示正文**：只展示索引元数据，正文一律不入库
 
 ## 说明
 
-内容为第三方站点/开源数据集已公开的文献资料，仅作个人学习研究用的本地存档。
-古籍来源许可各异（公有领域主张 / CC BY-SA），随书附「来源许可.md」标注，重分发前查阅 kanseki/README。
+本仓只保留抓取器、分类口径与索引；**可拉取内容一律不入库、不做仓外专门存档**，
+测试样本可保留。古籍来源许可各异（公有领域主张 / CC BY-SA），随书附「来源许可.md」标注，
+重分发前查阅 kanseki/README；论文只索引题录与合法 OA 链接，不下载全文。
 
 ## 许可
 

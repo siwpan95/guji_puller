@@ -167,7 +167,7 @@ def classify_noveldown_rules(rules_root: Path) -> list[dict]:
             "local_body": False,
             "risk": "MEDIUM" if pool == "免费镜像" else "LOW",
             "mapping": {
-                "rule_file": path.relative_to(rules_root.parent.parent).as_posix(),
+                "rule_file": path.relative_to(rules_root.parent.parent.parent).as_posix(),
                 "demo_url": raw.get("demo_url", ""),
                 "domains": raw.get("match", []),
             },

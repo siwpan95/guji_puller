@@ -1,368 +1,163 @@
-"""Headless self-check for guji_puller（原 hushi_twrj，胡适日记 + kanseki 古籍）.
+"""Headless self-check for guji_puller（2026-12-07 抓取器 + 索引口径）。
 
-The project's only logic entry is ``crawl/build_all.py``: it merges every
-``index.json`` + ``markdown/*.md`` into the single-file reader
-``阅读器.html``.  Importing it would rewrite that 7 MB artifact, so this
-self-check runs the real build script with its one output file redirected into
-a temporary directory (the project copy is verified untouched afterwards) and
-then checks the resulting payload against the source data.
+语料已剥离，旧的自检依赖 1910-1917/ 等目录会失败；本版改为校验真正留在仓内的东西：
+四维分类、只索引纪律、一一映射、论文 OA 题录、单文件索引阅读器。
 
-Two shims are installed only for the duration of the build run:
-  * ``open()`` on the reader path is redirected to a temp file, so the
-    committed artifact is never touched;
-  * ``glob.glob()`` answers this script's ``<seq>_*.md`` patterns from one
-    cached ``listdir`` per directory.  The build calls glob once per item
-    (4603 times) over a 2913-file directory, which costs ~30 s; the cached
-    resolver returns the same candidate files and keeps the run well under
-    the 30 s budget.
-
-Run from the project root:  python selfcheck.py
+Run from anywhere:  python selfcheck.py
 """
-import builtins
-import contextlib
-import glob as globmod
-import io
+from __future__ import annotations
+
+import importlib.util
 import json
-import os
 import re
-import runpy
 import sys
-import tempfile
+from pathlib import Path
 
-ROOT = os.path.dirname(os.path.abspath(__file__))
-BUILD_SCRIPT = os.path.join(ROOT, "crawl", "build_all.py")
-READER = os.path.join(ROOT, "阅读器.html")
+ROOT = Path(__file__).resolve().parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
 
-if (sys.stdout.encoding or "").lower().replace("-", "") != "utf8":
-    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+import taxonomy  # noqa: E402
 
-# (book id, directory, group key, image prefix, documented count, documented chars)
-BOOKS = (
-    ("lx", "1910-1917", "vol_label", "1910-1917/images/", 1006, 448391),
-    ("tw", "1950-1953", "year", "1950-1953/images/", 235, 62630),
-    ("bl", "辑补-网络连载", "year", "辑补-网络连载/images/", 69, 31586),
-    ("oc", "全编OCR-1919-1949", "year", "", 2913, 1596966),
-    ("oc2", "全编OCR-1954-1962", "year", "", 380, 229377),
-)
-BOOK_NAME = {
-    "lx": "留学日记（1910—1917）",
-    "tw": "晚年日记（1950—1953）",
-    "bl": "辑补卷（网络连载）",
-    "oc": "全编 OCR（1919—1949）",
-    "oc2": "全编 OCR（1954—1962）",
-}
-TAG_RE = re.compile(r"</?(?:p|div|span|br|figure|img|figcaption)\b")
-IMG_RE = re.compile(r"!\[[^\]]*\]\(([^)]+)\)")
+INDEX_JSON = ROOT / "索引清单.json"
+INDEX_MD = ROOT / "索引清单.md"
+PAPER_INDEX = ROOT / "papers" / "index.json"
+READER = ROOT / "索引阅读器.html"
 DATA_RE = re.compile(
-    r'<script id="DATA" type="application/json">(.*?)</script>', re.S)
-CHECK_NAMES = ("source index", "build payload", "bodies round trip",
-               "html round trip", "images and leftovers")
+    r'<script id="INDEX_DATA" type="application/json">(.*?)</script>', re.S)
+CHECK_NAMES = (
+    "index metadata", "one-to-one mapping", "paper OA index",
+    "no fulltext artifacts", "index reader",
+)
+FORBIDDEN = taxonomy.FORBIDDEN_CONTENT_KEYS + ("abstract_inverted_index",)
 
 
-def _check(condition, message):
+def _check(condition: bool, message: str) -> None:
     if not condition:
         raise AssertionError(message)
 
 
-def load_index(book_dir):
-    path = os.path.join(ROOT, book_dir, "index.json")
-    with open(path, encoding="utf-8") as fh:
-        return json.load(fh)["items"]
+def _load_papers_module():
+    spec = importlib.util.spec_from_file_location(
+        "guji_papers_pull", ROOT / "papers" / "pull.py")
+    if spec is None or spec.loader is None:
+        raise RuntimeError("无法加载 papers/pull.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
 
 
-def source_candidates(table, seq, date):
-    """File names build_all.load() would consider for one item."""
-    names = table.get(f"{seq:03d}")
-    if not names and date:
-        names = table.get(str(date))
-    return names or []
+def _count_rules() -> int:
+    return len(list((ROOT / "noveldown" / "noveldown" / "rules").rglob("*.json")))
 
 
-def run_build():
-    """Execute crawl/build_all.py with 阅读器.html redirected to a temp file."""
-    stat_before = os.stat(READER) if os.path.exists(READER) else None
-    captured = io.StringIO()
-    real_open = builtins.open
-    real_glob = globmod.glob
-    cache = {}
+def check_index_metadata() -> dict:
+    payload = json.loads(INDEX_JSON.read_text(encoding="utf-8"))
+    records = payload.get("records", [])
+    _check(payload.get("schema_version") == "1.0", "索引 schema_version 不是 1.0")
+    _check(bool(records), "索引为空")
+    ids = [r["id"] for r in records]
+    _check(len(ids) == len(set(ids)), "索引 id 重复")
 
-    def fast_glob(pattern):
-        directory, name = os.path.split(pattern)
-        if name.endswith("_*.md"):
-            prefix = name[:-len("*.md")]
-            if directory not in cache:
-                table = {}
-                try:
-                    for entry in os.listdir(directory):
-                        if entry.endswith(".md") and "_" in entry:
-                            table.setdefault(
-                                entry.split("_", 1)[0] + "_", []).append(entry)
-                except OSError:
-                    return real_glob(pattern)
-                cache[directory] = table
-            return [os.path.join(directory, entry)
-                    for entry in cache[directory].get(prefix, [])]
-        return real_glob(pattern)
+    for r in records:
+        taxonomy.validate_record(r)
+        leaked = [k for k in FORBIDDEN if k in r]
+        _check(not leaked, f"{r['id']}: 索引含禁止键 {leaked}")
+        _check(r.get("local_body") is False, f"{r['id']}: local_body 必须为 false")
+        _check(bool(r.get("mapping")), f"{r['id']}: 缺一一对应 mapping")
 
-    with tempfile.TemporaryDirectory() as tmp:
-        temp_html = os.path.join(tmp, "阅读器.html")
+    summary = payload.get("summary", {})
+    _check(summary.get("total") == len(records), "summary.total 与记录数不符")
+    _check(summary.get("enabled") == sum(1 for r in records if r.get("enabled")),
+           "summary.enabled 与记录数不符")
+    for key, dim in (("by_content_type", "content_type"), ("by_channel", "channel"),
+                     ("by_rights", "rights"), ("by_granularity", "granularity")):
+        actual: dict[str, int] = {}
+        for r in records:
+            actual[r[dim]] = actual.get(r[dim], 0) + 1
+        _check(summary.get(key) == actual, f"summary.{key} 与分布不符")
 
-        def guarded_open(file, mode="r", *args, **kwargs):
-            try:
-                is_reader = os.path.abspath(os.fspath(file)) == READER
-            except TypeError:
-                is_reader = False
-            if is_reader and any(ch in mode for ch in "wax+"):
-                return real_open(temp_html, mode, *args, **kwargs)
-            return real_open(file, mode, *args, **kwargs)
-
-        builtins.open = guarded_open
-        globmod.glob = fast_glob
-        try:
-            with contextlib.redirect_stdout(captured):
-                namespace = runpy.run_path(BUILD_SCRIPT, run_name="__main__")
-        finally:
-            builtins.open = real_open
-            globmod.glob = real_glob
-        with open(temp_html, encoding="utf-8") as fh:
-            built_html = fh.read()
-
-    stat_after = os.stat(READER) if os.path.exists(READER) else None
-    _check(stat_before == stat_after,
-           "the real 阅读器.html was modified by the build run")
-    return namespace, built_html, captured.getvalue()
-
-
-def check_source_index():
-    """index.json ↔ markdown coverage, dense seq numbering, sane metadata."""
-    for book_id, book_dir, group_key, _prefix, count, _chars in BOOKS:
-        items = load_index(book_dir)
-        _check(len(items) == count,
-               f"{book_id}: index has {len(items)} items, documented {count}")
-        seqs = [it["seq"] for it in items]
-        _check(seqs == sorted(seqs) and len(set(seqs)) == count,
-               f"{book_id}: seq values are not {count} ascending unique numbers")
-        _check(max(seqs) - min(seqs) + 1 == count,
-               f"{book_id}: seq range {min(seqs)}-{max(seqs)} has gaps")
-        markdown_dir = os.path.join(ROOT, book_dir, "markdown")
-        names = os.listdir(markdown_dir)
-        by_seq = {int(m.group(1)) for m in
-                  (re.match(r"^(\d+)_", n) for n in names) if m}
-        by_date = {m.group(1) for m in
-                   (re.match(r"^(\d{4}-\d{2}-\d{2})_", n) for n in names) if m}
-        missing = [it["seq"] for it in items
-                   if it["seq"] not in by_seq
-                   and not (it.get("date") and it["date"] in by_date)]
-        _check(not missing,
-               f"{book_id}: {len(missing)} items have no markdown, e.g. {missing[:3]}")
-        for item in items:
-            _check(item.get("title"), f"{book_id}-{item['seq']}: empty title")
-            _check("chars" in item and int(item["chars"]) >= 0,
-                   f"{book_id}-{item['seq']}: missing/negative chars count")
-            if group_key == "year":
-                _check("year" in item,
-                       f"{book_id}-{item['seq']}: missing year group")
-
-
-def markdown_table(book_dir):
-    """prefix -> [file names] from one listdir, matching build_all's patterns."""
-    directory = os.path.join(ROOT, book_dir, "markdown")
-    table = {}
-    for entry in os.listdir(directory):
-        if entry.endswith(".md") and "_" in entry:
-            table.setdefault(entry.split("_", 1)[0], []).append(entry)
-    return directory, table
-
-
-def body_of(directory, entry, img_prefix):
-    with open(os.path.join(directory, entry), encoding="utf-8") as fh:
-        text = fh.read()
-    body = text.split("---\n", 1)[1].strip() if "---\n" in text else text
-    return body.replace("../images/", img_prefix)
-
-
-def check_payload(namespace):
-    """build_all payload aggregates, ordering and group normalisation."""
-    payload = namespace["payload"]
-    items = payload["items"]
-    _check([b["id"] for b in payload["books"][:5]] == ["lx", "oc", "bl", "tw", "oc2"],
-           f"unexpected book order: {[b['id'] for b in payload['books']]}")
-    _check(all(b["id"].startswith("K-") for b in payload["books"][5:]),
-           "books after the five Hu Shi volumes must all be kanseki (K-*)")
-    total_chars = 0
-    for book_id, book_dir, _group_key, _prefix, count, chars in BOOKS:
-        index_items = load_index(book_dir)
-        book = next(b for b in payload["books"] if b["id"] == book_id)
-        _check(book["count"] == count,
-               f"{book_id}: book count {book['count']} != {count}")
-        _check(book["chars"] == chars,
-               f"{book_id}: book chars {book['chars']} != documented {chars}")
-        index_chars = sum(it["chars"] for it in index_items)
-        _check(book["chars"] == index_chars,
-               f"{book_id}: book chars {book['chars']} != index sum {index_chars}")
-        total_chars += book["chars"]
-        book_items = [it for it in items if it["id"].startswith(book_id + "-")]
-        _check(len(book_items) == count,
-               f"{book_id}: payload carries {len(book_items)} items != {count}")
-        for it in book_items:
-            _check(it["book"] == BOOK_NAME[book_id],
-                   f"{it['id']}: wrong book label {it['book']!r}")
-            _check(bool(it["title"]), f"{it['id']}: empty title")
-            _check(isinstance(it["body"], str), f"{it['id']}: body is not text")
-            _check("url" in it, f"{it['id']}: missing url")
-            _check(it["chars"] >= 0, f"{it['id']}: negative chars")
-            if book_id == "lx":
-                _check(bool(it["group"]), f"{it['id']}: empty vol group")
-            else:
-                _check(it["group"].endswith("年") or it["group"] == "日期未标",
-                       f"{it['id']}: bad group {it['group']!r}")
-
-    kj_items = [it for it in items if it["id"].startswith("K-")]
-    _check(len(items) == sum(b[4] for b in BOOKS) + len(kj_items),
-           f"payload has {len(items)} items")
-    _check(sum(it["chars"] for it in items if not it["id"].startswith("K-"))
-           == total_chars,
-           "item chars do not add up to the book chars")
-    _check(total_chars == 2368950,
-           f"total chars {total_chars} != documented 2368950")
-    # kanseki 古籍条目：chars 与 library index.json 一致、正文非空
-    import glob as _glob
-    kj_expected = {}
-    for p in _glob.glob(os.path.join(ROOT, "kanseki", "library", "*", "index.json")):
-        m = json.load(open(p, encoding="utf-8"))
-        for e in m["entries"]:
-            kj_expected[f"K-{os.path.basename(os.path.dirname(p))}-{e['seq']}"] = e["chars"]
-    _check(all(it["id"] in kj_expected for it in kj_items),
-           "kanseki items not present in kanseki/library index.json")
-    _check(all(kj_expected[it["id"]] == it["chars"] for it in kj_items),
-           "kanseki item chars diverge from library index.json")
-    _check(all(it["body"].strip() for it in kj_items),
-           "empty kanseki bodies")
-    ids = [it["id"] for it in items]
-    _check(len(set(ids)) == len(ids), "duplicate item ids in the payload")
-    nonempty = sum(1 for it in items if it["body"].strip())
-    _check(nonempty >= len(items) - 50,
-           f"only {nonempty}/{len(items)} bodies carry text")
-
-    index_titles = {b[0]: {it["seq"]: it["title"]
-                           for it in load_index(b[1])} for b in BOOKS}
-    for book_id in ("oc", "oc2"):
-        rows = [(it["year"] or 9999, it["seq"])
-                for it in items if it["id"].startswith(book_id + "-")]
-        _check(rows == sorted(rows), f"{book_id}: items are not year/seq sorted")
-        for it in (it for it in items if it["id"].startswith(book_id + "-")):
-            title = index_titles[book_id].get(it["seq"])
-            _check(title is not None and it["title"].startswith(title),
-                   f"{it['id']}: title does not start with the index title")
-    _check(re.match(r"^\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}$",
-                    payload["crawled_at"]) is not None,
-           f"bad crawled_at: {payload['crawled_at']!r}")
+    md = INDEX_MD.read_text(encoding="utf-8")
+    _check(str(len(records)) in md, "索引清单.md 总数与 JSON 不同步")
     return payload
 
 
-def check_html_round_trip(payload, html):
-    """The payload embedded in the generated HTML parses back unchanged."""
-    _check('__DATA__' not in html, "unreplaced __DATA__ placeholder")
-    _check('__CRAWL__' not in html, "unreplaced __CRAWL__ placeholder")
-    _check("古籍存档 · 离线阅读器" in html, "generated HTML lost its title")
+def check_one_to_one(payload: dict) -> None:
+    records = payload["records"]
+    manifest = json.loads((ROOT / "kanseki" / "manifest.json").read_text(encoding="utf-8"))
+    expected_k = {f"K-{b['id']}" for b in manifest["books"]}
+    actual_k = {r["id"] for r in records if r["id"].startswith("K-")}
+    _check(actual_k == expected_k, "kanseki manifest ↔ 索引未一一对应")
+
+    expected_h = {f"H-{bid}" for bid, *_ in taxonomy.HUSHI_BOOKS}
+    actual_h = {r["id"] for r in records if r["id"].startswith("H-")}
+    _check(actual_h == expected_h, "胡适日记分册 ↔ 索引未一一对应")
+
+    rules = _count_rules()
+    actual_n = sum(1 for r in records if r["id"].startswith("N-"))
+    _check(actual_n == rules, f"noveldown 规则 {rules} 条，索引 {actual_n} 条")
+    for r in records:
+        if r["id"].startswith("N-"):
+            rel = r["mapping"].get("rule_file", "")
+            _check((ROOT / rel).is_file(), f"{r['id']}: 规则文件不存在 {rel}")
+
+
+def check_paper_oa_index(payload: dict) -> None:
+    mod = _load_papers_module()
+    n, errors = mod.verify_index(PAPER_INDEX)
+    _check(not errors, f"论文题录校验失败: {errors[:3]}（{n} 项）")
+    paper = json.loads(PAPER_INDEX.read_text(encoding="utf-8"))
+    actual = {r["id"] for r in payload["records"] if r["content_type"] == "PAPER"}
+    expected = {r["id"] for r in paper["records"]}
+    _check(actual == expected, "论文题录 ↔ 统一索引未一一对应")
+    _check(all(r.get("mapping", {}).get("oa_url") for r in paper["records"]),
+           "论文题录缺 OA 链接")
+
+
+def check_no_fulltext_artifacts() -> None:
+    allowed = {"README.md", "manifest.json", "index.json", "pull.py"}
+    papers_dir = ROOT / "papers"
+    actual = {p.name for p in papers_dir.iterdir() if p.is_file()}
+    _check(actual <= allowed, f"papers/ 出现额外文件 {sorted(actual - allowed)}")
+    _check(not (papers_dir / "fulltext").exists(), "papers/fulltext 不应存在")
+    raw = PAPER_INDEX.read_text(encoding="utf-8")
+    _check("abstract_inverted_index" not in raw, "摘要倒置索引不得入库")
+    for key in FORBIDDEN:
+        _check(f'"{key}":' not in raw, f"论文题录含禁止键 {key}")
+
+
+def check_index_reader(payload: dict) -> None:
+    html = READER.read_text(encoding="utf-8")
     match = DATA_RE.search(html)
-    _check(match is not None, "generated HTML has no DATA block")
+    _check(match is not None, "索引阅读器缺 INDEX_DATA 数据块")
     parsed = json.loads(match.group(1))
-    _check(parsed == payload, "DATA block does not round-trip to the payload")
-    _check(len(parsed["items"]) == len(payload["items"]),
-           f"DATA block carries {len(parsed['items'])} items")
-    _check(len(html.encode("utf-8")) > 3_000_000,
-           "generated HTML is suspiciously small")
+    _check(parsed == payload, "索引阅读器内嵌数据与索引清单不同步")
+    _check("索引阅读器" in html and "四维" in html, "索引阅读器缺统一口径说明")
+    _check("content_type" in html and "granularity" in html,
+           "索引阅读器缺四维筛选")
+    skeleton = DATA_RE.sub("", html)
+    _check("<script src=" not in skeleton and "<link " not in skeleton,
+           "索引阅读器含外部依赖（数据块内的规则证据文本不计）")
 
 
-def check_bodies_and_images(payload):
-    """Every payload body is the markdown body of its source; images resolve."""
-    items = payload["items"]
-    index_dates = {b[0]: {it["seq"]: it.get("date")
-                          for it in load_index(b[1])} for b in BOOKS}
-    verified = 0
-    for book_id, book_dir, _group_key, prefix, _count, _chars in BOOKS:
-        directory, table = markdown_table(book_dir)
-        cache = {}
-        for item in (it for it in items if it["id"].startswith(book_id + "-")):
-            date = index_dates[book_id].get(item["seq"])
-            candidates = source_candidates(table, item["seq"], date)
-            _check(candidates,
-                   f"{item['id']}: no markdown source for seq/date")
-            bodies = set()
-            for entry in candidates:
-                if entry not in cache:
-                    cache[entry] = body_of(directory, entry, prefix)
-                bodies.add(cache[entry])
-            _check(item["body"] in bodies,
-                   f"{item['id']}: body is not derived from its markdown source")
-            verified += 1
-    kj_count = sum(1 for it in items if it["id"].startswith("K-"))
-    _check(verified == len(items) - kj_count,
-           f"verified {verified} bodies, payload has {len(items) - kj_count} non-kanseki")
-
-    refs = set()
-    bodies = []
-    for item in items:
-        bodies.append(item["body"])
-        for ref in IMG_RE.findall(item["body"]):
-            if "/images/" in ref or ref.startswith("images/"):
-                refs.add(ref)
-    _check(len(refs) > 0, "no image references found in the payload")
-    image_dirs = ["1910-1917/images", "1950-1953/images", "辑补-网络连载/images"]
-    missing = []
-    for ref in refs:
-        if os.path.exists(os.path.join(ROOT, ref)):
-            continue
-        name = ref.split("/")[-1]
-        if any(os.path.exists(os.path.join(ROOT, d, name)) for d in image_dirs):
-            continue
-        missing.append(ref)
-    _check(not missing,
-           f"{len(missing)} image refs unresolved, e.g. {missing[:3]}")
-
-    joined = "".join(bodies)
-    leaked = len(TAG_RE.findall(joined))
-    _check(leaked == 0, f"{leaked} unparsed HTML tags left in bodies")
-    _check("[[IMG:" not in joined, "unrendered [[IMG:]] placeholder left")
-
-
-def main():
+def main() -> int:
     try:
-        check_source_index()
-    except AssertionError as exc:
-        print(f"FAIL: source data: {exc}")
-        return 1
-    except Exception as exc:  # noqa: BLE001 - report any unexpected error
-        print(f"FAIL: source data: {type(exc).__name__}: {exc}")
-        return 1
-
-    try:
-        namespace, html, captured = run_build()
-    except AssertionError as exc:
-        print(f"FAIL: build run: {exc}")
-        return 1
+        payload = check_index_metadata()
     except Exception as exc:  # noqa: BLE001
-        print(f"FAIL: build run: {type(exc).__name__}: {exc}")
+        print(f"FAIL: index metadata: {type(exc).__name__}: {exc}")
         return 1
-    if "payload" not in namespace:
-        print("FAIL: build run: script produced no payload")
-        return 1
-
-    payload = namespace["payload"]
-    try:
-        check_payload(namespace)
-        check_html_round_trip(payload, html)
-        check_bodies_and_images(payload)
-    except AssertionError as exc:
-        print(f"FAIL: build output: {exc}")
-        print("--- build log ---")
-        print(captured.strip())
-        return 1
-    except Exception as exc:  # noqa: BLE001
-        print(f"FAIL: build output: {type(exc).__name__}: {exc}")
-        return 1
-
+    checks = (
+        ("one-to-one mapping", lambda: check_one_to_one(payload)),
+        ("paper OA index", lambda: check_paper_oa_index(payload)),
+        ("no fulltext artifacts", check_no_fulltext_artifacts),
+        ("index reader", lambda: check_index_reader(payload)),
+    )
+    for name, fn in checks:
+        try:
+            fn()
+        except Exception as exc:  # noqa: BLE001
+            print(f"FAIL: {name}: {type(exc).__name__}: {exc}")
+            return 1
     print("selfcheck ok: " + ", ".join(CHECK_NAMES))
     return 0
 

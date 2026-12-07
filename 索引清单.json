@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "built_at": "2026-12-07 13:01:36",
+ "built_at": "2026-12-07 13:02:51",
  "policy": "只索引、不入库正文；不做仓外专门存档；测试样本可保留。每条记录均带 mapping，指向 manifest / 规则文件 / 源 URL，便于一一查找。",
  "dimensions": {
   "content_type": [
@@ -657,7 +657,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/biquge.com.co.json",
+    "rule_file": "noveldown/noveldown/rules/biquge.com.co.json",
     "demo_url": "https://www.biquge.com.co/book/55428",
     "domains": [
      "biquge.com.co"
@@ -680,7 +680,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/biqugeguanwang.com.json",
+    "rule_file": "noveldown/noveldown/rules/biqugeguanwang.com.json",
     "demo_url": "https://www.biqugeguanwang.com/zhm/1.html",
     "domains": [
      "biqugeguanwang.com"
@@ -703,7 +703,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/bxwu7.com.json",
+    "rule_file": "noveldown/noveldown/rules/bxwu7.com.json",
     "demo_url": "https://www.bxwu7.com/book_22655",
     "domains": [
      "bxwu7.com",
@@ -728,7 +728,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/17k.com.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/17k.com.json",
     "demo_url": "https://www.17k.com/book/3631088.html",
     "domains": [
      "17k.com"
@@ -751,7 +751,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/360kuai-xrz.com.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/360kuai-xrz.com.json",
     "demo_url": "https://www.360kuai.com/pc/payread?type=story&channel=minzjqwjlywzcllz",
     "domains": [
      "360kuai.com",
@@ -776,7 +776,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/chuangshi.qq.com.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/chuangshi.qq.com.json",
     "demo_url": "https://chuangshi.qq.com/detail/60754862",
     "domains": [
      "chuangshi.qq.com"
@@ -799,7 +799,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/ciweimao.com.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/ciweimao.com.json",
     "demo_url": "https://www.ciweimao.com/book/100144407",
     "domains": [
      "ciweimao.com"
@@ -822,7 +822,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/ciyuanji.com.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/ciyuanji.com.json",
     "demo_url": "https://www.ciyuanji.com/chapter/1288_2186094.html",
     "domains": [
      "ciyuanji.com"
@@ -845,7 +845,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/cmread.com.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/cmread.com.json",
     "demo_url": "https://wap.cmread.com/nap/1104525688/index.htm",
     "domains": [
      "cmread.com",
@@ -869,7 +869,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/ctext.org.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/ctext.org.json",
     "demo_url": "https://ctext.org/zh",
     "domains": [
      "ctext.org"
@@ -892,7 +892,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/dangdang-ebook.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/dangdang-ebook.json",
     "demo_url": "https://e.dangdang.com/products/1901070141.html",
     "domains": [
      "e.dangdang.com"
@@ -915,7 +915,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/faloo.com.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/faloo.com.json",
     "demo_url": "https://b.faloo.com/1000082.html",
     "domains": [
      "faloo.com"
@@ -938,7 +938,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/fanqienovel.com.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/fanqienovel.com.json",
     "demo_url": "https://fanqienovel.com/page/6823667291557727235",
     "domains": [
      "fanqienovel.com"
@@ -961,7 +961,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/gj.zdic.net.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/gj.zdic.net.json",
     "demo_url": "https://gj.zdic.net/jibu/1252/",
     "domains": [
      "gj.zdic.net"
@@ -984,7 +984,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/hanwujinian.com.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/hanwujinian.com.json",
     "demo_url": "https://www.hanwujinian.com/book/101697",
     "domains": [
      "hanwujinian.com"
@@ -1007,7 +1007,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/heiyan.com.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/heiyan.com.json",
     "demo_url": "https://www.heiyan.com/book/139053",
     "domains": [
      "heiyan.com"
@@ -1030,7 +1030,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/hotread.com.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/hotread.com.json",
     "demo_url": "https://www.hotread.com/story/1016255",
     "domains": [
      "hotread.com"
@@ -1053,7 +1053,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/idejian.com.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/idejian.com.json",
     "demo_url": "http://www.idejian.com/",
     "domains": [
      "idejian.com"
@@ -1076,7 +1076,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/ihuaben.com.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/ihuaben.com.json",
     "demo_url": "https://www.ihuaben.com/book/12259567.html",
     "domains": [
      "ihuaben.com"
@@ -1099,7 +1099,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/jjwxc.net.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/jjwxc.net.json",
     "demo_url": "https://www.jjwxc.net/onebook.php?novelid=6836927",
     "domains": [
      "jjwxc.net"
@@ -1122,7 +1122,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/kureader.com.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/kureader.com.json",
     "demo_url": "https://xm.kureader.com/",
     "domains": [
      "kureader.com"
@@ -1145,7 +1145,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/m.zhangyue.com.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/m.zhangyue.com.json",
     "demo_url": "https://m.zhangyue.com/detail/12305587",
     "domains": [
      "m.zhangyue.com"
@@ -1168,7 +1168,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/midureader.com.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/midureader.com.json",
     "demo_url": "https://midureader.com/",
     "domains": [
      "midureader.com"
@@ -1191,7 +1191,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/motie.com.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/motie.com.json",
     "demo_url": "https://www.motie.com/",
     "domains": [
      "motie.com"
@@ -1214,7 +1214,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/qidian.com.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/qidian.com.json",
     "demo_url": "https://www.qidian.com/book/1010868264/",
     "domains": [
      "qidian.com"
@@ -1237,7 +1237,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/qimao.com.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/qimao.com.json",
     "demo_url": "https://www.qimao.com/shuku/1879266/",
     "domains": [
      "qimao.com"
@@ -1260,7 +1260,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/read.douban.com.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/read.douban.com.json",
     "demo_url": "https://read.douban.com/column/76273556/",
     "domains": [
      "read.douban.com"
@@ -1283,7 +1283,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/shuhai.com.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/shuhai.com.json",
     "demo_url": "https://www.shuhai.com/book/101449.htm",
     "domains": [
      "shuhai.com"
@@ -1306,7 +1306,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/shuqi.com.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/shuqi.com.json",
     "demo_url": "https://t.shuqi.com/book/8229478.html",
     "domains": [
      "shuqi.com"
@@ -1329,7 +1329,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/shushan.zhangyue.net.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/shushan.zhangyue.net.json",
     "demo_url": "https://shushan.zhangyue.net/book/112812/",
     "domains": [
      "shushan.zhangyue.net"
@@ -1352,7 +1352,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/tadu.com.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/tadu.com.json",
     "demo_url": "https://www.tadu.com/book/1001396",
     "domains": [
      "tadu.com"
@@ -1375,7 +1375,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/weread.qq.com.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/weread.qq.com.json",
     "demo_url": "https://weread.qq.com/",
     "domains": [
      "weread.qq.com"
@@ -1398,7 +1398,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/xrzww.com.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/xrzww.com.json",
     "demo_url": "https://www.xrzww.com/bookdetail/113254",
     "domains": [
      "xrzww.com"
@@ -1421,7 +1421,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/xuges.com.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/xuges.com.json",
     "demo_url": "https://www.xuges.com/gdwx/hlm/index.htm",
     "domains": [
      "xuges.com"
@@ -1444,7 +1444,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/xxsy.net.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/xxsy.net.json",
     "demo_url": "https://www.xxsy.net/book/36931095804318409",
     "domains": [
      "xxsy.net"
@@ -1467,7 +1467,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/youdubook.com.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/youdubook.com.json",
     "demo_url": "https://www.youdubook.com/",
     "domains": [
      "youdubook.com"
@@ -1490,7 +1490,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/yuewen-hongxiu.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/yuewen-hongxiu.json",
     "demo_url": "https://www.hongxiu.com/book/33358861104391807",
     "domains": [
      "hongxiu.com",
@@ -1514,7 +1514,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/yuewen-yunqi.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/yuewen-yunqi.json",
     "demo_url": "https://yunqi.qq.com/detail/47334692",
     "domains": [
      "yunqi.qq.com"
@@ -1537,7 +1537,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/zhulang.com.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/zhulang.com.json",
     "demo_url": "https://www.zhulang.com/780254/",
     "domains": [
      "zhulang.com"
@@ -1560,7 +1560,7 @@
    "local_body": false,
    "risk": "LOW",
    "mapping": {
-    "rule_file": "noveldown/rules/genuine/zongheng.com.json",
+    "rule_file": "noveldown/noveldown/rules/genuine/zongheng.com.json",
     "demo_url": "https://book.zongheng.com/book/1217799.html",
     "domains": [
      "zongheng.com",
@@ -1585,7 +1585,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/biqu520.net.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/biqu520.net.json",
     "demo_url": "https://www.biqu520.net/books_9484/",
     "domains": [
      "biqu520.net"
@@ -1608,7 +1608,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/bqgbe.cc.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/bqgbe.cc.json",
     "demo_url": "https://www.bqgbe.cc/txt/445/",
     "domains": [
      "bqgbe.cc"
@@ -1631,7 +1631,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/linovel.net.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/linovel.net.json",
     "demo_url": "https://www.linovel.net/",
     "domains": [
      "linovel.net"
@@ -1654,7 +1654,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/linovelib.com.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/linovelib.com.json",
     "demo_url": "https://www.linovelib.com/novel/1.html",
     "domains": [
      "linovelib.com"
@@ -1677,7 +1677,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-article-a-4df81f.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-article-a-4df81f.json",
     "demo_url": "https://m.zdzn.net/xiaoshuo/15/15691/",
     "domains": [
      "m.66shuwu.com",
@@ -1708,7 +1708,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-article-box-con-a-fc090b.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-article-box-con-a-fc090b.json",
     "demo_url": "https://m.suyuege.com/novel/592603.html",
     "domains": [
      "m.suyuege.com"
@@ -1731,7 +1731,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-article-m6-pnfe-ux9k-y-cbd19d.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-article-m6-pnfe-ux9k-y-cbd19d.json",
     "demo_url": "https://min-yuan.com/txt/vpnm/",
     "domains": [
      "m.min-yuan.com",
@@ -1755,7 +1755,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-article-prose-a-f9ce47.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-article-prose-a-f9ce47.json",
     "demo_url": "http://ifun.cool/323.html",
     "domains": [
      "ifun.cool"
@@ -1778,7 +1778,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-at-a-00e901.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-at-a-00e901.json",
     "demo_url": "https://zym888.com/xiaoshuo/46/46412/",
     "domains": [
      "dnmcn.com",
@@ -1811,7 +1811,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-body-a-0651ba.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-body-a-0651ba.json",
     "demo_url": "https://m.qingrenyouxi.com/112/112305/",
     "domains": [
      "m.eyushuwu.com",
@@ -1840,7 +1840,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-body-a-1be089.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-body-a-1be089.json",
     "demo_url": "http://tianlaixsw.com/fanjianyu/",
     "domains": [
      "tianlaixsw.com"
@@ -1863,7 +1863,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-body-a-252e27.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-body-a-252e27.json",
     "demo_url": "https://ranwena.com/files/article/26/26558/",
     "domains": [
      "ranwen.net",
@@ -1889,7 +1889,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-body-a-29a3ce.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-body-a-29a3ce.json",
     "demo_url": "http://wap.xbiqugu.la/wapsort/1_1/",
     "domains": [
      "wap.xbiqugu.la"
@@ -1912,7 +1912,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-body-a-4256f0.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-body-a-4256f0.json",
     "demo_url": "https://m.shfljx.com/html/242/",
     "domains": [
      "m.shfljx.com"
@@ -1935,7 +1935,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-body-a-458fb4.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-body-a-458fb4.json",
     "demo_url": "https://lanbaoo.com/shipin/zuqiu/",
     "domains": [
      "lanbaoo.com"
@@ -1958,7 +1958,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-body-a-56f2f3.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-body-a-56f2f3.json",
     "demo_url": "https://m.silukex.com/ny_1/",
     "domains": [
      "m.silukex.com"
@@ -1981,7 +1981,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-body-a-5f8966.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-body-a-5f8966.json",
     "demo_url": "https://wzxywj.com/ranwen/14427/",
     "domains": [
      "wzxywj.com"
@@ -2004,7 +2004,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-body-a-6b8300.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-body-a-6b8300.json",
     "demo_url": "https://douyinxs.com/bqg/223080/",
     "domains": [
      "douyinxs.com",
@@ -2031,7 +2031,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-body-a-7e3831.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-body-a-7e3831.json",
     "demo_url": "https://yunyunxs.com/infos/152542/",
     "domains": [
      "yunyunxs.com"
@@ -2054,7 +2054,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-body-a-97c7d4.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-body-a-97c7d4.json",
     "demo_url": "https://ibiquge.vip/index/141/",
     "domains": [
      "ibiquge.vip"
@@ -2077,7 +2077,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-body-a-a4e928.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-body-a-a4e928.json",
     "demo_url": "https://m.jywad.com/shubao/107273/",
     "domains": [
      "m.jywad.com"
@@ -2100,7 +2100,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-body-a-dee99c.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-body-a-dee99c.json",
     "demo_url": "https://wap.po18.work/book/68345/",
     "domains": [
      "jwzhn.com",
@@ -2127,7 +2127,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-body-a-e77a0c.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-body-a-e77a0c.json",
     "demo_url": "http://www.77shuku.info/novel/79377/",
     "domains": [
      "77shuku.info",
@@ -2152,7 +2152,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-body-a-f7de57.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-body-a-f7de57.json",
     "demo_url": "https://biquwo.org/bqw40128257/",
     "domains": [
      "biqudu.com",
@@ -2182,7 +2182,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-body-info-xs-a-d52120.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-body-info-xs-a-d52120.json",
     "demo_url": "https://m.dianxs.com/89_89673/",
     "domains": [
      "m.dianxs.com"
@@ -2205,7 +2205,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-body-novel-info-a-608007.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-body-novel-info-a-608007.json",
     "demo_url": "https://m.qinqinxsw.cc/book/1207964/",
     "domains": [
      "m.qinqinxsw.cc"
@@ -2228,7 +2228,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-body-novel-info-a-9fc9ad.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-body-novel-info-a-9fc9ad.json",
     "demo_url": "https://llwx.net/book_109336/",
     "domains": [
      "01xs.com",
@@ -2255,7 +2255,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-body-novel-info-a-a59e11.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-body-novel-info-a-a59e11.json",
     "demo_url": "https://deqixs.com/153/153097/",
     "domains": [
      "deqixs.com",
@@ -2280,7 +2280,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-body-novel-info-a-b3378e.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-body-novel-info-a-b3378e.json",
     "demo_url": "https://m.wananxs.net/sivn/1425503/",
     "domains": [
      "52dus.cc",
@@ -2305,7 +2305,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-body-novel-sort-a-11bf2a.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-body-novel-sort-a-11bf2a.json",
     "demo_url": "https://ziye8.cc/fenlei/1_1/",
     "domains": [
      "ziye8.cc"
@@ -2328,7 +2328,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-catalog-a-4c6f85.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-catalog-a-4c6f85.json",
     "demo_url": "https://m.libahao2.com/book/10988045_3450/",
     "domains": [
      "m.99xsw.cc",
@@ -2356,7 +2356,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-chapterlist-a-02be8e.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-chapterlist-a-02be8e.json",
     "demo_url": "https://m.lulushu18.com/3_3263/",
     "domains": [
      "m.lulushu18.com"
@@ -2379,7 +2379,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-chapterlist-a-19814d.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-chapterlist-a-19814d.json",
     "demo_url": "https://m.tingbiquge.com/biquge/1_1740/index.html",
     "domains": [
      "m.ptwxz.org",
@@ -2403,7 +2403,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-chapterlist-a-a9fdd8.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-chapterlist-a-a9fdd8.json",
     "demo_url": "http://skyzww.com/s198249/",
     "domains": [
      "skyzww.com"
@@ -2426,7 +2426,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-chapterlist-a-c37517.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-chapterlist-a-c37517.json",
     "demo_url": "https://m1.1114txt.net/266/266845/",
     "domains": [
      "m.1114txt2.com",
@@ -2451,7 +2451,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-chatper-list-a-4e7c13.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-chatper-list-a-4e7c13.json",
     "demo_url": "https://5g.yanqing-888.com/book/67728/",
     "domains": [
      "5g.yanqing-888.com"
@@ -2474,7 +2474,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-content-a-9bcb07.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-content-a-9bcb07.json",
     "demo_url": "http://lwxstxt.com/book/weekvisit-1.html",
     "domains": [
      "lwxstxt.com"
@@ -2497,7 +2497,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-content-list-a-a66dcd.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-content-list-a-a66dcd.json",
     "demo_url": "https://luoxiadushu.com/1984/",
     "domains": [
      "luoxiadushu.com"
@@ -2520,7 +2520,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-dd-a-26870a.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-dd-a-26870a.json",
     "demo_url": "https://szncb.com/shuji/2/2927/",
     "domains": [
      "anshuge.com",
@@ -2550,7 +2550,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-dd-function-c-a-9c879a.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-dd-function-c-a-9c879a.json",
     "demo_url": "http://longzu5.net/21790.html",
     "domains": [
      "longzu5.net"
@@ -2573,7 +2573,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-detail-chapter-a-196483.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-detail-chapter-a-196483.json",
     "demo_url": "https://cn.kukuc.cc/bookkuku/59928/",
     "domains": [
      "cn.kukuc.cc"
@@ -2596,7 +2596,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-detail-chapter-a-a5f896.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-detail-chapter-a-a5f896.json",
     "demo_url": "https://cymh.cc/book/38456/",
     "domains": [
      "cymh.cc"
@@ -2619,7 +2619,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-a-850c0f.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-a-850c0f.json",
     "demo_url": "https://m.p43.net/562_562555/",
     "domains": [
      "m.p43.net",
@@ -2643,7 +2643,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-a-d8ee0b.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-a-d8ee0b.json",
     "demo_url": "https://remenxsxs.com/205042/",
     "domains": [
      "aiquds.com",
@@ -2670,7 +2670,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-a-fbf4be.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-a-fbf4be.json",
     "demo_url": "https://m.p43.net/223_223057/",
     "domains": [
      "m.p43.net",
@@ -2694,7 +2694,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-article-a-0490f0.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-article-a-0490f0.json",
     "demo_url": "https://luocs.cn/0/33000/",
     "domains": [
      "luocs.cn"
@@ -2717,7 +2717,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-bd-a-60a46c.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-bd-a-60a46c.json",
     "demo_url": "https://m.91banzhu.com/list/26577.html",
     "domains": [
      "m.91banzhu.com"
@@ -2740,7 +2740,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-beds2-main-a-fc53f0.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-beds2-main-a-fc53f0.json",
     "demo_url": "https://yefeiyexs.com/257_257326/",
     "domains": [
      "yefeiyexs.com"
@@ -2763,7 +2763,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-big-pic-list-a-eb99bb.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-big-pic-list-a-eb99bb.json",
     "demo_url": "https://m.taduo.net/fjtp/",
     "domains": [
      "m.taduo.net"
@@ -2786,7 +2786,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-body-a-5aab47.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-body-a-5aab47.json",
     "demo_url": "https://biqugem.cc/book/21/",
     "domains": [
      "biqugem.cc",
@@ -2813,7 +2813,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-body-a-6d3c1c.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-body-a-6d3c1c.json",
     "demo_url": "https://ijjjjxsw.com/txt/68284.html",
     "domains": [
      "ijjjjxsw.com"
@@ -2836,7 +2836,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-book-grid-a-0bfbf6.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-book-grid-a-0bfbf6.json",
     "demo_url": "https://biqug.org/book/1214962",
     "domains": [
      "biqug.org",
@@ -2860,7 +2860,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-book-list-a-15ee86.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-book-list-a-15ee86.json",
     "demo_url": "https://qqxs.co/book/340104/",
     "domains": [
      "qqxs.co"
@@ -2883,7 +2883,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-book-list-a-44a71f.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-book-list-a-44a71f.json",
     "demo_url": "https://xingyueboke.com/book2/busirenhuang0/",
     "domains": [
      "xingyueboke.com"
@@ -2906,7 +2906,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-book-list-a-a009b2.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-book-list-a-a009b2.json",
     "demo_url": "https://zzdushu.com/book/84/84698/",
     "domains": [
      "zzdushu.com"
@@ -2929,7 +2929,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-book-main-a-8f54d6.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-book-main-a-8f54d6.json",
     "demo_url": "https://m.kanshu55.com/read/1154639/",
     "domains": [
      "560xs.com",
@@ -2953,7 +2953,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-bookshelf-list-a-904f9b.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-bookshelf-list-a-904f9b.json",
     "demo_url": "https://m.mmxsw.cc/novel/35956.html",
     "domains": [
      "m.mmxsw.cc"
@@ -2976,7 +2976,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-box-a-640325.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-box-a-640325.json",
     "demo_url": "https://m.tushuu.com/fenlei/1_1/",
     "domains": [
      "m.tushuu.com"
@@ -2999,7 +2999,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-box-a-6eab16.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-box-a-6eab16.json",
     "demo_url": "https://xiaoshuo5.com/107_107152/",
     "domains": [
      "7cxs.com",
@@ -3036,7 +3036,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-box-a-c5ade8.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-box-a-c5ade8.json",
     "demo_url": "https://7wav.com/list/1/",
     "domains": [
      "7wav.com"
@@ -3059,7 +3059,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-box-con-a-1685b7.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-box-con-a-1685b7.json",
     "demo_url": "http://ibiquzw.org/0_79/",
     "domains": [
      "ibiquzw.org"
@@ -3082,7 +3082,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-box-con-a-3da328.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-box-con-a-3da328.json",
     "demo_url": "https://www.xiaoxiaoshuo8.com/0_1/",
     "domains": [
      "xiaoxiaoshuo8.com"
@@ -3105,7 +3105,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-box-con-a-b14f1f.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-box-con-a-b14f1f.json",
     "demo_url": "https://yanqing888.org/book/6407/",
     "domains": [
      "dingdianxs.la",
@@ -3134,7 +3134,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-bq7jmn-a-b81488.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-bq7jmn-a-b81488.json",
     "demo_url": "http://semorn.com/so-show/1-----------.html",
     "domains": [
      "semorn.com"
@@ -3157,7 +3157,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-card-a-8fa969.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-card-a-8fa969.json",
     "demo_url": "https://biquge.xin/book/21/",
     "domains": [
      "biquge.xin"
@@ -3180,7 +3180,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-chapter-a-4b9d2c.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-chapter-a-4b9d2c.json",
     "demo_url": "https://m.cqyhk.com/book/17041/",
     "domains": [
      "m.cndfzw.com",
@@ -3206,7 +3206,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-chapter-con-a-c2f408.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-chapter-con-a-c2f408.json",
     "demo_url": "https://wenxue.bkneng.com/www/book/info/100004606.html",
     "domains": [
      "wenxue.bkneng.com"
@@ -3229,7 +3229,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-chapterlist-a-26dc53.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-chapterlist-a-26dc53.json",
     "demo_url": "https://9kmy.com/266576227/",
     "domains": [
      "9kmy.com"
@@ -3252,7 +3252,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-chapterlist-a-7257ed.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-chapterlist-a-7257ed.json",
     "demo_url": "https://wukongzhuishu.com/tag/1033304/",
     "domains": [
      "wukongzhuishu.com"
@@ -3275,7 +3275,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-chapterlist-a-b9984f.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-chapterlist-a-b9984f.json",
     "demo_url": "https://www.wcshuba.com/book/3254.html",
     "domains": [
      "wcshuba.com"
@@ -3298,7 +3298,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-chapterlist-a-e2375c.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-chapterlist-a-e2375c.json",
     "demo_url": "https://huashuge.com/1216_1216127/",
     "domains": [
      "huashuge.com"
@@ -3321,7 +3321,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-chapters-a-8a9cf4.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-chapters-a-8a9cf4.json",
     "demo_url": "https://rmxs8.com/book/163090/",
     "domains": [
      "rmxs8.com"
@@ -3344,7 +3344,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-con-a-5aab64.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-con-a-5aab64.json",
     "demo_url": "https://m.bixiale.com/4325368142177/",
     "domains": [
      "m.bixiale.com"
@@ -3367,7 +3367,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-container-a-06148c.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-container-a-06148c.json",
     "demo_url": "https://www.po18r.com/book/253/",
     "domains": [
      "huabenge.com",
@@ -3394,7 +3394,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-container-a-28ec64.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-container-a-28ec64.json",
     "demo_url": "http://23.224.101.30/index.php/index/index/page/",
     "domains": [
      "23.224.101.30",
@@ -3418,7 +3418,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-container-a-3d30f0.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-container-a-3d30f0.json",
     "demo_url": "https://gb84.com/106946/",
     "domains": [
      "gb84.com",
@@ -3442,7 +3442,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-container-a-89cafa.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-container-a-89cafa.json",
     "demo_url": "https://suduguu.com/51/",
     "domains": [
      "deqitxt.com",
@@ -3468,7 +3468,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-container-a-feb714.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-container-a-feb714.json",
     "demo_url": "https://uz360.net/book/1333/",
     "domains": [
      "uz360.net"
@@ -3491,7 +3491,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-content-a-12c315.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-content-a-12c315.json",
     "demo_url": "https://fxsw.cc/chuanyue/",
     "domains": [
      "fuxs1.com",
@@ -3516,7 +3516,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-content-a-274a1b.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-content-a-274a1b.json",
     "demo_url": "https://jiqinw.com/chuanyue/",
     "domains": [
      "fuxs2.cc",
@@ -3541,7 +3541,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-content-a-281674.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-content-a-281674.json",
     "demo_url": "https://ggd66.com/qu/378862/",
     "domains": [
      "521danmei.cc",
@@ -3570,7 +3570,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-cover-a-242205.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-cover-a-242205.json",
     "demo_url": "http://m.badaoge.org/book/126547/",
     "domains": [
      "19wxw.com",
@@ -3600,7 +3600,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-cover-a-2ea7c9.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-cover-a-2ea7c9.json",
     "demo_url": "http://wap.xkushu.net/35zwhtml/89/89453/",
     "domains": [
      "m.biquge.info",
@@ -3624,7 +3624,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-cover-a-80b528.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-cover-a-80b528.json",
     "demo_url": "https://m.quyoulai.net/books/73562.html",
     "domains": [
      "m.miduxs.com",
@@ -3648,7 +3648,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-cover-a-bc9632.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-cover-a-bc9632.json",
     "demo_url": "http://m.xiaobanzhu.com/0_3/",
     "domains": [
      "i.12bz.net",
@@ -3679,7 +3679,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-cover-a-ef486c.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-cover-a-ef486c.json",
     "demo_url": "http://m.56shuku.org/files/article/html/272/272562/",
     "domains": [
      "m.56shuku.org"
@@ -3702,7 +3702,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-desc-a-e394f6.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-desc-a-e394f6.json",
     "demo_url": "https://kyankanshu.com/info/47408/",
     "domains": [
      "kyankanshu.com"
@@ -3725,7 +3725,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-detail-left-a-fc13ac.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-detail-left-a-fc13ac.json",
     "demo_url": "https://zhuishushenqi.com/book/56fdfeba93abbf1f4738fcd4",
     "domains": [
      "zhuishushenqi.com"
@@ -3748,7 +3748,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-div-l1-a-d692d0.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-div-l1-a-d692d0.json",
     "demo_url": "https://166xsk.com/biquge/26456778/",
     "domains": [
      "166xsk.com",
@@ -3772,7 +3772,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-div-l2-a-26cf68.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-div-l2-a-26cf68.json",
     "demo_url": "https://shumilou.tw/info/1270.html",
     "domains": [
      "3zcn.org",
@@ -3801,7 +3801,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-entry-content-a-903812.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-entry-content-a-903812.json",
     "demo_url": "https://5165.org/article/xiaoshuo/",
     "domains": [
      "5165.org",
@@ -3825,7 +3825,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-excerpts-a-109c34.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-excerpts-a-109c34.json",
     "demo_url": "https://guoxue.wunpu.com/mrzs/10046/",
     "domains": [
      "guoxue.wunpu.com"
@@ -3848,7 +3848,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-first-txt-a-210725.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-first-txt-a-210725.json",
     "demo_url": "https://800xiaoshuo.com/12560_12560266/",
     "domains": [
      "800xiaoshuo.com"
@@ -3871,7 +3871,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-first-txt-a-3f253a.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-first-txt-a-3f253a.json",
     "demo_url": "https://m.59shuku.com/book/63001/",
     "domains": [
      "bqg1.com",
@@ -3895,7 +3895,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-first-txt-a-def9dd.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-first-txt-a-def9dd.json",
     "demo_url": "https://junhunxiaoshuo.com/13924_13924203/",
     "domains": [
      "biqugedd.com",
@@ -3919,7 +3919,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-fixed-a-ea5de1.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-fixed-a-ea5de1.json",
     "demo_url": "https://m.powenxue15.com/info/1.html",
     "domains": [
      "m.powenxue15.com"
@@ -3942,7 +3942,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-footer-a-265a8c.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-footer-a-265a8c.json",
     "demo_url": "https://mlls.net/xs/7265765.html",
     "domains": [
      "58daixiu.com",
@@ -3967,7 +3967,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-footer-a-f08a10.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-footer-a-f08a10.json",
     "demo_url": "https://zdxt88.com/xs/6461659.html",
     "domains": [
      "geree.net",
@@ -3995,7 +3995,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-info-a-5b314c.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-info-a-5b314c.json",
     "demo_url": "https://kanshutang.org/books/1509/",
     "domains": [
      "kanshutang.org"
@@ -4018,7 +4018,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-info-a-ea6df9.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-info-a-ea6df9.json",
     "demo_url": "https://m.36xs.net/1_1724/",
     "domains": [
      "m.36xs.net"
@@ -4041,7 +4041,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-info-box-a-b9329c.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-info-box-a-b9329c.json",
     "demo_url": "https://m.qibuge.com/biquge/91382/",
     "domains": [
      "m.qibuge.com"
@@ -4064,7 +4064,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-info-chapters-a-76ec1e.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-info-chapters-a-76ec1e.json",
     "demo_url": "https://m.19shuyuan.com/108/108136/",
     "domains": [
      "m.19shuyuan.com",
@@ -4089,7 +4089,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-info-dv3-a-4c1e2c.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-info-dv3-a-4c1e2c.json",
     "demo_url": "https://bqg7.com/shu/12967314.html",
     "domains": [
      "bqg7.com"
@@ -4112,7 +4112,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-info-dv3-a-a8ccfa.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-info-dv3-a-a8ccfa.json",
     "demo_url": "https://m.yqingge.com/book_369699/",
     "domains": [
      "m.yqingge.com"
@@ -4135,7 +4135,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-info-menu1-a-06d965.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-info-menu1-a-06d965.json",
     "demo_url": "https://m.555b.net/289/289735/",
     "domains": [
      "m.555b.net"
@@ -4158,7 +4158,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-info-newest-a-14aab1.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-info-newest-a-14aab1.json",
     "demo_url": "https://m.paozww.net/biquge/104368/",
     "domains": [
      "m.paozww.net"
@@ -4181,7 +4181,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-intro-main-a-e0cdad.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-intro-main-a-e0cdad.json",
     "demo_url": "http://wensang.net/book/202611/",
     "domains": [
      "wensang.net"
@@ -4204,7 +4204,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-l-a-893633.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-l-a-893633.json",
     "demo_url": "https://qb520.cc/fenlei/1_1/",
     "domains": [
      "qb520.cc",
@@ -4228,7 +4228,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-layout-a-058805.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-layout-a-058805.json",
     "demo_url": "http://lysxh.com/html/110721/",
     "domains": [
      "23.224.242.55",
@@ -4264,7 +4264,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-layout-a-2c9822.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-layout-a-2c9822.json",
     "demo_url": "https://qb5.ac/list/1/1/",
     "domains": [
      "800xiaoshuo.com",
@@ -4292,7 +4292,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-layout-a-3db763.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-layout-a-3db763.json",
     "demo_url": "https://m.siluke.com/fenlei/1/1/",
     "domains": [
      "bxwx520.org",
@@ -4317,7 +4317,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-layout-a-d1330f.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-layout-a-d1330f.json",
     "demo_url": "https://fqxsw.cc/book/513214/",
     "domains": [
      "10zw.com",
@@ -4362,7 +4362,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-lb-mulu-a-52514e.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-lb-mulu-a-52514e.json",
     "demo_url": "https://m.rousewu.cc/novel/1265.html",
     "domains": [
      "m.rousewu.cc"
@@ -4385,7 +4385,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-left-a-08491b.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-left-a-08491b.json",
     "demo_url": "http://88ttv.com/dir/1_1/",
     "domains": [
      "88ttv.com",
@@ -4410,7 +4410,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-link-a-a-1f377c.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-link-a-a-1f377c.json",
     "demo_url": "https://630book.org/fenlei/1_1/",
     "domains": [
      "630book.org",
@@ -4434,7 +4434,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-link-a-a-3cf9c8.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-link-a-a-3cf9c8.json",
     "demo_url": "https://m.bqg11.com/fenlei/1_1/",
     "domains": [
      "bqg11.com",
@@ -4461,7 +4461,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-list-a-672ef7.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-list-a-672ef7.json",
     "demo_url": "https://yueduge.cc/book/1350770/",
     "domains": [
      "yueduge.cc"
@@ -4484,7 +4484,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-list-center-a-3ca2d0.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-list-center-a-3ca2d0.json",
     "demo_url": "https://m.suimeng.co/dushutop_lastupdate_1.html",
     "domains": [
      "m.suimeng.co",
@@ -4508,7 +4508,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-list-center-a-f37974.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-list-center-a-f37974.json",
     "demo_url": "http://liudatxt.net/mulu/2.html",
     "domains": [
      "liudatxt.net",
@@ -4533,7 +4533,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-list-dd-a-06360f.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-list-dd-a-06360f.json",
     "demo_url": "https://hsrnsw.org/xshs/170307/",
     "domains": [
      "dingdianxs.la",
@@ -4557,7 +4557,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-list-dd-a-76bb82.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-list-dd-a-76bb82.json",
     "demo_url": "https://hrftv.com/32_32981/",
     "domains": [
      "hrftv.com"
@@ -4580,7 +4580,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-list-xm-a-d484fa.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-list-xm-a-d484fa.json",
     "demo_url": "https://wap.s288.org/213_213904/",
     "domains": [
      "wap.s288.org"
@@ -4603,7 +4603,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-listcon-a-f39efc.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-listcon-a-f39efc.json",
     "demo_url": "https://rzlib.net/b/0/83/",
     "domains": [
      "rzlib.net"
@@ -4626,7 +4626,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-listmain-a-d067fd.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-listmain-a-d067fd.json",
     "demo_url": "https://yangguiweihuo.com/78025/78025801/",
     "domains": [
      "biquge9.cc",
@@ -4653,7 +4653,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-listmain-dl-dd-a-148fde.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-listmain-dl-dd-a-148fde.json",
     "demo_url": "https://51menu.com/book/55964/",
     "domains": [
      "51menu.com",
@@ -4679,7 +4679,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-m-book-list-a-359693.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-m-book-list-a-359693.json",
     "demo_url": "https://www.doupoall.com/book/124595/",
     "domains": [
      "doupoall.com"
@@ -4702,7 +4702,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-main-a-23adf3.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-main-a-23adf3.json",
     "demo_url": "https://m.bxwx.co/b/914/914078/",
     "domains": [
      "m.bxwx.co"
@@ -4725,7 +4725,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-main-a-5d92e1.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-main-a-5d92e1.json",
     "demo_url": "https://leduzw.com/book399579.html",
     "domains": [
      "leduzw.com"
@@ -4748,7 +4748,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-main-a-850b12.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-main-a-850b12.json",
     "demo_url": "https://m.94yd.com/book/5286/",
     "domains": [
      "m.94yd.com"
@@ -4771,7 +4771,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-main-a-c49e87.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-main-a-c49e87.json",
     "demo_url": "https://ttmhbook.com/xiaoshuo/600/",
     "domains": [
      "ttmhbook.com"
@@ -4794,7 +4794,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-main-a-d0f42a.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-main-a-d0f42a.json",
     "demo_url": "https://51eshu.com/xs/208137.html",
     "domains": [
      "51eshu.com"
@@ -4817,7 +4817,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-main-container-a-6da43a.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-main-container-a-6da43a.json",
     "demo_url": "https://libahao.com/book/11184826_1/",
     "domains": [
      "libahao.com"
@@ -4840,7 +4840,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-main-right-a-4b8cf4.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-main-right-a-4b8cf4.json",
     "demo_url": "http://52shukuw.cc/xiandaidushi/",
     "domains": [
      "52shukuw.cc"
@@ -4863,7 +4863,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-mainlist-in-a-15ca9a.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-mainlist-in-a-15ca9a.json",
     "demo_url": "https://wenxue.bkneng.com/www/book/info/100004606.html",
     "domains": [
      "wenxue.bkneng.com"
@@ -4886,7 +4886,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-mod-a-a24a73.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-mod-a-a24a73.json",
     "demo_url": "https://m.diyibanzhu2.online/list/26577.html",
     "domains": [
      "m.diyibanzhu2.online"
@@ -4909,7 +4909,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-mod-a-d70dc9.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-mod-a-d70dc9.json",
     "demo_url": "http://wap.ikanxs.la/quanben/1.html",
     "domains": [
      "wap.ikanxs.la"
@@ -4932,7 +4932,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-mu-contain-a-63a31e.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-mu-contain-a-63a31e.json",
     "demo_url": "https://silukexsw.com/book_64970/",
     "domains": [
      "silukexsw.com"
@@ -4955,7 +4955,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-mulu-a-1b3d20.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-mulu-a-1b3d20.json",
     "demo_url": "https://m.biquge345.com/shu/321301/",
     "domains": [
      "m.biquge345.com"
@@ -4978,7 +4978,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-myui-panel-bd-a-63fc2a.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-myui-panel-bd-a-63fc2a.json",
     "demo_url": "https://99xs.net/cqyyshow/1--hits---------.html",
     "domains": [
      "99xs.net"
@@ -5001,7 +5001,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-newslistcon-a-9fa501.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-newslistcon-a-9fa501.json",
     "demo_url": "http://m.5858xs.com/pingce/",
     "domains": [
      "m.5858xs.com"
@@ -5024,7 +5024,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-page-a-a745bc.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-page-a-a745bc.json",
     "demo_url": "https://m.limaogushi.com/huiben/",
     "domains": [
      "m.limaogushi.com"
@@ -5047,7 +5047,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-panel-a-39e3ba.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-panel-a-39e3ba.json",
     "demo_url": "https://yuwangshe.net/list/1.html",
     "domains": [
      "eyushuwu.com",
@@ -5073,7 +5073,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-panel-a-75c125.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-panel-a-75c125.json",
     "demo_url": "https://qiushushenzhan.com/yunqu/14320/",
     "domains": [
      "qiushushenzhan.com"
@@ -5096,7 +5096,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-play-info-a-cb99f1.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-play-info-a-cb99f1.json",
     "demo_url": "https://xuhaogyp.com/book/50417.html",
     "domains": [
      "bookjia.com",
@@ -5120,7 +5120,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-pt-chapter-a-8bef8a.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-pt-chapter-a-8bef8a.json",
     "demo_url": "https://yaojinfang.net/21.html",
     "domains": [
      "yaojinfang.net"
@@ -5143,7 +5143,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-ptm-card-content-a-e6c8ba.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-ptm-card-content-a-e6c8ba.json",
     "demo_url": "https://m.ttshu12.com/1_1597/",
     "domains": [
      "m.ttshu12.com"
@@ -5166,7 +5166,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-related-posts-a-aa07cd.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-related-posts-a-aa07cd.json",
     "demo_url": "https://sobooks.cc/books/25768.html",
     "domains": [
      "sobooks.cc"
@@ -5189,7 +5189,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-relative-a-933b9e.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-relative-a-933b9e.json",
     "demo_url": "https://ifun.cool/323.html",
     "domains": [
      "ifun.cool"
@@ -5212,7 +5212,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-right-border-a-fb13a4.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-right-border-a-fb13a4.json",
     "demo_url": "https://biquge345.com/sort/1_1/",
     "domains": [
      "biquge345.com"
@@ -5235,7 +5235,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-row-a-3415a6.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-row-a-3415a6.json",
     "demo_url": "https://zongcaixiaoshuo.com/book/10847838/",
     "domains": [
      "dyzww.com",
@@ -5261,7 +5261,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-row-a-4b6717.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-row-a-4b6717.json",
     "demo_url": "https://npzw.com/book/39299/",
     "domains": [
      "20zw.com",
@@ -5296,7 +5296,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-row-a-54c9d3.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-row-a-54c9d3.json",
     "demo_url": "https://epzw.com/html/497/497937/",
     "domains": [
      "epzw.com",
@@ -5320,7 +5320,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-row-a-816062.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-row-a-816062.json",
     "demo_url": "https://sosoxs.org/book/13790067.html",
     "domains": [
      "sosoxs.org"
@@ -5343,7 +5343,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-row-a-c17e13.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-row-a-c17e13.json",
     "demo_url": "https://b.guidaye.com/yz/13892/",
     "domains": [
      "b.guidaye.com"
@@ -5366,7 +5366,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-section-a-63c794.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-section-a-63c794.json",
     "demo_url": "https://m.youdian5.com/yd/5_5644/",
     "domains": [
      "99xsw.cc",
@@ -5392,7 +5392,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-side-commend-a-b766eb.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-side-commend-a-b766eb.json",
     "demo_url": "https://m.hmba.vip/s/xuanhuan/",
     "domains": [
      "m.hmba.vip"
@@ -5415,7 +5415,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-side1-a-3f2edc.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-side1-a-3f2edc.json",
     "demo_url": "https://fuxsb.com/chuanyue/",
     "domains": [
      "fuxs.top",
@@ -5441,7 +5441,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-side1-a-752a6b.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-side1-a-752a6b.json",
     "demo_url": "https://fxshu.org/chuanyue/",
     "domains": [
      "fuxiaoshu.com",
@@ -5469,7 +5469,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-sitebox-a-5bac8c.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-sitebox-a-5bac8c.json",
     "demo_url": "http://biquw.info/list/1/",
     "domains": [
      "biquw.info"
@@ -5492,7 +5492,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-sort-list-a-cc1a0a.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-sort-list-a-cc1a0a.json",
     "demo_url": "http://wawx.net/full/1.html",
     "domains": [
      "wawx.net"
@@ -5515,7 +5515,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-ssr-a-bcebb7.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-ssr-a-bcebb7.json",
     "demo_url": "https://pingshu365.com/html/ps1.html",
     "domains": [
      "pingshu365.com"
@@ -5538,7 +5538,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-stui-pannel-bd-a-91754e.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-stui-pannel-bd-a-91754e.json",
     "demo_url": "https://m.kssw.net/index.php/vodshow/1-----------.html",
     "domains": [
      "kssw.net",
@@ -5562,7 +5562,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-text-content-actua-486275.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-text-content-actua-486275.json",
     "demo_url": "https://www.linovel.net/book/122429.html",
     "domains": [
      "linovel.net"
@@ -5585,7 +5585,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-umartbox-a-206791.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-umartbox-a-206791.json",
     "demo_url": "https://guishiji.com/list-1529.html",
     "domains": [
      "guishiji.com"
@@ -5608,7 +5608,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-updatelist-a-e97af1.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-updatelist-a-e97af1.json",
     "demo_url": "http://fxnzw.com/fxnbook/",
     "domains": [
      "fxnzw.com"
@@ -5631,7 +5631,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-video-card-a-bb664a.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-video-card-a-bb664a.json",
     "demo_url": "https://gcwdp.com/zxgcw/",
     "domains": [
      "gcwdp.com"
@@ -5654,7 +5654,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-w-1200-a-fc15ca.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-w-1200-a-fc15ca.json",
     "demo_url": "https://xlkuai.com/xs/7272537.html",
     "domains": [
      "512wine.com",
@@ -5678,7 +5678,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-w-a-7ad9e7.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-w-a-7ad9e7.json",
     "demo_url": "https://m.xinqinqin.com/news/",
     "domains": [
      "m.xinqinqin.com"
@@ -5701,7 +5701,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-wap-box-a-5d59b9.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-wap-box-a-5d59b9.json",
     "demo_url": "http://web.popo.city/book/1/",
     "domains": [
      "web.popo.city"
@@ -5724,7 +5724,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-warpper-a-65b9df.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-warpper-a-65b9df.json",
     "demo_url": "https://vbiquge.org/xs/673/",
     "domains": [
      "vbiquge.org"
@@ -5747,7 +5747,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-warpper-a-bb74a4.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-warpper-a-bb74a4.json",
     "demo_url": "https://52kshu.info/book/128768/",
     "domains": [
      "52kshu.info",
@@ -5771,7 +5771,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-widget-content-a-6401d6.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-widget-content-a-6401d6.json",
     "demo_url": "https://www.jingjiaoba.com/25432.html",
     "domains": [
      "jingjiaoba.com"
@@ -5794,7 +5794,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-wp-a-15fd0b.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-wp-a-15fd0b.json",
     "demo_url": "https://guaguaxs.com/book/1/1848/",
     "domains": [
      "guaguaxs.com",
@@ -5818,7 +5818,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-wp-a-484420.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-wp-a-484420.json",
     "demo_url": "https://m.xswu.org/2/2578/",
     "domains": [
      "m.xswu.org",
@@ -5842,7 +5842,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-wp-a-b51363.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-wp-a-b51363.json",
     "demo_url": "https://xswu.org/8/8327/",
     "domains": [
      "wanbenshuku.cc",
@@ -5866,7 +5866,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-wp-a-d67772.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-wp-a-d67772.json",
     "demo_url": "https://3zxs.com/book/249609.html",
     "domains": [
      "3zxs.com",
@@ -5890,7 +5890,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-wp8-a-a71bae.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-wp8-a-a71bae.json",
     "demo_url": "https://m.84sk.com/a1/",
     "domains": [
      "m.84sk.com"
@@ -5913,7 +5913,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-xs-bg-a-21caf5.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-xs-bg-a-21caf5.json",
     "demo_url": "https://m.liudianxs.com/book/179580.html",
     "domains": [
      "free97.net",
@@ -5937,7 +5937,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-xs-bg-a-e95265.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-xs-bg-a-e95265.json",
     "demo_url": "https://meituhe.com/html/26453627.html",
     "domains": [
      "meituhe.com"
@@ -5960,7 +5960,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-xs-dp-a-c3248b.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-xs-dp-a-c3248b.json",
     "demo_url": "https://wmtxt.net/info/5278993.html",
     "domains": [
      "wmtxt.net"
@@ -5983,7 +5983,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-zb-a-63e907.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-zb-a-63e907.json",
     "demo_url": "https://xoyo100.org/192/192156/",
     "domains": [
      "xoyo100.org"
@@ -6006,7 +6006,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-div-zb-a-b22483.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-div-zb-a-b22483.json",
     "demo_url": "https://qbxs.net/book/176/",
     "domains": [
      "qbxs.net"
@@ -6029,7 +6029,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-dl-a-585315.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-dl-a-585315.json",
     "demo_url": "https://hltxt.com/yuedu/148982/",
     "domains": [
      "hltxt.com"
@@ -6052,7 +6052,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-dl-a-8375fc.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-dl-a-8375fc.json",
     "demo_url": "https://xcsm.net/qb/53702/",
     "domains": [
      "88ttv.com",
@@ -6088,7 +6088,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-dl-a-8a654d.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-dl-a-8a654d.json",
     "demo_url": "https://xiaoxiaoshuo8.com/0_8/",
     "domains": [
      "13txt.net",
@@ -6177,7 +6177,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-dl-authorlist-a-c2b55e.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-dl-authorlist-a-c2b55e.json",
     "demo_url": "https://yqk.net/zuozhe/",
     "domains": [
      "yqk.net"
@@ -6200,7 +6200,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-dl-book-a-da6a41.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-dl-book-a-da6a41.json",
     "demo_url": "http://buxia.org/xiaoshuo/546028/",
     "domains": [
      "buxia.net",
@@ -6224,7 +6224,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-dl-dd-a-3aade2.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-dl-dd-a-3aade2.json",
     "demo_url": "http://www.baowx.com/book/jzsq7.html",
     "domains": [
      "baowx.com",
@@ -6252,7 +6252,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-dl-dd-a-5ca476.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-dl-dd-a-5ca476.json",
     "demo_url": "https://ziqige.cc/book/827/",
     "domains": [
      "ziqige.cc"
@@ -6275,7 +6275,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-gr76e-a-6901ca.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-gr76e-a-6901ca.json",
     "demo_url": "https://tangxin666.com/buxiugangjuanban/",
     "domains": [
      "tangxin666.com"
@@ -6298,7 +6298,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-html-a-4c69de.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-html-a-4c69de.json",
     "demo_url": "https://wzxywj.com/ranwen/22/",
     "domains": [
      "wzxywj.com"
@@ -6321,7 +6321,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-html-a-bacd34.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-html-a-bacd34.json",
     "demo_url": "https://jwzhn.com/novel/30799/",
     "domains": [
      "jwzhn.com",
@@ -6345,7 +6345,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-js-cover-list-a-23f182.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-js-cover-list-a-23f182.json",
     "demo_url": "https://guishuji.com/ys/12728/",
     "domains": [
      "guishuji.com"
@@ -6368,7 +6368,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-list-a-0af90e.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-list-a-0af90e.json",
     "demo_url": "https://klxs.vip/txt/60638773223/",
     "domains": [
      "klxs.vip"
@@ -6391,7 +6391,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-list-a-3e34f8.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-list-a-3e34f8.json",
     "demo_url": "https://njxhds.com/xs/26487/",
     "domains": [
      "dawenxue.net",
@@ -6417,7 +6417,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-list-a-4b6df4.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-list-a-4b6df4.json",
     "demo_url": "https://mingrenteahouse.com/shu/28261369.html",
     "domains": [
      "mingrenteahouse.com"
@@ -6440,7 +6440,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-list-a-59f824.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-list-a-59f824.json",
     "demo_url": "https://hanyanxs.com/book_205201.html",
     "domains": [
      "hanyanxs.com",
@@ -6465,7 +6465,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-list-a-912b6b.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-list-a-912b6b.json",
     "demo_url": "https://qu-la.com/booktxt/60638773116/",
     "domains": [
      "kxs7.net",
@@ -6489,7 +6489,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-list-a-9c007a.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-list-a-9c007a.json",
     "demo_url": "https://jhssd.com/143026/",
     "domains": [
      "jhssd.com"
@@ -6512,7 +6512,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-list-a-a6f03b.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-list-a-a6f03b.json",
     "demo_url": "http://99xsw.org/txt/87528.html",
     "domains": [
      "99xsw.org"
@@ -6535,7 +6535,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-list-a-ba8096.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-list-a-ba8096.json",
     "demo_url": "http://xhytd.com/0/466/",
     "domains": [
      "17xs.net",
@@ -6559,7 +6559,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-list-a-bf3434.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-list-a-bf3434.json",
     "demo_url": "https://min-yuan.com/txt/vpnm/",
     "domains": [
      "m.min-yuan.com",
@@ -6584,7 +6584,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-list-a-e2cf3a.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-list-a-e2cf3a.json",
     "demo_url": "https://tpyyc.com/301700/",
     "domains": [
      "tpyyc.com"
@@ -6607,7 +6607,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-list-a-e5edbe.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-list-a-e5edbe.json",
     "demo_url": "https://m.31xs.com/1034/1034542/",
     "domains": [
      "31xs.com",
@@ -6631,7 +6631,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-list-a-f2af16.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-list-a-f2af16.json",
     "demo_url": "https://hltxt.com/yuedu/148982/",
     "domains": [
      "hltxt.com",
@@ -6657,7 +6657,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-list-ol-a-ccf747.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-list-ol-a-ccf747.json",
     "demo_url": "https://dugujin.com/ys/12411/",
     "domains": [
      "dugujin.com",
@@ -6681,7 +6681,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-main-a-1d0367.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-main-a-1d0367.json",
     "demo_url": "https://longtengxiaoshuo.org/book/594/",
     "domains": [
      "blshuge.com",
@@ -6705,7 +6705,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-main-a-2e9a9e.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-main-a-2e9a9e.json",
     "demo_url": "https://mianhuatangxiaoshuo.com/372554/",
     "domains": [
      "mianhuatangxiaoshuo.com"
@@ -6728,7 +6728,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-main-a-523763.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-main-a-523763.json",
     "demo_url": "https://m.zdzn.net/xiaoshuo/4/4701/",
     "domains": [
      "5g.yanqing-888.com",
@@ -6767,7 +6767,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-main-a-bd7eae.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-main-a-bd7eae.json",
     "demo_url": "https://yunxuange.org/yxg/1115_1115146/",
     "domains": [
      "yunxuange.org"
@@ -6790,7 +6790,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-main-a-f05b95.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-main-a-f05b95.json",
     "demo_url": "https://m.dzrjk.com/html_wap/22367/",
     "domains": [
      "m.dzrjk.com"
@@ -6813,7 +6813,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-main-container-a-4f4c6c.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-main-container-a-4f4c6c.json",
     "demo_url": "https://tyue.me/18361/",
     "domains": [
      "tyue.me"
@@ -6836,7 +6836,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-main-container-a-9d14a8.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-main-container-a-9d14a8.json",
     "demo_url": "https://npford.com/news/",
     "domains": [
      "npford.com"
@@ -6859,7 +6859,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-main-frame-a-de0f98.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-main-frame-a-de0f98.json",
     "demo_url": "https://m.uuxs.net/book/259/259323/",
     "domains": [
      "m.uuxs.net",
@@ -6883,7 +6883,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-newlist-a-136b76.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-newlist-a-136b76.json",
     "demo_url": "https://dstiejuan.com/66784/",
     "domains": [
      "dstiejuan.com",
@@ -6907,7 +6907,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-newlist-a-396471.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-newlist-a-396471.json",
     "demo_url": "https://75zwcom.com/xiaoshuo1126378.html",
     "domains": [
      "75zwcom.com",
@@ -6940,7 +6940,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-newlist-a-561dd7.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-newlist-a-561dd7.json",
     "demo_url": "https://www.isex.work/book/52972",
     "domains": [
      "isex.work",
@@ -6966,7 +6966,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-newlist-a-9d6fac.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-newlist-a-9d6fac.json",
     "demo_url": "http://cntnn.com/book/88770.html",
     "domains": [
      "8xs.org",
@@ -6990,7 +6990,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ol-chapter-page-new-a-10ab68.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ol-chapter-page-new-a-10ab68.json",
     "demo_url": "https://mangguoshufang.com/2/27/info.html",
     "domains": [
      "mangguoshufang.com"
@@ -7013,7 +7013,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ol-mb-chapters-a-f9eb35.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ol-mb-chapters-a-f9eb35.json",
     "demo_url": "https://m.libahao.com/book/10988045_3450/",
     "domains": [
      "m.libahao.com"
@@ -7036,7 +7036,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-product-a-95b773.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-product-a-95b773.json",
     "demo_url": "https://www.rouroushu.com/book/6.html",
     "domains": [
      "rouroushu.com",
@@ -7060,7 +7060,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-section-pt-infopage-mo-f3a8cc.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-section-pt-infopage-mo-f3a8cc.json",
     "demo_url": "https://m.lulushu18.com/3_3263/",
     "domains": [
      "m.lulushu18.com",
@@ -7084,7 +7084,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-section-section-a-214ed9.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-section-section-a-214ed9.json",
     "demo_url": "https://m.hax520.com/7slx/",
     "domains": [
      "m.hax520.com"
@@ -7107,7 +7107,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-showbox1-a-b46755.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-showbox1-a-b46755.json",
     "demo_url": "https://shuke8.cc/frxxwdstztmrsx/",
     "domains": [
      "shuke8.cc"
@@ -7130,7 +7130,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-sidebarlist-a-3bbddf.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-sidebarlist-a-3bbddf.json",
     "demo_url": "http://62yu.com/chapter_270100.html",
     "domains": [
      "62yu.com"
@@ -7153,7 +7153,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-table-a-19a34f.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-table-a-19a34f.json",
     "demo_url": "http://5wx.org/quanben/1.html",
     "domains": [
      "5wx.org"
@@ -7176,7 +7176,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-table-acss-a-a116f4.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-table-acss-a-a116f4.json",
     "demo_url": "http://bxwenku.com/bixiawenxue/464/464802/",
     "domains": [
      "bxwenku.com"
@@ -7199,7 +7199,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-table-table-a-5c3438.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-table-table-a-5c3438.json",
     "demo_url": "https://rourouwu18.com/list/1.html",
     "domains": [
      "quyushuwu.xyz",
@@ -7223,7 +7223,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-td-a-2f181e.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-td-a-2f181e.json",
     "demo_url": "https://m.fushutxt.cc/xiandaidushi/",
     "domains": [
      "m.fushutxt.cc"
@@ -7246,7 +7246,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-td-a-95abba.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-td-a-95abba.json",
     "demo_url": "https://m.fushuw.org/GLbaihe/",
     "domains": [
      "m.fushuw.org"
@@ -7269,7 +7269,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-td-a-c58723.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-td-a-c58723.json",
     "demo_url": "https://m.bgnovel.com/chuanyuechongsheng/",
     "domains": [
      "m.bgnovel.com"
@@ -7292,7 +7292,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-a-0f4248.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-a-0f4248.json",
     "demo_url": "https://wap.s288.org/213_213904/",
     "domains": [
      "wap.6s6s.net",
@@ -7316,7 +7316,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-a-1def0f.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-a-1def0f.json",
     "demo_url": "https://bqg2.org/xuanhuan/",
     "domains": [
      "123yqw.com",
@@ -7347,7 +7347,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-a-273be6.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-a-273be6.json",
     "demo_url": "https://wangyuxs.com/xs/6461659.html",
     "domains": [
      "lzbp.net",
@@ -7371,7 +7371,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-a-321701.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-a-321701.json",
     "demo_url": "https://m.yuzhai.info/yu/25660/",
     "domains": [
      "m.yuzhai.info"
@@ -7394,7 +7394,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-a-3cce55.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-a-3cce55.json",
     "demo_url": "https://fanqianxs.com/book/28962/",
     "domains": [
      "fanqianxs.com"
@@ -7417,7 +7417,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-a-b1b290.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-a-b1b290.json",
     "demo_url": "https://ranwen.org/class/1_1/",
     "domains": [
      "bxetv.com",
@@ -7441,7 +7441,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-a-b459af.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-a-b459af.json",
     "demo_url": "https://zjhzfw.cc/xs/7265917.html",
     "domains": [
      "zjhzfw.cc"
@@ -7464,7 +7464,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-a-dded99.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-a-dded99.json",
     "demo_url": "https://dingdian888.com/sort/1_1/",
     "domains": [
      "dingdian888.com"
@@ -7487,7 +7487,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-all-chapters-a-3307e6.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-all-chapters-a-3307e6.json",
     "demo_url": "https://m.youdian5.com/yd/85_85513/",
     "domains": [
      "m.youdian5.com"
@@ -7510,7 +7510,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-all-chapters-a-338abe.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-all-chapters-a-338abe.json",
     "demo_url": "https://hanmm.org/book/158/",
     "domains": [
      "hanmm.org"
@@ -7533,7 +7533,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-article-a-c2cd4d.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-article-a-c2cd4d.json",
     "demo_url": "https://rouzhaiwu.com/book/weekvisit-1.html",
     "domains": [
      "rouzhaiwu.com"
@@ -7556,7 +7556,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-chapter-a-85ef70.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-chapter-a-85ef70.json",
     "demo_url": "http://m.fashuwx.com/182/182431/",
     "domains": [
      "m.fashuwx.com"
@@ -7579,7 +7579,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-chapters-a-55f311.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-chapters-a-55f311.json",
     "demo_url": "http://www.quduwx.net/html/893/893622/",
     "domains": [
      "kk169.org",
@@ -7606,7 +7606,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-chapters-a-ea7bfe.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-chapters-a-ea7bfe.json",
     "demo_url": "http://www.yeudusk.com/html/510/510881/",
     "domains": [
      "yeudusk.com"
@@ -7629,7 +7629,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-dirlist-a-3e9e11.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-dirlist-a-3e9e11.json",
     "demo_url": "https://sequge.com/book/117848/",
     "domains": [
      "biquge.site",
@@ -7658,7 +7658,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-lines-a-077fa2.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-lines-a-077fa2.json",
     "demo_url": "https://ijjjjxsw.com/txt/",
     "domains": [
      "ijjjjxsw.com"
@@ -7681,7 +7681,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-list-a-2c5844.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-list-a-2c5844.json",
     "demo_url": "https://m.03banzhu.store/list/26577.html",
     "domains": [
      "m.03banzhu.store",
@@ -7705,7 +7705,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-list-group-a-c1796c.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-list-group-a-c1796c.json",
     "demo_url": "https://30314.cn/0/1/",
     "domains": [
      "30314.cn"
@@ -7728,7 +7728,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-list-group-a-c948db.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-list-group-a-c948db.json",
     "demo_url": "http://zfxwx.com/read/BA9RCgFW.html",
     "domains": [
      "zfxwx.com"
@@ -7751,7 +7751,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-lst8-a-580ab9.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-lst8-a-580ab9.json",
     "demo_url": "http://gxhj.com/txt/1100001zdak/",
     "domains": [
      "gxhj.com"
@@ -7774,7 +7774,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-mulu-list-a-488be7.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-mulu-list-a-488be7.json",
     "demo_url": "http://changduba.com/book/197/197867/",
     "domains": [
      "changduba.com"
@@ -7797,7 +7797,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-mulu-list-a-e7822f.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-mulu-list-a-e7822f.json",
     "demo_url": "https://duquanben.com/xiaoshuo/69/69148/",
     "domains": [
      "duquanben.com"
@@ -7820,7 +7820,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-ptm-list-view-a-e6db41.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-ptm-list-view-a-e6db41.json",
     "demo_url": "http://m.doupocangqiong.cc/149/",
     "domains": [
      "m.doupocangqiong.cc"
@@ -7843,7 +7843,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-section-list-li-a-d06c3d.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-section-list-li-a-d06c3d.json",
     "demo_url": "https://qvyue.com/198_198616/",
     "domains": [
      "qvyue.com"
@@ -7866,7 +7866,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-sort-more-a-299f01.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-sort-more-a-299f01.json",
     "demo_url": "https://m.paozww.com/biquge/104368/",
     "domains": [
      "m.paozww.com",
@@ -7890,7 +7890,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-stui-header-menu-a-62ab22.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-stui-header-menu-a-62ab22.json",
     "demo_url": "https://wuxingzl.com/wu/",
     "domains": [
      "wuxingzl.com"
@@ -7913,7 +7913,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-stui-vodlist-a-3c3a0a.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-stui-vodlist-a-3c3a0a.json",
     "demo_url": "https://m.kssw.net/index.php/vodshow/1-----------.html",
     "domains": [
      "m.kssw.net"
@@ -7936,7 +7936,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-tbl-a-27af87.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-tbl-a-27af87.json",
     "demo_url": "https://tushuu.com/fenlei/1_1/",
     "domains": [
      "tushuu.com"
@@ -7959,7 +7959,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-txt-list-a-07a748.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-txt-list-a-07a748.json",
     "demo_url": "https://changshengrui.com/fenlei/1/1/",
     "domains": [
      "changshengrui.com"
@@ -7982,7 +7982,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-txt-list-a-18e968.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-txt-list-a-18e968.json",
     "demo_url": "https://m.juzhishuwu.com/list/1.html",
     "domains": [
      "m.juzhishuwu.com"
@@ -8005,7 +8005,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-txt-list-a-6e6c9f.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-txt-list-a-6e6c9f.json",
     "demo_url": "https://siluke.com/fenlei/1/1/",
     "domains": [
      "siluke.com"
@@ -8028,7 +8028,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-txt-list-a-939e73.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-txt-list-a-939e73.json",
     "demo_url": "https://rzlib.org/list/1/1/",
     "domains": [
      "36xs.net",
@@ -8058,7 +8058,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-txt-list-a-b28eeb.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-txt-list-a-b28eeb.json",
     "demo_url": "https://70zw.com/list/1/1/",
     "domains": [
      "70zw.com",
@@ -8082,7 +8082,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-txt-list-a-b5b92d.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-txt-list-a-b5b92d.json",
     "demo_url": "https://ldxsw.co/wanben/1_1",
     "domains": [
      "ldxsw.co"
@@ -8105,7 +8105,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul-txt-list-a-dedcb2.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul-txt-list-a-dedcb2.json",
     "demo_url": "https://sunzw.com/fenlei/1/1/",
     "domains": [
      "22mt.co",
@@ -8129,7 +8129,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-ul1-a-6cfffa.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-ul1-a-6cfffa.json",
     "demo_url": "https://m.kkwxw.cc/info/25955.html",
     "domains": [
      "m.kkwxw.cc"
@@ -8152,7 +8152,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-wrapper-a-7b0d78.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-wrapper-a-7b0d78.json",
     "demo_url": "https://tlxiaoshuo.com/shu1732.html",
     "domains": [
      "biqugesk.org",
@@ -8177,7 +8177,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/mirror-wrapper-a-a7900c.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/mirror-wrapper-a-a7900c.json",
     "demo_url": "http://dushu60.com/292_292308/",
     "domains": [
      "biqudu.cc",
@@ -8202,7 +8202,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/shudugu.org.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/shudugu.org.json",
     "demo_url": "https://www.shudugu.org/51/",
     "domains": [
      "shudugu.org",
@@ -8226,7 +8226,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/shuquge.com.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/shuquge.com.json",
     "demo_url": "https://www.shuquge.com/txt/207266/index.html",
     "domains": [
      "shuquge.com",
@@ -8250,7 +8250,7 @@
    "local_body": false,
    "risk": "MEDIUM",
    "mapping": {
-    "rule_file": "noveldown/rules/mirrors/soushuwang.cc.json",
+    "rule_file": "noveldown/noveldown/rules/mirrors/soushuwang.cc.json",
     "demo_url": "https://www.soushuwang.cc/book/103466/",
     "domains": [
      "soushuwang.cc",
