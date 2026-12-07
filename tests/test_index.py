@@ -60,7 +60,9 @@ class IndexTest(unittest.TestCase):
             papers = Path(tmp) / "papers.json"
             papers.write_text(json.dumps({"records": [PAPER_RECORD]}, ensure_ascii=False), encoding="utf-8")
             payload = index_mod.build(ROOT, papers)
-            papers_rows = [r for r in payload["records"] if r["content_type"] == "PAPER"]
+            papers_rows = [r for r in payload["records"]
+                           if r["content_type"] == "PAPER"
+                           and r["source"] == "openalex:works"]
             self.assertEqual(len(papers_rows), 1)
             self.assertEqual(papers_rows[0]["id"], "P-W123")
             self.assertIn("oa_url", papers_rows[0]["mapping"])

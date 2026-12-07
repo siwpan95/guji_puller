@@ -13,15 +13,17 @@ from pathlib import Path
 CONTENT_TYPES = (
     "DIARY", "CLASSIC", "POETRY", "PROSE", "FICTION", "PAPER", "ESSAY",
     "MAGAZINE", "NEWS", "REFERENCE", "REPORT", "STANDARD", "PATENT",
-    "QA", "SCRIPT", "LYRICS", "IMAGE_OCR",
+    "QA", "SCRIPT", "LYRICS", "IMAGE_OCR", "TUTORIAL", "CODE_REPO",
 )
 CHANNELS = (
     "GIT_API", "GIT_CLONE", "MEDIAWIKI_API", "SITEMAP_HTML", "JSON_API",
     "RULE_SITE", "PDF_OCR", "MANUAL_EXPORT", "HTML_ARCHIVE",
+    "HTML_SITE", "KEY_API",
 )
 RIGHTS = (
     "PD_CLAIM", "MIT", "CC_BY", "CC_BY_SA", "CC_BY_NC", "OA",
     "REGISTERED", "INSTITUTION", "COMMERCIAL", "UNKNOWN",
+    "SITE_TOS", "KEY_REQUIRED",
 )
 GRANULARITIES = (
     "BOOK", "VOLUME", "ISSUE", "CHAPTER", "ARTICLE", "ENTRY", "PAGE", "IMAGE",
@@ -47,6 +49,8 @@ ACCESS_BY_RIGHTS = {
     "INSTITUTION": "INSTITUTION",
     "COMMERCIAL": "COMMERCIAL_NO_FETCH",
     "UNKNOWN": "UNVERIFIED",
+    "SITE_TOS": "SITE_TOS_METADATA_ONLY",
+    "KEY_REQUIRED": "KEY_REQUIRED_NO_FETCH",
 }
 
 SOURCE_PROFILE = {
@@ -172,6 +176,79 @@ def classify_noveldown_rules(rules_root: Path) -> list[dict]:
                 "domains": raw.get("match", []),
             },
             "note": raw.get("disabled_reason", ""),
+        })
+    return out
+
+
+# v2 来源登记：不局限单一百科/单一论文源。status 以本机实测为准。
+# ACTIVE = 已有或本轮落地适配器；REGISTER_ONLY = 只登记不抓；BLOCKED = 本机不可复现。
+SOURCE_REGISTRY = (
+    ("openalex-works", "OpenAlex Works", "PAPER", "JSON_API", "OA", "ARTICLE", "ACTIVE",
+     "本机实测 200；papers/pull.py 已接入", "https://api.openalex.org/works"),
+    ("arxiv", "arXiv API", "PAPER", "JSON_API", "OA", "ARTICLE", "ACTIVE",
+     "本机实测 200；preprint 题录", "https://export.arxiv.org/api/query"),
+    ("crossref", "Crossref REST API", "PAPER", "JSON_API", "UNKNOWN", "ARTICLE", "ACTIVE",
+     "本机实测 200；DOI 题录", "https://api.crossref.org/works"),
+    ("semanticscholar", "Semantic Scholar Graph API", "PAPER", "JSON_API", "OA", "ARTICLE", "REGISTER_ONLY",
+     "本机实测匿名 429；待注册/退避后启用", "https://api.semanticscholar.org/graph/v1/paper/search"),
+    ("pubscholar", "PubScholar 公益学术平台", "PAPER", "HTML_SITE", "OA", "ARTICLE", "REGISTER_ONLY",
+     "官方平台，开放全文需逐页判断；未纳入自动链路", "https://pubscholar.cn/"),
+    ("baidu-baike", "百度百科", "REFERENCE", "HTML_SITE", "SITE_TOS", "ENTRY", "REGISTER_ONLY",
+     "本机实测词条页 403；无公开匿名 API，只登记", "https://baike.baidu.com/"),
+    ("moegirl", "萌娘百科", "REFERENCE", "HTML_SITE", "CC_BY_NC", "ENTRY", "ACTIVE",
+     "本机实测主页 200；api.php 返回 action-notallowed，改走公开 HTML 条目索引",
+     "https://zh.moegirl.org.cn/Mainpage"),
+    ("geng8", "梗百科 geng8.com", "REFERENCE", "HTML_SITE", "SITE_TOS", "ENTRY", "ACTIVE",
+     "本机实测首页 200；/word/*.html 词条可索引", "https://www.geng8.com/"),
+    ("gengbaike-cn", "梗百科 gengbaike.cn", "REFERENCE", "HTML_SITE", "SITE_TOS", "ENTRY", "REGISTER_ONLY",
+     "本机 SSL 证书校验失败；只登记", "https://www.gengbaike.cn/"),
+    ("wikipedia-zh", "中文维基百科", "REFERENCE", "MEDIAWIKI_API", "CC_BY_SA", "ENTRY", "BLOCKED",
+     "本机实测 API 超时；保留历史口径", "https://zh.wikipedia.org/w/api.php"),
+    ("wikidata", "Wikidata", "REFERENCE", "JSON_API", "CC_BY", "ENTRY", "BLOCKED",
+     "本机实测连接重置；保留历史口径", "https://www.wikidata.org/w/api.php"),
+    ("lrclib", "LRCLIB", "LYRICS", "JSON_API", "CC_BY", "ARTICLE", "ACTIVE",
+     "本机实测 /api/v2/search 200；只索引曲目元数据，不取歌词正文",
+     "https://lrclib.net/api/v2/search"),
+    ("imsdb", "IMSDb 剧本库", "SCRIPT", "HTML_SITE", "UNKNOWN", "ARTICLE", "ACTIVE",
+     "本机实测 /genre/Drama 200；只索引剧本名与链接",
+     "https://imsdb.com/genre/Drama"),
+    ("simplyscripts", "SimplyScripts", "SCRIPT", "HTML_SITE", "UNKNOWN", "ARTICLE", "REGISTER_ONLY",
+     "本机实测 200；版权状态因作品而异，暂只登记", "https://www.simplyscripts.com/"),
+    ("gutenberg", "Project Gutenberg 戏剧", "SCRIPT", "HTML_ARCHIVE", "PD_CLAIM", "BOOK", "REGISTER_ONLY",
+     "本机 SSL 证书校验失败；公版戏剧原文站待后续处理", "https://www.gutenberg.org/"),
+    ("uspto-odp", "USPTO Open Data Portal / PatentsView", "PATENT", "KEY_API", "KEY_REQUIRED", "ARTICLE", "REGISTER_ONLY",
+     "本机确认公开 API 需 ODP key；无 key 不拉，支持用户导出文件导入",
+     "https://data.uspto.gov/"),
+    ("google-patents", "Google Patents", "PATENT", "HTML_SITE", "UNKNOWN", "ARTICLE", "BLOCKED",
+     "本机 xhr 查询超时；只登记", "https://patents.google.com/"),
+    ("jdhao-blog", "jdhao.github.io 技术博客", "TUTORIAL", "HTML_SITE", "SITE_TOS", "ARTICLE", "REGISTER_ONLY",
+     "用户点名的个人技术站样本；未纳入自动链路", "https://jdhao.github.io/"),
+    ("paper-reading-skills", "用户榜单：论文阅读 Skill / 仓库", "CODE_REPO", "GIT_API", "UNKNOWN", "BOOK", "REGISTER_ONLY",
+     "用户给定榜单 10 项（evil-read-arxiv / DeepPaperNote / PaperForge 等）；仅登记，不复制内容",
+     "https://github.com/search?q=paper+reading+skill"),
+)
+
+
+def classify_registry() -> list[dict]:
+    """来源登记 → 统一索引记录；status 决定 enabled。"""
+    out = []
+    for sid, title, ctype, channel, rights, granularity, status, note, url in SOURCE_REGISTRY:
+        out.append({
+            "id": f"SRC-{sid}",
+            "title": title,
+            "content_type": ctype,
+            "channel": channel,
+            "rights": rights,
+            "access": ACCESS_BY_RIGHTS[rights],
+            "granularity": granularity,
+            "source": "registry:v2",
+            "license": rights,
+            "lang": "und",
+            "enabled": status == "ACTIVE",
+            "local_body": False,
+            "status": status,
+            "mapping": {"source_ref": url},
+            "note": note,
         })
     return out
 

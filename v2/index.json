@@ -1,0 +1,3529 @@
+{
+ "schema_version": "2.0",
+ "built_at": "2026-12-07 14:00:15",
+ "policy": "扩展来源只索引元数据；正文/PDF/歌词全文/剧本全文一律不入库",
+ "source_registry_status": {
+  "ACTIVE": 7,
+  "REGISTER_ONLY": 9,
+  "BLOCKED": 3
+ },
+ "groups": {
+  "lyrics": 20,
+  "scripts": 50,
+  "reference": 40,
+  "arxiv": 20,
+  "crossref": 20,
+  "registry": 19
+ },
+ "count": 169,
+ "records": [
+  {
+   "id": "L-7800356",
+   "title": "China",
+   "content_type": "LYRICS",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:lrclib",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://lrclib.net/api/v2/search?q=China",
+    "track_id": "7800356",
+    "detail_url": "https://lrclib.net/api/get/7800356"
+   },
+   "note": "曲目题录索引；歌词正文未下载、未入库。",
+   "artist": "Anuel AA",
+   "album": "China",
+   "duration": 296.0,
+   "instrumental": false
+  },
+  {
+   "id": "L-3679221",
+   "title": "China",
+   "content_type": "LYRICS",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:lrclib",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://lrclib.net/api/v2/search?q=China",
+    "track_id": "3679221",
+    "detail_url": "https://lrclib.net/api/get/3679221"
+   },
+   "note": "曲目题录索引；歌词正文未下载、未入库。",
+   "artist": "J Balvin",
+   "album": "China",
+   "duration": 302.0,
+   "instrumental": false
+  },
+  {
+   "id": "L-4174944",
+   "title": "China",
+   "content_type": "LYRICS",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:lrclib",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://lrclib.net/api/v2/search?q=China",
+    "track_id": "4174944",
+    "detail_url": "https://lrclib.net/api/get/4174944"
+   },
+   "note": "曲目题录索引；歌词正文未下载、未入库。",
+   "artist": "Anuel AA, Daddy Yankee, KAROL G, Ozuna & J Balvin",
+   "album": "China",
+   "duration": 302.0,
+   "instrumental": false
+  },
+  {
+   "id": "L-3108365",
+   "title": "China",
+   "content_type": "LYRICS",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:lrclib",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://lrclib.net/api/v2/search?q=China",
+    "track_id": "3108365",
+    "detail_url": "https://lrclib.net/api/get/3108365"
+   },
+   "note": "曲目题录索引；歌词正文未下载、未入库。",
+   "artist": "Anuel Aa",
+   "album": "China",
+   "duration": 302.0,
+   "instrumental": false
+  },
+  {
+   "id": "L-1004338",
+   "title": "China",
+   "content_type": "LYRICS",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:lrclib",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://lrclib.net/api/v2/search?q=China",
+    "track_id": "1004338",
+    "detail_url": "https://lrclib.net/api/get/1004338"
+   },
+   "note": "曲目题录索引；歌词正文未下载、未入库。",
+   "artist": "J Balvin, Ozuna, Anuel AA, Daddy Yankee, Karol G",
+   "album": "China",
+   "duration": 302.0,
+   "instrumental": false
+  },
+  {
+   "id": "L-1031319",
+   "title": "China",
+   "content_type": "LYRICS",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:lrclib",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://lrclib.net/api/v2/search?q=China",
+    "track_id": "1031319",
+    "detail_url": "https://lrclib.net/api/get/1031319"
+   },
+   "note": "曲目题录索引；歌词正文未下载、未入库。",
+   "artist": "Anuel Aa, Daddy Yankee, KAROL G, J Balvin, Ozuna",
+   "album": "China",
+   "duration": 302.0,
+   "instrumental": false
+  },
+  {
+   "id": "L-8670374",
+   "title": "China",
+   "content_type": "LYRICS",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:lrclib",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://lrclib.net/api/v2/search?q=China",
+    "track_id": "8670374",
+    "detail_url": "https://lrclib.net/api/get/8670374"
+   },
+   "note": "曲目题录索引；歌词正文未下载、未入库。",
+   "artist": "Mak Donal/Wendy",
+   "album": "China",
+   "duration": 191.0,
+   "instrumental": false
+  },
+  {
+   "id": "L-8735769",
+   "title": "China",
+   "content_type": "LYRICS",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:lrclib",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://lrclib.net/api/v2/search?q=China",
+    "track_id": "8735769",
+    "detail_url": "https://lrclib.net/api/get/8735769"
+   },
+   "note": "曲目题录索引；歌词正文未下载、未入库。",
+   "artist": "Sophia Scott",
+   "album": "China",
+   "duration": 281.0,
+   "instrumental": false
+  },
+  {
+   "id": "L-8670371",
+   "title": "China",
+   "content_type": "LYRICS",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:lrclib",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://lrclib.net/api/v2/search?q=China",
+    "track_id": "8670371",
+    "detail_url": "https://lrclib.net/api/get/8670371"
+   },
+   "note": "曲目题录索引；歌词正文未下载、未入库。",
+   "artist": "Mak Donal feat. WENDY",
+   "album": "China",
+   "duration": 191.0,
+   "instrumental": false
+  },
+  {
+   "id": "L-19722133",
+   "title": "China",
+   "content_type": "LYRICS",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:lrclib",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://lrclib.net/api/v2/search?q=China",
+    "track_id": "19722133",
+    "detail_url": "https://lrclib.net/api/get/19722133"
+   },
+   "note": "曲目题录索引；歌词正文未下载、未入库。",
+   "artist": "Dani Mocanu",
+   "album": "China",
+   "duration": 146.0,
+   "instrumental": false
+  },
+  {
+   "id": "L-18700445",
+   "title": "China",
+   "content_type": "LYRICS",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:lrclib",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://lrclib.net/api/v2/search?q=China",
+    "track_id": "18700445",
+    "detail_url": "https://lrclib.net/api/get/18700445"
+   },
+   "note": "曲目题录索引；歌词正文未下载、未入库。",
+   "artist": "Dani Mocanu",
+   "album": "China",
+   "duration": 156.0,
+   "instrumental": false
+  },
+  {
+   "id": "L-17079926",
+   "title": "China",
+   "content_type": "LYRICS",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:lrclib",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://lrclib.net/api/v2/search?q=China",
+    "track_id": "17079926",
+    "detail_url": "https://lrclib.net/api/get/17079926"
+   },
+   "note": "曲目题录索引；歌词正文未下载、未入库。",
+   "artist": "Tori Amos",
+   "album": "China",
+   "duration": 300.0,
+   "instrumental": false
+  },
+  {
+   "id": "L-24135218",
+   "title": "China",
+   "content_type": "LYRICS",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:lrclib",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://lrclib.net/api/v2/search?q=China",
+    "track_id": "24135218",
+    "detail_url": "https://lrclib.net/api/get/24135218"
+   },
+   "note": "曲目题录索引；歌词正文未下载、未入库。",
+   "artist": "Wander Love",
+   "album": "China",
+   "duration": 132.0,
+   "instrumental": false
+  },
+  {
+   "id": "L-24008884",
+   "title": "China",
+   "content_type": "LYRICS",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:lrclib",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://lrclib.net/api/v2/search?q=China",
+    "track_id": "24008884",
+    "detail_url": "https://lrclib.net/api/get/24008884"
+   },
+   "note": "曲目题录索引；歌词正文未下载、未入库。",
+   "artist": "Tori Amos",
+   "album": "China",
+   "duration": 210.696,
+   "instrumental": false
+  },
+  {
+   "id": "L-23319803",
+   "title": "China",
+   "content_type": "LYRICS",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:lrclib",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://lrclib.net/api/v2/search?q=China",
+    "track_id": "23319803",
+    "detail_url": "https://lrclib.net/api/get/23319803"
+   },
+   "note": "曲目题录索引；歌词正文未下载、未入库。",
+   "artist": "Daddy Yankee, J. Balvin, Ozuna, Karol G, Anuel AA, Tainy",
+   "album": "China",
+   "duration": 301.752,
+   "instrumental": false
+  },
+  {
+   "id": "L-12870955",
+   "title": "CHINA",
+   "content_type": "LYRICS",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:lrclib",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://lrclib.net/api/v2/search?q=China",
+    "track_id": "12870955",
+    "detail_url": "https://lrclib.net/api/get/12870955"
+   },
+   "note": "曲目题录索引；歌词正文未下载、未入库。",
+   "artist": "Pop X",
+   "album": "CHINA",
+   "duration": 162.0,
+   "instrumental": false
+  },
+  {
+   "id": "L-12861461",
+   "title": "China",
+   "content_type": "LYRICS",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:lrclib",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://lrclib.net/api/v2/search?q=China",
+    "track_id": "12861461",
+    "detail_url": "https://lrclib.net/api/get/12861461"
+   },
+   "note": "曲目题录索引；歌词正文未下载、未入库。",
+   "artist": "Gasmilla",
+   "album": "China",
+   "duration": 234.0,
+   "instrumental": false
+  },
+  {
+   "id": "L-10105757",
+   "title": "China",
+   "content_type": "LYRICS",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:lrclib",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://lrclib.net/api/v2/search?q=China",
+    "track_id": "10105757",
+    "detail_url": "https://lrclib.net/api/get/10105757"
+   },
+   "note": "曲目题录索引；歌词正文未下载、未入库。",
+   "artist": "Anuel Aa, Daddy Yankee, J Balvin, Karol G, Ozuna",
+   "album": "China",
+   "duration": 302.0,
+   "instrumental": false
+  },
+  {
+   "id": "L-12091759",
+   "title": "China",
+   "content_type": "LYRICS",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:lrclib",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://lrclib.net/api/v2/search?q=China",
+    "track_id": "12091759",
+    "detail_url": "https://lrclib.net/api/get/12091759"
+   },
+   "note": "曲目题录索引；歌词正文未下载、未入库。",
+   "artist": "Daddy Yankee",
+   "album": "China",
+   "duration": 302.0,
+   "instrumental": false
+  },
+  {
+   "id": "L-35904549",
+   "title": "China",
+   "content_type": "LYRICS",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:lrclib",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://lrclib.net/api/v2/search?q=China",
+    "track_id": "35904549",
+    "detail_url": "https://lrclib.net/api/get/35904549"
+   },
+   "note": "曲目题录索引；歌词正文未下载、未入库。",
+   "artist": "Red Rockers",
+   "album": "China",
+   "duration": 242.0,
+   "instrumental": false
+  },
+  {
+   "id": "SC-0001",
+   "title": "12 and Holding",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/12 and Holding Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0002",
+   "title": "12 Monkeys",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/12 Monkeys Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0003",
+   "title": "12 Years a Slave",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/12 Years a Slave Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0004",
+   "title": "127 Hours",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/127 Hours Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0005",
+   "title": "1492: Conquest of Paradise",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/1492: Conquest of Paradise Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0006",
+   "title": "17 Again",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/17 Again Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0007",
+   "title": "187",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/187 Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0008",
+   "title": "2012",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/2012 Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0009",
+   "title": "20th Century Women",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/20th Century Women Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0010",
+   "title": "25th Hour",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/25th Hour Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0011",
+   "title": "28 Days Later",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/28 Days Later Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0012",
+   "title": "42",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/42 Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0013",
+   "title": "44 Inch Chest",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/44 Inch Chest Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0014",
+   "title": "50-50",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/50-50 Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0015",
+   "title": "500 Days of Summer",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/500 Days of Summer Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0016",
+   "title": "8 Mile",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/8 Mile Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0017",
+   "title": "9",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/9 Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0018",
+   "title": "A Few Good Men",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/A Few Good Men Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0019",
+   "title": "A Good Person",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/A Good Person Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0020",
+   "title": "A Million Miles Away",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/A Million Miles Away Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0021",
+   "title": "A Most Violent Year",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/A Most Violent Year Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0022",
+   "title": "A Prayer Before Dawn",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/A Prayer Before Dawn Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0023",
+   "title": "A Quiet Place",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/A Quiet Place Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0024",
+   "title": "A Real Pain",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/A Real Pain Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0025",
+   "title": "A Scanner Darkly",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/A Scanner Darkly Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0026",
+   "title": "A.I.",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/A.I. Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0027",
+   "title": "Absolute Power",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/Absolute Power Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0028",
+   "title": "Ad Astra",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/Ad Astra Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0029",
+   "title": "Adaptation",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/Adaptation Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0030",
+   "title": "Affliction",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/Affliction Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0031",
+   "title": "After.Life",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/After.Life Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0032",
+   "title": "Agnes of God",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/Agnes of God Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0033",
+   "title": "Air",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/Air Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0034",
+   "title": "Air Force One",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/Air Force One Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0035",
+   "title": "Ali",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/Ali Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0036",
+   "title": "Alien 3",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/Alien 3 Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0037",
+   "title": "Alien Nation",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/Alien Nation Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0038",
+   "title": "All About Eve",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/All About Eve Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0039",
+   "title": "All of Us Strangers",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/All of Us Strangers Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0040",
+   "title": "All the King's Men",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/All the King",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0041",
+   "title": "All the President's Men",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/All the President",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0042",
+   "title": "Almost Famous",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/Almost Famous Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0043",
+   "title": "Amadeus",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/Amadeus Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0044",
+   "title": "Amelia",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/Amelia Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0045",
+   "title": "American Beauty",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/American Beauty Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0046",
+   "title": "American Fiction",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/American Fiction Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0047",
+   "title": "American Gangster",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/American Gangster Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0048",
+   "title": "American Graffiti",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/American Graffiti Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0049",
+   "title": "American History X",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/American History X Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "SC-0050",
+   "title": "American Hustle",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:imsdb",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://imsdb.com/Movie Scripts/American Hustle Script.html",
+    "catalog_url": "https://imsdb.com/genre/Drama"
+   },
+   "note": "剧本题录索引；剧本全文未下载、未入库；版权状态另行判断。"
+  },
+  {
+   "id": "GE-0001",
+   "title": "白菜对我笑",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ENTRY",
+   "source": "v2:geng8",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://www.geng8.com/word/baicaiduiwoxiao.html",
+    "catalog_url": "https://www.geng8.com/"
+   },
+   "note": "网络流行语词条索引；释义正文未下载、未入库。"
+  },
+  {
+   "id": "GE-0002",
+   "title": "奶蛙",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ENTRY",
+   "source": "v2:geng8",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://www.geng8.com/word/naiwa.html",
+    "catalog_url": "https://www.geng8.com/"
+   },
+   "note": "网络流行语词条索引；释义正文未下载、未入库。"
+  },
+  {
+   "id": "GE-0003",
+   "title": "灭建国",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ENTRY",
+   "source": "v2:geng8",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://www.geng8.com/word/miejianguo.html",
+    "catalog_url": "https://www.geng8.com/"
+   },
+   "note": "网络流行语词条索引；释义正文未下载、未入库。"
+  },
+  {
+   "id": "GE-0004",
+   "title": "中国人会飞",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ENTRY",
+   "source": "v2:geng8",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://www.geng8.com/word/zhongguorenhuifei.html",
+    "catalog_url": "https://www.geng8.com/"
+   },
+   "note": "网络流行语词条索引；释义正文未下载、未入库。"
+  },
+  {
+   "id": "GE-0005",
+   "title": "低山臭水遇知音",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ENTRY",
+   "source": "v2:geng8",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://www.geng8.com/word/dishanchoushuiyuzhiyin.html",
+    "catalog_url": "https://www.geng8.com/"
+   },
+   "note": "网络流行语词条索引；释义正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0006",
+   "title": "超巡！超条前辈",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/%E8%B6%85%E5%B7%A1%EF%BC%81%E8%B6%85%E6%9D%A1%E5%89%8D%E8%BE%88",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0007",
+   "title": "乱世千金倪亚·利斯顿 转生为娇弱千金的弑神武人华丽无双录",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/%E4%B9%B1%E4%B8%96%E5%8D%83%E9%87%91%E5%80%AA%E4%BA%9A%C2%B7%E5%88%A9%E6%96%AF%E9%A1%BF_%E8%BD%AC%E7%94%9F%E4%B8%BA%E5%A8%87%E5%BC%B1%E5%8D%83%E9%87%91%E7%9A%84%E5%BC%91%E7%A5%9E%E6%AD%A6%E4%BA%BA%E5%8D%8E%E4%B8%BD%E6%97%A0%E5%8F%8C%E5%BD%95",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0008",
+   "title": "DARK MACHINE",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/DARK_MACHINE",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0009",
+   "title": "弹珠汽水瓶里的千岁同学(第2季度)",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/%E5%BC%B9%E7%8F%A0%E6%B1%BD%E6%B0%B4%E7%93%B6%E9%87%8C%E7%9A%84%E5%8D%83%E5%B2%81%E5%90%8C%E5%AD%A6",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0010",
+   "title": "冷淡的佐藤同学只对我撒娇",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/%E5%86%B7%E6%B7%A1%E7%9A%84%E4%BD%90%E8%97%A4%E5%90%8C%E5%AD%A6%E5%8F%AA%E5%AF%B9%E6%88%91%E6%92%92%E5%A8%87",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0011",
+   "title": "日本2026年秋季动画专题",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/%E6%97%A5%E6%9C%AC2026%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%8A%A8%E7%94%BB",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0012",
+   "title": "But You Want More",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/But_You_Want_More",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0013",
+   "title": "莉贝雷利奥",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/%E8%8E%89%E8%B4%9D%E9%9B%B7%E5%88%A9%E5%A5%A5",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0014",
+   "title": "每天都是Climax",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/%E6%AF%8F%E5%A4%A9%E9%83%BD%E6%98%AFClimax",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0015",
+   "title": "真央君与魅魔女仆",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/%E7%9C%9F%E5%A4%AE%E5%90%9B%E4%B8%8E%E9%AD%85%E9%AD%94%E5%A5%B3%E4%BB%86",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0016",
+   "title": "Triangle Message",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/Triangle_Message",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0017",
+   "title": "GIFT from THE FIGHT!!",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/GIFT_from_THE_FIGHT!!",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0018",
+   "title": "希多(死亡笔记)",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/%E5%B8%8C%E5%A4%9A(%E6%AD%BB%E4%BA%A1%E7%AC%94%E8%AE%B0)",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0019",
+   "title": "Reverberate",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/Reverberate",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0020",
+   "title": "十年人间",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/%E5%8D%81%E5%B9%B4%E4%BA%BA%E9%97%B4",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0021",
+   "title": "龙卷Chise",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/%E9%BE%99%E5%8D%B7Chise",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0022",
+   "title": "Beginner's High",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/Beginner%27s_High",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0023",
+   "title": "杰拉斯",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/%E6%9D%B0%E6%8B%89%E6%96%AF",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0024",
+   "title": "ReaL",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/ReaL",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0025",
+   "title": "ReaL(Soala)",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/ReaL(Soala)",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0026",
+   "title": "Lyrical Lily翻唱歌曲2",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/Lyrical_Lily%E7%BF%BB%E5%94%B1%E6%AD%8C%E6%9B%B22",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0027",
+   "title": "雷姆(死亡笔记)",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/%E9%9B%B7%E5%A7%86(%E6%AD%BB%E4%BA%A1%E7%AC%94%E8%AE%B0)",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0028",
+   "title": "梁渊",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/%E6%A2%81%E6%B8%8A",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0029",
+   "title": "C基拉",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/C%E5%9F%BA%E6%8B%89",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0030",
+   "title": "王浩然",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/%E7%8E%8B%E6%B5%A9%E7%84%B6",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0031",
+   "title": "ISEGYE IDOL CYPHER",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/ISEGYE_IDOL_CYPHER",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0032",
+   "title": "PUMP JUMP BUMP",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/PUMP_JUMP_BUMP",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0033",
+   "title": "Your Turn",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/Your_Turn",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0034",
+   "title": "某只猫",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/%E6%9F%90%E5%8F%AA%E7%8C%AB",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0035",
+   "title": "Closer",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/Closer",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0036",
+   "title": "猫咪拯救世界！",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/%E7%8C%AB%E5%92%AA%E6%8B%AF%E6%95%91%E4%B8%96%E7%95%8C%EF%BC%81",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0037",
+   "title": "こころがぴょんぴょんするんじゃー！",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/%E4%B8%96%E7%95%8C%E5%8F%98%E6%88%90%E4%BA%86%E5%92%96%E5%95%A1%E5%B1%8B%EF%BC%81",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0038",
+   "title": "萌娘百科崩坏3专题",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/%E5%B4%A9%E5%9D%8F3",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0039",
+   "title": "更快的境界",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/%E5%8A%A0%E9%80%9F%E4%B8%96%E7%95%8C",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "MG-0040",
+   "title": "转生史莱",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "v2:moegirl",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/%E5%85%B3%E4%BA%8E%E6%88%91%E8%BD%AC%E7%94%9F%E5%8F%98%E6%88%90%E5%8F%B2%E8%8E%B1%E5%A7%86%E8%BF%99%E6%A1%A3%E4%BA%8B",
+    "catalog_url": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
+  },
+  {
+   "id": "AX-2206.13022v3",
+   "title": "Status and progress of China SKA Regional Centre prototype",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:arxiv",
+   "license": "OA",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "http://arxiv.org/abs/2206.13022v3",
+    "detail_url": "https://arxiv.org/abs/2206.13022v3"
+   },
+   "note": "arXiv 题录索引；摘要与全文未入库。",
+   "year": "2022",
+   "authors": [
+    "Tao An",
+    "Xiaocong Wu",
+    "Baoqiang Lao",
+    "Shaoguang Guo",
+    "Zhijun Xu",
+    "Weijia Lv",
+    "Yingkang Zhang",
+    "Zhongli Zhang"
+   ]
+  },
+  {
+   "id": "AX-2303.17791v1",
+   "title": "Analysis of the current status of tuberculosis transmission in China based on a heterogeneity model",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:arxiv",
+   "license": "OA",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "http://arxiv.org/abs/2303.17791v1",
+    "detail_url": "https://arxiv.org/abs/2303.17791v1"
+   },
+   "note": "arXiv 题录索引；摘要与全文未入库。",
+   "year": "2023",
+   "authors": [
+    "Chuanqing Xu",
+    "Kedeng Cheng",
+    "Yu Wang",
+    "Songbai Guo",
+    "Maoxing Liu",
+    "Xiaojing Wang",
+    "Zhiguo Zhang"
+   ]
+  },
+  {
+   "id": "AX-1710.07763v1",
+   "title": "Modeling the Annual Growth Rate of Electricity Consumption of China in the 21st Century: Trends and Prediction",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:arxiv",
+   "license": "OA",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "http://arxiv.org/abs/1710.07763v1",
+    "detail_url": "https://arxiv.org/abs/1710.07763v1"
+   },
+   "note": "arXiv 题录索引；摘要与全文未入库。",
+   "year": "2017",
+   "authors": [
+    "Kunjin Chen",
+    "Kunlong Chen"
+   ]
+  },
+  {
+   "id": "AX-1702.02461v1",
+   "title": "Who Will Win Practical Artificial Intelligence? AI Engineerings in China",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:arxiv",
+   "license": "OA",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "http://arxiv.org/abs/1702.02461v1",
+    "detail_url": "https://arxiv.org/abs/1702.02461v1"
+   },
+   "note": "arXiv 题录索引；摘要与全文未入库。",
+   "year": "2017",
+   "authors": [
+    "Huai-Yu Wu",
+    "Feiyue Wang",
+    "Chunhong Pan"
+   ]
+  },
+  {
+   "id": "AX-2305.01642v1",
+   "title": "Construct sparse portfolio with mutual fund's favourite stocks in China A share market",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:arxiv",
+   "license": "OA",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "http://arxiv.org/abs/2305.01642v1",
+    "detail_url": "https://arxiv.org/abs/2305.01642v1"
+   },
+   "note": "arXiv 题录索引；摘要与全文未入库。",
+   "year": "2023",
+   "authors": [
+    "Ke Zhang"
+   ]
+  },
+  {
+   "id": "AX-2304.04676v2",
+   "title": "Adjust factor with volatility model using MAXFLAT low-pass filter and construct portfolio in China A share market",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:arxiv",
+   "license": "OA",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "http://arxiv.org/abs/2304.04676v2",
+    "detail_url": "https://arxiv.org/abs/2304.04676v2"
+   },
+   "note": "arXiv 题录索引；摘要与全文未入库。",
+   "year": "2023",
+   "authors": [
+    "Ke Zhang"
+   ]
+  },
+  {
+   "id": "AX-0911.3421v1",
+   "title": "The Emergence of China as a Leading Nation in Science",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:arxiv",
+   "license": "OA",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "http://arxiv.org/abs/0911.3421v1",
+    "detail_url": "https://arxiv.org/abs/0911.3421v1"
+   },
+   "note": "arXiv 题录索引；摘要与全文未入库。",
+   "year": "2009",
+   "authors": [
+    "Ping Zhou",
+    "Loet Leydesdorff"
+   ]
+  },
+  {
+   "id": "AX-1705.00294v1",
+   "title": "Tales of Emotion and Stock in China: Volatility, Causality and Prediction",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:arxiv",
+   "license": "OA",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "http://arxiv.org/abs/1705.00294v1",
+    "detail_url": "https://arxiv.org/abs/1705.00294v1"
+   },
+   "note": "arXiv 题录索引；摘要与全文未入库。",
+   "year": "2017",
+   "authors": [
+    "Zhenkun Zhou",
+    "Ke Xu",
+    "Jichang Zhao"
+   ]
+  },
+  {
+   "id": "AX-1903.08915v2",
+   "title": "Characterizing HCI Research in China: Streams, Methodologies and Future Directions",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:arxiv",
+   "license": "OA",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "http://arxiv.org/abs/1903.08915v2",
+    "detail_url": "https://arxiv.org/abs/1903.08915v2"
+   },
+   "note": "arXiv 题录索引；摘要与全文未入库。",
+   "year": "2019",
+   "authors": [
+    "Tao Bi",
+    "Yiyi Zhang",
+    "Chongyang Wang",
+    "Amid Ayobi"
+   ]
+  },
+  {
+   "id": "AX-2511.13507v1",
+   "title": "Mapping the Vanishing and Transformation of Urban Villages in China",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:arxiv",
+   "license": "OA",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "http://arxiv.org/abs/2511.13507v1",
+    "detail_url": "https://arxiv.org/abs/2511.13507v1"
+   },
+   "note": "arXiv 题录索引；摘要与全文未入库。",
+   "year": "2025",
+   "authors": [
+    "Wenyu Zhang",
+    "Yao Tong",
+    "Yiqiu Liu",
+    "Rui Cao"
+   ]
+  },
+  {
+   "id": "AX-1605.01840v2",
+   "title": "Probing the origin of our universe through primordial gravitational waves by Ali CMB project",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:arxiv",
+   "license": "OA",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "http://arxiv.org/abs/1605.01840v2",
+    "detail_url": "https://arxiv.org/abs/1605.01840v2"
+   },
+   "note": "arXiv 题录索引；摘要与全文未入库。",
+   "year": "2016",
+   "authors": [
+    "Yi-Fu Cai",
+    "Xinmin Zhang"
+   ]
+  },
+  {
+   "id": "AX-2501.15023v2",
+   "title": "Future Cosmology: New Physics and Opportunity from the China Space Station Telescope (CSST)",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:arxiv",
+   "license": "OA",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "http://arxiv.org/abs/2501.15023v2",
+    "detail_url": "https://arxiv.org/abs/2501.15023v2"
+   },
+   "note": "arXiv 题录索引；摘要与全文未入库。",
+   "year": "2025",
+   "authors": [
+    "Yan Gong",
+    "Haitao Miao",
+    "Xingchen Zhou",
+    "Qi Xiong",
+    "Yingxiao Song",
+    "Yuer Jiang",
+    "Minglin Wang",
+    "Junhui Yan",
+    "Beichen Wu",
+    "Furen Deng"
+   ]
+  },
+  {
+   "id": "AX-1812.04083v1",
+   "title": "The China crisis",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:arxiv",
+   "license": "OA",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "http://arxiv.org/abs/1812.04083v1",
+    "detail_url": "https://arxiv.org/abs/1812.04083v1"
+   },
+   "note": "arXiv 题录索引；摘要与全文未入库。",
+   "year": "2018",
+   "authors": [
+    "Xiaowei Liu"
+   ]
+  },
+  {
+   "id": "AX-1803.06032v1",
+   "title": "You Watch, You Give, and You Engage: A Study of Live Streaming Practices in China",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:arxiv",
+   "license": "OA",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "http://arxiv.org/abs/1803.06032v1",
+    "detail_url": "https://arxiv.org/abs/1803.06032v1"
+   },
+   "note": "arXiv 题录索引；摘要与全文未入库。",
+   "year": "2018",
+   "authors": [
+    "Zhicong Lu",
+    "Haijun Xia",
+    "Seongkook Heo",
+    "Daniel Wigdor"
+   ]
+  },
+  {
+   "id": "AX-2308.08776v2",
+   "title": "Large Language Models at Work in China's Labor Market",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:arxiv",
+   "license": "OA",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "http://arxiv.org/abs/2308.08776v2",
+    "detail_url": "https://arxiv.org/abs/2308.08776v2"
+   },
+   "note": "arXiv 题录索引；摘要与全文未入库。",
+   "year": "2023",
+   "authors": [
+    "Qin Chen",
+    "Jinfeng Ge",
+    "Huaqing Xie",
+    "Xingcheng Xu",
+    "Yanqing Yang"
+   ]
+  },
+  {
+   "id": "AX-1601.07050v1",
+   "title": "Roadmap for gravitational wave detection in space - a preliminary study",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:arxiv",
+   "license": "OA",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "http://arxiv.org/abs/1601.07050v1",
+    "detail_url": "https://arxiv.org/abs/1601.07050v1"
+   },
+   "note": "arXiv 题录索引；摘要与全文未入库。",
+   "year": "2016",
+   "authors": [
+    "Wei Gao",
+    "Peng Xu",
+    "Xing Bian",
+    "Zhoujian Cao",
+    "Zijing Chang",
+    "Peng Dong",
+    "Xuefei Gong",
+    "Shuanglin Huang",
+    "Peng Ju",
+    "Li'e Qiang"
+   ]
+  },
+  {
+   "id": "AX-1204.0447v1",
+   "title": "How China Is Blocking Tor",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:arxiv",
+   "license": "OA",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "http://arxiv.org/abs/1204.0447v1",
+    "detail_url": "https://arxiv.org/abs/1204.0447v1"
+   },
+   "note": "arXiv 题录索引；摘要与全文未入库。",
+   "year": "2012",
+   "authors": [
+    "Philipp Winter",
+    "Stefan Lindskog"
+   ]
+  },
+  {
+   "id": "AX-1511.08033v1",
+   "title": "On Mathematical Symbols in China",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:arxiv",
+   "license": "OA",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "http://arxiv.org/abs/1511.08033v1",
+    "detail_url": "https://arxiv.org/abs/1511.08033v1"
+   },
+   "note": "arXiv 题录索引；摘要与全文未入库。",
+   "year": "2015",
+   "authors": [
+    "Fang Li",
+    "Yong Zhang"
+   ]
+  },
+  {
+   "id": "AX-1810.02466v1",
+   "title": "The Looming Threat of China: An Analysis of Chinese Influence on Bitcoin",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:arxiv",
+   "license": "OA",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "http://arxiv.org/abs/1810.02466v1",
+    "detail_url": "https://arxiv.org/abs/1810.02466v1"
+   },
+   "note": "arXiv 题录索引；摘要与全文未入库。",
+   "year": "2018",
+   "authors": [
+    "Ben Kaiser",
+    "Mireya Jurado",
+    "Alex Ledger"
+   ]
+  },
+  {
+   "id": "AX-2609.19033v1",
+   "title": "Intergenerational Mobility in China",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:arxiv",
+   "license": "OA",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "http://arxiv.org/abs/2609.19033v1",
+    "detail_url": "https://arxiv.org/abs/2609.19033v1"
+   },
+   "note": "arXiv 题录索引；摘要与全文未入库。",
+   "year": "2026",
+   "authors": [
+    "Yi Fan",
+    "Junjian Yi",
+    "Junsen Zhang"
+   ]
+  },
+  {
+   "id": "CR-10.17660/ejhs.2019/84.1.6",
+   "title": "Effects of partial root drying on strawberry fruit",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:crossref",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://doi.org/10.17660/ejhs.2019/84.1.6",
+    "doi": "10.17660/ejhs.2019/84.1.6"
+   },
+   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
+   "year": "2019",
+   "publisher": "CABI Publishing",
+   "work_type": "journal-article"
+  },
+  {
+   "id": "CR-10.1155/2015/945359",
+   "title": "A Novel Imbalanced Data Classification Approach Based on Logistic Regression and Fisher Discriminant",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:crossref",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://doi.org/10.1155/2015/945359",
+    "doi": "10.1155/2015/945359"
+   },
+   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
+   "year": "2015",
+   "publisher": "Wiley",
+   "work_type": "journal-article"
+  },
+  {
+   "id": "CR-10.1155/2017/2498957",
+   "title": "miRNA-Disease Association Prediction with Collaborative Matrix Factorization",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:crossref",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://doi.org/10.1155/2017/2498957",
+    "doi": "10.1155/2017/2498957"
+   },
+   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
+   "year": "2017",
+   "publisher": "Wiley",
+   "work_type": "journal-article"
+  },
+  {
+   "id": "CR-10.1186/s12889-022-14187-5",
+   "title": "Association between sleep quality and urolithiasis among general population in Western China: a cross-sectional study",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:crossref",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://doi.org/10.1186/s12889-022-14187-5",
+    "doi": "10.1186/s12889-022-14187-5"
+   },
+   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
+   "year": "2022",
+   "publisher": "Springer Science and Business Media LLC",
+   "work_type": "journal-article"
+  },
+  {
+   "id": "CR-10.30632/spwla-2022-0077",
+   "title": "A Monitoring CO2 Method by the Dual Cross Section Pulsed Neutron Logging Technology in Heavy Oil Reservoirs",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:crossref",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://doi.org/10.30632/spwla-2022-0077",
+    "doi": "10.30632/spwla-2022-0077"
+   },
+   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
+   "year": "2022",
+   "publisher": "Society of Petrophysicists and Well Log Analysts",
+   "work_type": "proceedings-article"
+  },
+  {
+   "id": "CR-10.1186/s12931-024-02743-z",
+   "title": "Dectin-1 aggravates neutrophil inflammation through caspase-11/4-mediated macrophage pyroptosis in asthma",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:crossref",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://doi.org/10.1186/s12931-024-02743-z",
+    "doi": "10.1186/s12931-024-02743-z"
+   },
+   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
+   "year": "2024",
+   "publisher": "Springer Science and Business Media LLC",
+   "work_type": "journal-article"
+  },
+  {
+   "id": "CR-10.1155/2014/975456",
+   "title": "A Survey of Partition-Based Techniques for Copy-Move Forgery Detection",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:crossref",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://doi.org/10.1155/2014/975456",
+    "doi": "10.1155/2014/975456"
+   },
+   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
+   "year": "2014",
+   "publisher": "Wiley",
+   "work_type": "journal-article"
+  },
+  {
+   "id": "CR-10.19103/as.2023.0122.18",
+   "title": "Improving agri-food supply chains in Asia",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:crossref",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://doi.org/10.19103/as.2023.0122.18",
+    "doi": "10.19103/as.2023.0122.18"
+   },
+   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
+   "year": "2024",
+   "publisher": "Burleigh Dodds Science Publishing",
+   "work_type": "book-chapter"
+  },
+  {
+   "id": "CR-10.1016/j.na.2020.111999",
+   "title": "Index iteration theories for periodic orbits: Old and new",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:crossref",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://doi.org/10.1016/j.na.2020.111999",
+    "doi": "10.1016/j.na.2020.111999"
+   },
+   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
+   "year": "2020",
+   "publisher": "Elsevier BV",
+   "work_type": "journal-article"
+  },
+  {
+   "id": "CR-10.3390/s24196359",
+   "title": "Microfluidic-Based Electrical Operation and Measurement Methods in Single-Cell Analysis",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:crossref",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://doi.org/10.3390/s24196359",
+    "doi": "10.3390/s24196359"
+   },
+   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
+   "year": "2024",
+   "publisher": "MDPI AG",
+   "work_type": "journal-article"
+  },
+  {
+   "id": "CR-10.30632/spwla-2021-0115",
+   "title": "AN ACCURATELY DETERMINING POROSITY METHOD FROM PULSED-NEUTRON ELEMENT LOGGING IN UNCONVENTIONAL RESERVOIRS",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:crossref",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://doi.org/10.30632/spwla-2021-0115",
+    "doi": "10.30632/spwla-2021-0115"
+   },
+   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
+   "year": "2021",
+   "publisher": "Society of Petrophysicists and Well Log Analysts",
+   "work_type": "proceedings-article"
+  },
+  {
+   "id": "CR-10.17660/ejhs.2021/86.2.5",
+   "title": "Size-controlling interstocks affect growth vigour by downregulating photosynthesis in eight-year-old ‘Red Fuji’ apple trees",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:crossref",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://doi.org/10.17660/ejhs.2021/86.2.5",
+    "doi": "10.17660/ejhs.2021/86.2.5"
+   },
+   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
+   "year": "2021",
+   "publisher": "CABI Publishing",
+   "work_type": "journal-article"
+  },
+  {
+   "id": "CR-10.1155/2017/1395025",
+   "title": "Memetic Differential Evolution with an Improved Contraction Criterion",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:crossref",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://doi.org/10.1155/2017/1395025",
+    "doi": "10.1155/2017/1395025"
+   },
+   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
+   "year": "2017",
+   "publisher": "Wiley",
+   "work_type": "journal-article"
+  },
+  {
+   "id": "CR-10.1038/s41541-024-01041-5",
+   "title": "Persistence of hepatitis E vaccine-induced antibody response across different dosage schedules and baseline serostatus",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:crossref",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://doi.org/10.1038/s41541-024-01041-5",
+    "doi": "10.1038/s41541-024-01041-5"
+   },
+   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
+   "year": "2024",
+   "publisher": "Springer Science and Business Media LLC",
+   "work_type": "journal-article"
+  },
+  {
+   "id": "CR-10.30632/spwla-2022-0093",
+   "title": "A Well Cementation Evaluation Method by the Azimuthal Gamma Combination With the Acoustic Logging in Horizontal Well",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:crossref",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://doi.org/10.30632/spwla-2022-0093",
+    "doi": "10.30632/spwla-2022-0093"
+   },
+   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
+   "year": "2022",
+   "publisher": "Society of Petrophysicists and Well Log Analysts",
+   "work_type": "proceedings-article"
+  },
+  {
+   "id": "CR-10.1155/2013/368202",
+   "title": "Diarylfluorene‐Based Shape‐Persistent Organic Nanomolecular Frameworks via Iterative Friedel‐Crafts Protocol toward Multicomponent Organic Semiconductors",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:crossref",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://doi.org/10.1155/2013/368202",
+    "doi": "10.1155/2013/368202"
+   },
+   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
+   "year": "2013",
+   "publisher": "Wiley",
+   "work_type": "journal-article"
+  },
+  {
+   "id": "CR-10.1016/j.neuroimage.2018.10.063",
+   "title": "People got lost in solving a set of similar problems",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:crossref",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://doi.org/10.1016/j.neuroimage.2018.10.063",
+    "doi": "10.1016/j.neuroimage.2018.10.063"
+   },
+   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
+   "year": "2019",
+   "publisher": "Elsevier BV",
+   "work_type": "journal-article"
+  },
+  {
+   "id": "CR-10.1155/2013/867426",
+   "title": "Effect of Gold/Fe<sub>3</sub>O<sub>4</sub> Nanoparticles on Biocompatibility and Neural Differentiation of Rat Olfactory Bulb Neural Stem Cells",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:crossref",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://doi.org/10.1155/2013/867426",
+    "doi": "10.1155/2013/867426"
+   },
+   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
+   "year": "2013",
+   "publisher": "Wiley",
+   "work_type": "journal-article"
+  },
+  {
+   "id": "CR-10.1038/s41438-021-00491-5",
+   "title": "PbEIL1 acts upstream of<i>PbCysp1</i>to regulate ovule senescence in seedless pear",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:crossref",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://doi.org/10.1038/s41438-021-00491-5",
+    "doi": "10.1038/s41438-021-00491-5"
+   },
+   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
+   "year": "2021",
+   "publisher": "Oxford University Press (OUP)",
+   "work_type": "journal-article"
+  },
+  {
+   "id": "CR-10.3390/cryst13030545",
+   "title": "Temperature Dependence of Optical Bistability in Superconductor–Semiconductor Photonic Crystals Embedded with Graphene",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:crossref",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://doi.org/10.3390/cryst13030545",
+    "doi": "10.3390/cryst13030545"
+   },
+   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
+   "year": "2023",
+   "publisher": "MDPI AG",
+   "work_type": "journal-article"
+  },
+  {
+   "id": "SRC-openalex-works",
+   "title": "OpenAlex Works",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "registry:v2",
+   "license": "OA",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "status": "ACTIVE",
+   "mapping": {
+    "source_ref": "https://api.openalex.org/works"
+   },
+   "note": "本机实测 200；papers/pull.py 已接入"
+  },
+  {
+   "id": "SRC-arxiv",
+   "title": "arXiv API",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "registry:v2",
+   "license": "OA",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "status": "ACTIVE",
+   "mapping": {
+    "source_ref": "https://export.arxiv.org/api/query"
+   },
+   "note": "本机实测 200；preprint 题录"
+  },
+  {
+   "id": "SRC-crossref",
+   "title": "Crossref REST API",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "registry:v2",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "status": "ACTIVE",
+   "mapping": {
+    "source_ref": "https://api.crossref.org/works"
+   },
+   "note": "本机实测 200；DOI 题录"
+  },
+  {
+   "id": "SRC-semanticscholar",
+   "title": "Semantic Scholar Graph API",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "registry:v2",
+   "license": "OA",
+   "lang": "und",
+   "enabled": false,
+   "local_body": false,
+   "status": "REGISTER_ONLY",
+   "mapping": {
+    "source_ref": "https://api.semanticscholar.org/graph/v1/paper/search"
+   },
+   "note": "本机实测匿名 429；待注册/退避后启用"
+  },
+  {
+   "id": "SRC-pubscholar",
+   "title": "PubScholar 公益学术平台",
+   "content_type": "PAPER",
+   "channel": "HTML_SITE",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "registry:v2",
+   "license": "OA",
+   "lang": "und",
+   "enabled": false,
+   "local_body": false,
+   "status": "REGISTER_ONLY",
+   "mapping": {
+    "source_ref": "https://pubscholar.cn/"
+   },
+   "note": "官方平台，开放全文需逐页判断；未纳入自动链路"
+  },
+  {
+   "id": "SRC-baidu-baike",
+   "title": "百度百科",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ENTRY",
+   "source": "registry:v2",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": false,
+   "local_body": false,
+   "status": "REGISTER_ONLY",
+   "mapping": {
+    "source_ref": "https://baike.baidu.com/"
+   },
+   "note": "本机实测词条页 403；无公开匿名 API，只登记"
+  },
+  {
+   "id": "SRC-moegirl",
+   "title": "萌娘百科",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "CC_BY_NC",
+   "access": "PUBLIC_NON_COMMERCIAL",
+   "granularity": "ENTRY",
+   "source": "registry:v2",
+   "license": "CC_BY_NC",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "status": "ACTIVE",
+   "mapping": {
+    "source_ref": "https://zh.moegirl.org.cn/Mainpage"
+   },
+   "note": "本机实测主页 200；api.php 返回 action-notallowed，改走公开 HTML 条目索引"
+  },
+  {
+   "id": "SRC-geng8",
+   "title": "梗百科 geng8.com",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ENTRY",
+   "source": "registry:v2",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "status": "ACTIVE",
+   "mapping": {
+    "source_ref": "https://www.geng8.com/"
+   },
+   "note": "本机实测首页 200；/word/*.html 词条可索引"
+  },
+  {
+   "id": "SRC-gengbaike-cn",
+   "title": "梗百科 gengbaike.cn",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ENTRY",
+   "source": "registry:v2",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": false,
+   "local_body": false,
+   "status": "REGISTER_ONLY",
+   "mapping": {
+    "source_ref": "https://www.gengbaike.cn/"
+   },
+   "note": "本机 SSL 证书校验失败；只登记"
+  },
+  {
+   "id": "SRC-wikipedia-zh",
+   "title": "中文维基百科",
+   "content_type": "REFERENCE",
+   "channel": "MEDIAWIKI_API",
+   "rights": "CC_BY_SA",
+   "access": "PUBLIC_ATTRIBUTION_SHARE_ALIKE",
+   "granularity": "ENTRY",
+   "source": "registry:v2",
+   "license": "CC_BY_SA",
+   "lang": "und",
+   "enabled": false,
+   "local_body": false,
+   "status": "BLOCKED",
+   "mapping": {
+    "source_ref": "https://zh.wikipedia.org/w/api.php"
+   },
+   "note": "本机实测 API 超时；保留历史口径"
+  },
+  {
+   "id": "SRC-wikidata",
+   "title": "Wikidata",
+   "content_type": "REFERENCE",
+   "channel": "JSON_API",
+   "rights": "CC_BY",
+   "access": "PUBLIC_ATTRIBUTION",
+   "granularity": "ENTRY",
+   "source": "registry:v2",
+   "license": "CC_BY",
+   "lang": "und",
+   "enabled": false,
+   "local_body": false,
+   "status": "BLOCKED",
+   "mapping": {
+    "source_ref": "https://www.wikidata.org/w/api.php"
+   },
+   "note": "本机实测连接重置；保留历史口径"
+  },
+  {
+   "id": "SRC-lrclib",
+   "title": "LRCLIB",
+   "content_type": "LYRICS",
+   "channel": "JSON_API",
+   "rights": "CC_BY",
+   "access": "PUBLIC_ATTRIBUTION",
+   "granularity": "ARTICLE",
+   "source": "registry:v2",
+   "license": "CC_BY",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "status": "ACTIVE",
+   "mapping": {
+    "source_ref": "https://lrclib.net/api/v2/search"
+   },
+   "note": "本机实测 /api/v2/search 200；只索引曲目元数据，不取歌词正文"
+  },
+  {
+   "id": "SRC-imsdb",
+   "title": "IMSDb 剧本库",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "registry:v2",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "status": "ACTIVE",
+   "mapping": {
+    "source_ref": "https://imsdb.com/genre/Drama"
+   },
+   "note": "本机实测 /genre/Drama 200；只索引剧本名与链接"
+  },
+  {
+   "id": "SRC-simplyscripts",
+   "title": "SimplyScripts",
+   "content_type": "SCRIPT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "registry:v2",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": false,
+   "local_body": false,
+   "status": "REGISTER_ONLY",
+   "mapping": {
+    "source_ref": "https://www.simplyscripts.com/"
+   },
+   "note": "本机实测 200；版权状态因作品而异，暂只登记"
+  },
+  {
+   "id": "SRC-gutenberg",
+   "title": "Project Gutenberg 戏剧",
+   "content_type": "SCRIPT",
+   "channel": "HTML_ARCHIVE",
+   "rights": "PD_CLAIM",
+   "access": "PUBLIC_LOCAL_ARCHIVE",
+   "granularity": "BOOK",
+   "source": "registry:v2",
+   "license": "PD_CLAIM",
+   "lang": "und",
+   "enabled": false,
+   "local_body": false,
+   "status": "REGISTER_ONLY",
+   "mapping": {
+    "source_ref": "https://www.gutenberg.org/"
+   },
+   "note": "本机 SSL 证书校验失败；公版戏剧原文站待后续处理"
+  },
+  {
+   "id": "SRC-uspto-odp",
+   "title": "USPTO Open Data Portal / PatentsView",
+   "content_type": "PATENT",
+   "channel": "KEY_API",
+   "rights": "KEY_REQUIRED",
+   "access": "KEY_REQUIRED_NO_FETCH",
+   "granularity": "ARTICLE",
+   "source": "registry:v2",
+   "license": "KEY_REQUIRED",
+   "lang": "und",
+   "enabled": false,
+   "local_body": false,
+   "status": "REGISTER_ONLY",
+   "mapping": {
+    "source_ref": "https://data.uspto.gov/"
+   },
+   "note": "本机确认公开 API 需 ODP key；无 key 不拉，支持用户导出文件导入"
+  },
+  {
+   "id": "SRC-google-patents",
+   "title": "Google Patents",
+   "content_type": "PATENT",
+   "channel": "HTML_SITE",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "registry:v2",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": false,
+   "local_body": false,
+   "status": "BLOCKED",
+   "mapping": {
+    "source_ref": "https://patents.google.com/"
+   },
+   "note": "本机 xhr 查询超时；只登记"
+  },
+  {
+   "id": "SRC-jdhao-blog",
+   "title": "jdhao.github.io 技术博客",
+   "content_type": "TUTORIAL",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ARTICLE",
+   "source": "registry:v2",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": false,
+   "local_body": false,
+   "status": "REGISTER_ONLY",
+   "mapping": {
+    "source_ref": "https://jdhao.github.io/"
+   },
+   "note": "用户点名的个人技术站样本；未纳入自动链路"
+  },
+  {
+   "id": "SRC-paper-reading-skills",
+   "title": "用户榜单：论文阅读 Skill / 仓库",
+   "content_type": "CODE_REPO",
+   "channel": "GIT_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "BOOK",
+   "source": "registry:v2",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": false,
+   "local_body": false,
+   "status": "REGISTER_ONLY",
+   "mapping": {
+    "source_ref": "https://github.com/search?q=paper+reading+skill"
+   },
+   "note": "用户给定榜单 10 项（evil-read-arxiv / DeepPaperNote / PaperForge 等）；仅登记，不复制内容"
+  }
+ ]
+}

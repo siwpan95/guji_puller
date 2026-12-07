@@ -25,17 +25,20 @@ PAPER_INDEX = ROOT / "papers" / "index.json"
 ESSAY_INDEX = ROOT / "essays" / "index.json"
 MAGAZINE_INDEX = ROOT / "magazines" / "index.json"
 REPORT_INDEX = ROOT / "reports" / "index.json"
+V2_INDEX = ROOT / "v2" / "index.json"
 READER = ROOT / "索引阅读器.html"
 DATA_RE = re.compile(
     r'<script id="INDEX_DATA" type="application/json">(.*?)</script>', re.S)
 CHECK_NAMES = (
     "index metadata", "one-to-one mapping", "paper OA index",
     "essay metadata index", "magazine metadata index",
-    "report metadata index", "no fulltext artifacts", "index reader",
+    "report metadata index", "v2 extended sources",
+    "no fulltext artifacts", "index reader",
 )
 FORBIDDEN = taxonomy.FORBIDDEN_CONTENT_KEYS + (
     "abstract_inverted_index", "essay_text", "article_text",
-    "journal_text", "report_text")
+    "journal_text", "report_text", "lyrics", "script_text",
+    "entry_text", "abstract", "summary", "description")
 
 
 def _check(condition: bool, message: str) -> None:
@@ -143,7 +146,8 @@ def check_paper_oa_index(payload: dict) -> None:
     n, errors = mod.verify_index(PAPER_INDEX)
     _check(not errors, f"论文题录校验失败: {errors[:3]}（{n} 项）")
     paper = json.loads(PAPER_INDEX.read_text(encoding="utf-8"))
-    actual = {r["id"] for r in payload["records"] if r["content_type"] == "PAPER"}
+    actual = {r["id"] for r in payload["records"]
+              if r["content_type"] == "PAPER" and r["source"] == "openalex:works"}
     expected = {r["id"] for r in paper["records"]}
     _check(actual == expected, "论文题录 ↔ 统一索引未一一对应")
     _check(all(r.get("mapping", {}).get("oa_url") for r in paper["records"]),
@@ -189,22 +193,40 @@ def check_report_metadata_index(payload: dict) -> None:
            "报告题录缺 OA 链接")
 
 
+def check_v2_extended_sources(payload: dict) -> None:
+    spec = importlib.util.spec_from_file_location(
+        "guji_v2_pull", ROOT / "v2" / "pull.py")
+    _check(spec is not None and spec.loader is not None, "无法加载 v2/pull.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    n, errors = mod.verify_index(V2_INDEX)
+    _check(not errors, f"v2 索引校验失败: {errors[:3]}（{n} 项）")
+    data = json.loads(V2_INDEX.read_text(encoding="utf-8"))
+    actual = {r["id"] for r in payload["records"] if r["source"].startswith("v2:")}
+    actual |= {r["id"] for r in payload["records"] if r["source"] == "registry:v2"}
+    expected = {r["id"] for r in data["records"]}
+    _check(actual == expected, "v2 来源登记 ↔ 统一索引未一一对应")
+    _check({"LYRICS", "SCRIPT", "REFERENCE", "CODE_REPO"} <= set(taxonomy.CONTENT_TYPES),
+           "v2 内容体裁未登记")
+    _check(len(taxonomy.SOURCE_REGISTRY) >= 19, "来源登记不足 19 条")
+
+
 def check_no_fulltext_artifacts() -> None:
     allowed = {"README.md", "manifest.json", "index.json", "pull.py"}
     for folder, index_path in (
         ("papers", PAPER_INDEX), ("essays", ESSAY_INDEX),
         ("magazines", MAGAZINE_INDEX), ("reports", REPORT_INDEX),
+        ("v2", V2_INDEX),
     ):
         directory = ROOT / folder
         actual = {p.name for p in directory.iterdir() if p.is_file()}
         _check(actual <= allowed, f"{folder}/ 出现额外文件 {sorted(actual - allowed)}")
         _check(not (directory / "fulltext").exists(), f"{folder}/fulltext 不应存在")
         _check(not (directory / "essays").exists(), "essays/essays 不应存在")
-        raw = index_path.read_text(encoding="utf-8")
-        for key in FORBIDDEN:
-            _check(f'"{key}":' not in raw, f"{folder} 题录含禁止键 {key}")
-    _check("abstract_inverted_index" not in PAPER_INDEX.read_text(encoding="utf-8"),
-           "摘要倒置索引不得入库")
+        data = json.loads(index_path.read_text(encoding="utf-8"))
+        for r in data.get("records", []):
+            for key in FORBIDDEN:
+                _check(key not in r, f"{folder} 题录 {r.get('id')} 含禁止键 {key}")
 
 
 def check_index_reader(payload: dict) -> None:
@@ -233,6 +255,7 @@ def main() -> int:
         ("essay metadata index", lambda: check_essay_metadata_index(payload)),
         ("magazine metadata index", lambda: check_magazine_metadata_index(payload)),
         ("report metadata index", lambda: check_report_metadata_index(payload)),
+        ("v2 extended sources", lambda: check_v2_extended_sources(payload)),
         ("no fulltext artifacts", check_no_fulltext_artifacts),
         ("index reader", lambda: check_index_reader(payload)),
     )

@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "updated": "2026-12-07",
+  "limits": {
+    "lyrics": 50,
+    "scripts": 50,
+    "reference": 40,
+    "arxiv": 20,
+    "crossref": 20
+  },
+  "delay_seconds": 0.6,
+  "user_agent": "guji_puller-v2/0.1 (index-only)",
+  "policy": "扩展来源只索引元数据；正文/PDF/歌词全文/剧本全文一律不入库"
+}

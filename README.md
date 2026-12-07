@@ -79,9 +79,10 @@ python -m unittest discover -s tests -v     # 分类 / 索引 / 题录 / 阅读�
 **入口改为 `索引阅读器.html`**（双击即用、按四维筛选、外链直达来源）。旧 `阅读器.html`
 依赖已剥离的语料目录，保留为历史构建脚本产物，不再作为当前入口。
 
-本机实测（2026-12-07）：索引共 **728 条 / 启用 690**，其中胡适日记 5、
-kanseki 21、noveldown 规则 312、论文 OA 题录 20、作文题录 300、期刊题录 20、报告题录 50。索引记录禁止出现
-`body/text/content/fulltext/abstract_inverted_index/essay_text/article_text/journal_text/report_text` 键；测试样本可保留，全文一律不入库。
+本机实测（2026-12-07）：索引共 **897 条 / 启用 847**，其中胡适日记 5、kanseki 21、
+noveldown 规则 312、论文 OA 题录 20、作文题录 300、期刊题录 20、报告题录 50，
+以及 v2 扩展来源 169（百科/歌词/剧本/arXiv/Crossref/来源登记）。索引记录禁止出现
+`body/text/content/fulltext/abstract_inverted_index/essay_text/article_text/journal_text/report_text/lyrics/script_text/entry_text` 键；测试样本可保留，全文一律不入库。
 
 ### 论文 OA 题录（P1）
 
@@ -136,6 +137,21 @@ python reports/pull.py verify
 百科/工具书原方案本机不可复现（`zh.wikipedia.org` API 超时、`wikidata.org` 连接重置），
 故 P2-B 改选报告线。样本查询 `China`，50 条；`type` 字段原样保留以区分报告/工作论文。
 
+### v2 扩展来源（来源覆盖复盘）
+
+根据用户反馈补齐：`REFERENCE` 不只有维基百科，还纳入梗百科 `geng8.com`、萌娘百科公开条目；
+百度百科 / gengbaike.cn 本机不可复现，只登记。`PAPER` 不只有 OpenAlex，还纳入 arXiv 与 Crossref；
+Semantic Scholar 匿名 429、PubScholar 逐页判断，只登记。`LYRICS` 接 LRCLIB v2 搜索，
+`SCRIPT` 接 IMSDb 戏剧目录，`PATENT` 因 USPTO ODP 需 API key 只登记 + 支持用户导出 CSV 导入。
+`jdhao.github.io` 类技术教程与用户榜单 10 个论文阅读仓库作为 `TUTORIAL` / `CODE_REPO` 登记。
+完整矩阵见 [docs/来源登记.md](docs/来源登记.md)。
+
+```bash
+python v2/pull.py fetch        # 百科/歌词/剧本/arXiv/Crossref/来源登记（只元数据）
+python v2/pull.py verify
+python patents/pull.py verify  # 无 key 时只提示，不失败
+```
+
 ## 目录结构
 
 ```
@@ -150,7 +166,10 @@ guji_puller/
 ├── essays/                     ← 作文题录（只 scores.txt，无正文）
 ├── magazines/                  ← 期刊题录（刊级元数据，无正文/PDF/影像）
 ├── reports/                    ← 报告题录（只 OA 题录，无全文/PDF）
-├── tests/                      ← 分类 / 索引 / 论文 / 作文 / 期刊 / 报告 / 阅读器测试
+├── v2/                         ← 扩展来源：百科/歌词/剧本/arXiv/Crossref/登记
+├── patents/                    ← 专利题录（key-gated + 导出 CSV 导入）
+├── docs/来源登记.md             ← 19 条来源矩阵与本机实测状态
+├── tests/                      ← 分类 / 索引 / 各题录 / v2 / 阅读器测试
 ├── selfcheck.py                ← 无头自检（抓取器 + 索引 + 阅读器）
 ├── crawl/                      ← build_all.py（历史语料构建）+ build_index_reader.py
 ├── kanseki/                    ← 古籍拉取子系统（manifest 选书制）
@@ -184,6 +203,8 @@ python papers/pull.py fetch --limit 20   # 论文 OA 题录（只题录）
 python essays/pull.py fetch              # 作文题录（只 scores.txt）
 python magazines/pull.py fetch           # 期刊题录（刊级元数据）
 python reports/pull.py fetch             # 报告题录（只 OA 题录）
+python v2/pull.py fetch                  # v2 扩展来源（只元数据）
+python patents/pull.py verify            # 专利线 key-gated 检查
 python index.py build                    # 统一索引清单
 python crawl/build_index_reader.py       # 索引阅读器
 python selfcheck.py                      # 全量自检

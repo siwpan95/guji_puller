@@ -50,8 +50,9 @@ def _summary(records: list[dict]) -> dict:
 def build(root: Path = ROOT, papers_path: Path | None = None,
           essays_path: Path | None = None,
           magazines_path: Path | None = None,
-          reports_path: Path | None = None) -> dict:
-    """汇总胡适日记、kanseki manifest、noveldown 规则、论文/作文/期刊/报告题录。"""
+          reports_path: Path | None = None,
+          v2_path: Path | None = None) -> dict:
+    """汇总胡适日记、kanseki、noveldown、论文/作文/期刊/报告及 v2 扩展来源。"""
     manifest = json.loads((root / "kanseki" / "manifest.json").read_text(encoding="utf-8"))
     records = taxonomy.classify_hushi()
     records += [taxonomy.classify_book(b) for b in manifest["books"]]
@@ -69,6 +70,9 @@ def build(root: Path = ROOT, papers_path: Path | None = None,
 
     reports = reports_path or (root / "reports" / "index.json")
     records += _load_records(reports)
+
+    v2 = v2_path or (root / "v2" / "index.json")
+    records += _load_records(v2)
 
     ids = [r["id"] for r in records]
     dupes = {i for i in ids if ids.count(i) > 1}
@@ -145,7 +149,8 @@ def cmd_build(args: argparse.Namespace) -> int:
     essays = Path(args.essays).resolve() if args.essays else None
     magazines = Path(args.magazines).resolve() if args.magazines else None
     reports = Path(args.reports).resolve() if args.reports else None
-    payload = build(root, papers, essays, magazines, reports)
+    v2 = Path(args.v2).resolve() if args.v2 else None
+    payload = build(root, papers, essays, magazines, reports, v2)
     json_path = Path(args.json).resolve() if args.json else root / "索引清单.json"
     md_path = Path(args.md).resolve() if args.md else root / "索引清单.md"
     json_path.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -166,6 +171,7 @@ def main(argv: list[str] | None = None) -> int:
     b.add_argument("--essays", help="作文题录索引路径")
     b.add_argument("--magazines", help="期刊题录索引路径")
     b.add_argument("--reports", help="报告题录索引路径")
+    b.add_argument("--v2", help="v2 扩展来源索引路径")
     b.add_argument("--json", help="JSON 输出路径")
     b.add_argument("--md", help="Markdown 输出路径")
     b.set_defaults(func=cmd_build)

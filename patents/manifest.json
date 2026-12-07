@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "updated": "2026-12-07",
+  "source": "uspto-odp",
+  "api": "https://api.uspto.gov/api/v1/patent/applications/search",
+  "key_env": "USPTO_ODP_API_KEY",
+  "policy": "专利题录索引；无 key 不请求，正文/权利要求/说明书不入仓",
+  "dimensions": {
+    "content_type": "PATENT",
+    "channel": "KEY_API",
+    "rights": "KEY_REQUIRED",
+    "access": "KEY_REQUIRED_NO_FETCH",
+    "granularity": "ARTICLE"
+  }
+}
