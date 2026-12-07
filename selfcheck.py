@@ -22,14 +22,16 @@ import taxonomy  # noqa: E402
 INDEX_JSON = ROOT / "索引清单.json"
 INDEX_MD = ROOT / "索引清单.md"
 PAPER_INDEX = ROOT / "papers" / "index.json"
+ESSAY_INDEX = ROOT / "essays" / "index.json"
 READER = ROOT / "索引阅读器.html"
 DATA_RE = re.compile(
     r'<script id="INDEX_DATA" type="application/json">(.*?)</script>', re.S)
 CHECK_NAMES = (
     "index metadata", "one-to-one mapping", "paper OA index",
-    "no fulltext artifacts", "index reader",
+    "essay metadata index", "no fulltext artifacts", "index reader",
 )
-FORBIDDEN = taxonomy.FORBIDDEN_CONTENT_KEYS + ("abstract_inverted_index",)
+FORBIDDEN = taxonomy.FORBIDDEN_CONTENT_KEYS + (
+    "abstract_inverted_index", "essay_text")
 
 
 def _check(condition: bool, message: str) -> None:
@@ -42,6 +44,16 @@ def _load_papers_module():
         "guji_papers_pull", ROOT / "papers" / "pull.py")
     if spec is None or spec.loader is None:
         raise RuntimeError("无法加载 papers/pull.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def _load_essays_module():
+    spec = importlib.util.spec_from_file_location(
+        "guji_essays_pull", ROOT / "essays" / "pull.py")
+    if spec is None or spec.loader is None:
+        raise RuntimeError("无法加载 essays/pull.py")
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     return mod
@@ -114,16 +126,32 @@ def check_paper_oa_index(payload: dict) -> None:
            "论文题录缺 OA 链接")
 
 
+def check_essay_metadata_index(payload: dict) -> None:
+    mod = _load_essays_module()
+    cfg = mod.manifest()
+    n, errors = mod.verify_index(ESSAY_INDEX, cfg)
+    _check(not errors, f"作文题录校验失败: {errors[:3]}（{n} 项）")
+    essay = json.loads(ESSAY_INDEX.read_text(encoding="utf-8"))
+    actual = {r["id"] for r in payload["records"] if r["content_type"] == "ESSAY"}
+    expected = {r["id"] for r in essay["records"]}
+    _check(actual == expected, "作文题录 ↔ 统一索引未一一对应")
+    _check(all(r.get("mapping", {}).get("essay_url") for r in essay["records"]),
+           "作文题录缺 essay_url 一一映射")
+
+
 def check_no_fulltext_artifacts() -> None:
     allowed = {"README.md", "manifest.json", "index.json", "pull.py"}
-    papers_dir = ROOT / "papers"
-    actual = {p.name for p in papers_dir.iterdir() if p.is_file()}
-    _check(actual <= allowed, f"papers/ 出现额外文件 {sorted(actual - allowed)}")
-    _check(not (papers_dir / "fulltext").exists(), "papers/fulltext 不应存在")
-    raw = PAPER_INDEX.read_text(encoding="utf-8")
-    _check("abstract_inverted_index" not in raw, "摘要倒置索引不得入库")
-    for key in FORBIDDEN:
-        _check(f'"{key}":' not in raw, f"论文题录含禁止键 {key}")
+    for folder, index_path in (("papers", PAPER_INDEX), ("essays", ESSAY_INDEX)):
+        directory = ROOT / folder
+        actual = {p.name for p in directory.iterdir() if p.is_file()}
+        _check(actual <= allowed, f"{folder}/ 出现额外文件 {sorted(actual - allowed)}")
+        _check(not (directory / "fulltext").exists(), f"{folder}/fulltext 不应存在")
+        _check(not (directory / "essays").exists(), "essays/essays 不应存在")
+        raw = index_path.read_text(encoding="utf-8")
+        for key in FORBIDDEN:
+            _check(f'"{key}":' not in raw, f"{folder} 题录含禁止键 {key}")
+    _check("abstract_inverted_index" not in PAPER_INDEX.read_text(encoding="utf-8"),
+           "摘要倒置索引不得入库")
 
 
 def check_index_reader(payload: dict) -> None:
@@ -149,6 +177,7 @@ def main() -> int:
     checks = (
         ("one-to-one mapping", lambda: check_one_to_one(payload)),
         ("paper OA index", lambda: check_paper_oa_index(payload)),
+        ("essay metadata index", lambda: check_essay_metadata_index(payload)),
         ("no fulltext artifacts", check_no_fulltext_artifacts),
         ("index reader", lambda: check_index_reader(payload)),
     )

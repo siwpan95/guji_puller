@@ -27,7 +27,7 @@ POLICY = (
 )
 
 
-def _load_papers(path: Path) -> list[dict]:
+def _load_records(path: Path) -> list[dict]:
     if not path.is_file():
         return []
     data = json.loads(path.read_text(encoding="utf-8"))
@@ -47,8 +47,9 @@ def _summary(records: list[dict]) -> dict:
     }
 
 
-def build(root: Path = ROOT, papers_path: Path | None = None) -> dict:
-    """汇总胡适日记、kanseki manifest、noveldown 规则、论文题录。"""
+def build(root: Path = ROOT, papers_path: Path | None = None,
+          essays_path: Path | None = None) -> dict:
+    """汇总胡适日记、kanseki manifest、noveldown 规则、论文与作文题录。"""
     manifest = json.loads((root / "kanseki" / "manifest.json").read_text(encoding="utf-8"))
     records = taxonomy.classify_hushi()
     records += [taxonomy.classify_book(b) for b in manifest["books"]]
@@ -56,7 +57,10 @@ def build(root: Path = ROOT, papers_path: Path | None = None) -> dict:
         root / "noveldown" / "noveldown" / "rules")
 
     papers = papers_path or (root / "papers" / "index.json")
-    records += _load_papers(papers)
+    records += _load_records(papers)
+
+    essays = essays_path or (root / "essays" / "index.json")
+    records += _load_records(essays)
 
     ids = [r["id"] for r in records]
     dupes = {i for i in ids if ids.count(i) > 1}
@@ -130,7 +134,8 @@ def to_markdown(payload: dict) -> str:
 def cmd_build(args: argparse.Namespace) -> int:
     root = Path(args.root).resolve() if args.root else ROOT
     papers = Path(args.papers).resolve() if args.papers else None
-    payload = build(root, papers)
+    essays = Path(args.essays).resolve() if args.essays else None
+    payload = build(root, papers, essays)
     json_path = Path(args.json).resolve() if args.json else root / "索引清单.json"
     md_path = Path(args.md).resolve() if args.md else root / "索引清单.md"
     json_path.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -148,6 +153,7 @@ def main(argv: list[str] | None = None) -> int:
     b = sub.add_parser("build", help="生成索引清单")
     b.add_argument("--root", help="仓库根目录（默认脚本所在目录）")
     b.add_argument("--papers", help="论文题录索引路径")
+    b.add_argument("--essays", help="作文题录索引路径")
     b.add_argument("--json", help="JSON 输出路径")
     b.add_argument("--md", help="Markdown 输出路径")
     b.set_defaults(func=cmd_build)

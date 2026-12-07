@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "updated": "2026-12-07",
+  "source": "aes-dataset",
+  "repo": "declan-haojin/AES-Dataset",
+  "branch": "master",
+  "scores_path": "scores.txt",
+  "essays_dir": "essays",
+  "essay_count": 300,
+  "encoding": "utf-8",
+  "license": "MIT",
+  "license_url": "https://github.com/declan-haojin/AES-Dataset/blob/master/LICENSE",
+  "policy": "只索引 scores.txt 题录；作文正文不下载、不入库、不仓外存档",
+  "dimensions": {
+    "content_type": "ESSAY",
+    "channel": "GIT_API",
+    "rights": "MIT",
+    "access": "PUBLIC_REDISTRIBUTABLE",
+    "granularity": "ARTICLE"
+  }
+}
