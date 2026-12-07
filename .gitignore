@@ -8,3 +8,5 @@ __pycache__/
 
 # 本地语料存档：殆知阁数据集无明示开源许可、不可重分发；登记见 allin-PKM catalog/
 kanseki/library/
+papers/.cache/
+阅读器.html

@@ -7,6 +7,7 @@
 
     info        版本 / 入口 / 自检 / 依赖的机器可读概览（json）
     version     打印版本
+    index       生成统一索引清单（只元数据，无正文）
     selfcheck   跑本仓无头自检（selfcheck.py）
     launch      启动本仓入口（）
 
@@ -72,6 +73,10 @@ def _run(script: str, argv: list[str]) -> int:
     return subprocess.call([sys.executable, str(target), *argv])
 
 
+def cmd_index(args: argparse.Namespace) -> int:
+    return _run("index.py", args.passthrough)
+
+
 def cmd_selfcheck(args: argparse.Namespace) -> int:
     if not HAS_SELFCHECK:
         print("本仓没有 selfcheck.py", file=sys.stderr)
@@ -96,6 +101,10 @@ def build_parser() -> argparse.ArgumentParser:
 
     sub.add_parser("info", help="机器可读的仓概览（json）").set_defaults(func=cmd_info)
     sub.add_parser("version", help="打印版本").set_defaults(func=cmd_version)
+
+    ix = sub.add_parser("index", help="生成统一索引清单（只元数据）")
+    ix.add_argument("passthrough", nargs=argparse.REMAINDER, help="透传给 index.py 的参数")
+    ix.set_defaults(func=cmd_index)
 
     sc = sub.add_parser("selfcheck", help="跑本仓无头自检")
     sc.add_argument("passthrough", nargs=argparse.REMAINDER, help="透传给 selfcheck.py 的参数")

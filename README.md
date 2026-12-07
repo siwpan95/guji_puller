@@ -62,12 +62,32 @@ python kanseki/pull.py list|pull|verify   # 列书目 / 拉取 / 对账
 字体反爬解码 / 六层免费拦截 / 断点续爬能力随引擎收入。依赖独立
 （`pip install -r noveldown/requirements.txt`），GUI 与打包已裁剪，不影响主线零依赖。
 
+## 三、统一分类与索引（2026-12-07 确认）
+
+全仓统一采用**四维分类**：`内容体裁 × 来源通道 × 权利/准入 × 条目粒度`，口径见
+[docs/内容分类体系.md](docs/内容分类体系.md)。**只索引、不入库正文，不做仓外专门存档**；
+每条记录带 `mapping`，指向 manifest / 规则文件 / 本地目录 / 源 URL，方便一一查找。
+
+```bash
+python index.py build                       # 生成 索引清单.json + 索引清单.md
+python -m unittest discover -s tests -v     # 分类与索引机械自检
+```
+
+本机实测（2026-12-07）：索引共 **338 条 / 启用 300**，其中胡适日记 5、
+kanseki 21、noveldown 规则 312。索引记录禁止出现 `body/text/content/fulltext` 键；
+测试样本可保留，全文一律不入库。
+
 ## 目录结构
 
 ```
 guji_puller/
 ├── 阅读器.html                 ← 总集阅读器（4898 篇 = 胡适日记 + kanseki 古籍）
 ├── cli.py                      ← allin 生成 CLI（info/version/selfcheck/launch）
+├── taxonomy.py                 ← 四维分类口径与来源映射
+├── index.py                    ← 索引清单生成器（只元数据，无正文）
+├── 索引清单.json / .md          ← 一一对应索引（机器 / 人读）
+├── docs/内容分类体系.md         ← 分类口径与数据纪律
+├── tests/                      ← 分类与索引单元测试
 ├── selfcheck.py                ← 无头自检（含 kanseki 条目一致性校验）
 ├── 1910-1917/ 1950-1953/       ← 胡适日记结构化分册
 ├── 全编OCR-1919-1949/ 全编OCR-1954-1962/   ← 全编 OCR 卷
