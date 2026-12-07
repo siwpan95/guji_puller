@@ -73,9 +73,21 @@ python index.py build                       # 生成 索引清单.json + 索引�
 python -m unittest discover -s tests -v     # 分类与索引机械自检
 ```
 
-本机实测（2026-12-07）：索引共 **338 条 / 启用 300**，其中胡适日记 5、
-kanseki 21、noveldown 规则 312。索引记录禁止出现 `body/text/content/fulltext` 键；
-测试样本可保留，全文一律不入库。
+本机实测（2026-12-07）：索引共 **358 条 / 启用 320**，其中胡适日记 5、
+kanseki 21、noveldown 规则 312、论文 OA 题录 20。索引记录禁止出现
+`body/text/content/fulltext/abstract_inverted_index` 键；测试样本可保留，全文一律不入库。
+
+### 论文 OA 题录（P1）
+
+`papers/` 通过 OpenAlex Works API 只拉题录与合法 OA 链接，不下载 PDF、不抓商业库正文：
+
+```bash
+python papers/pull.py fetch --limit 20
+python papers/pull.py verify
+```
+
+题录落位 `PAPER / JSON_API / OA / ARTICLE`；当前样本查询为
+`Chinese classics digitization`（2020 年以来 OA），仅作索引样例。
 
 ## 目录结构
 
@@ -87,8 +99,9 @@ guji_puller/
 ├── index.py                    ← 索引清单生成器（只元数据，无正文）
 ├── 索引清单.json / .md          ← 一一对应索引（机器 / 人读）
 ├── docs/内容分类体系.md         ← 分类口径与数据纪律
-├── tests/                      ← 分类与索引单元测试
-├── selfcheck.py                ← 无头自检（含 kanseki 条目一致性校验）
+├── papers/                     ← 论文 OA 题录（只题录 + OA 链接）
+├── tests/                      ← 分类、索引、论文题录单元测试
+├── selfcheck.py                ← 无头自检（抓取器 + 索引一致性）
 ├── 1910-1917/ 1950-1953/       ← 胡适日记结构化分册
 ├── 全编OCR-1919-1949/ 全编OCR-1954-1962/   ← 全编 OCR 卷
 ├── 辑补-网络连载/               ← 辑补卷（B 站 412 指纹风控踩坑记录见其 README）

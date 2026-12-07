@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "built_at": "2026-12-07 12:59:32",
+ "built_at": "2026-12-07 13:01:36",
  "policy": "只索引、不入库正文；不做仓外专门存档；测试样本可保留。每条记录均带 mapping，指向 manifest / 规则文件 / 源 URL，便于一一查找。",
  "dimensions": {
   "content_type": [
@@ -57,12 +57,13 @@
   ]
  },
  "summary": {
-  "total": 338,
-  "enabled": 300,
+  "total": 358,
+  "enabled": 320,
   "by_content_type": {
    "CLASSIC": 12,
    "DIARY": 5,
    "FICTION": 313,
+   "PAPER": 20,
    "POETRY": 4,
    "PROSE": 4
   },
@@ -70,6 +71,7 @@
    "GIT_API": 10,
    "GIT_CLONE": 2,
    "HTML_ARCHIVE": 5,
+   "JSON_API": 20,
    "MEDIAWIKI_API": 1,
    "RULE_SITE": 317,
    "SITEMAP_HTML": 3
@@ -77,10 +79,12 @@
   "by_rights": {
    "CC_BY_SA": 3,
    "MIT": 7,
+   "OA": 20,
    "PD_CLAIM": 16,
    "UNKNOWN": 312
   },
   "by_granularity": {
+   "ARTICLE": 20,
    "CHAPTER": 323,
    "ENTRY": 14,
    "VOLUME": 1
@@ -8255,6 +8259,628 @@
     ]
    },
    "note": ""
+  },
+  {
+   "id": "P-W7118165672",
+   "title": "Chinese Buddhist Canon Digitization: A Review and Prospects",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "openalex:works",
+   "license": "cc-by",
+   "lang": "en",
+   "enabled": true,
+   "local_body": false,
+   "year": 2026,
+   "work_type": "article",
+   "journal": "Religions",
+   "authors": [
+    "Xu Zhang"
+   ],
+   "cited_by_count": 0,
+   "mapping": {
+    "source_ref": "https://openalex.org/W7118165672",
+    "oa_url": "https://www.mdpi.com/2077-1444/17/1/52/pdf?version=1767432675",
+    "doi": "https://doi.org/10.3390/rel17010052",
+    "landing_page_url": "https://doi.org/10.3390/rel17010052",
+    "pdf_url": "https://www.mdpi.com/2077-1444/17/1/52/pdf?version=1767432675"
+   },
+   "note": "题录索引；全文未下载、未入库。"
+  },
+  {
+   "id": "P-W4411131660",
+   "title": "Digital-Intelligence Empowerment in the Multi-Dimensional Communication and Inheritance of Chinese and Foreign Literary Classics",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "openalex:works",
+   "license": "cc-by",
+   "lang": "en",
+   "enabled": true,
+   "local_body": false,
+   "year": 2025,
+   "work_type": "article",
+   "journal": "Journal of Education and Culture Studies",
+   "authors": [
+    "Mingfeng Fan",
+    "Zhifan Yang",
+    "Yi Luo",
+    "Zhiyu Ren"
+   ],
+   "cited_by_count": 0,
+   "mapping": {
+    "source_ref": "https://openalex.org/W4411131660",
+    "oa_url": "https://doi.org/10.22158/jecs.v9n2p114",
+    "doi": "https://doi.org/10.22158/jecs.v9n2p114",
+    "landing_page_url": "https://doi.org/10.22158/jecs.v9n2p114",
+    "pdf_url": ""
+   },
+   "note": "题录索引；全文未下载、未入库。"
+  },
+  {
+   "id": "P-W4404029799",
+   "title": "Linking past insights with contemporary understanding: an ontological and knowledge graph approach to the transmission of ancient Chinese classics",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "openalex:works",
+   "license": "cc-by",
+   "lang": "en",
+   "enabled": true,
+   "local_body": false,
+   "year": 2024,
+   "work_type": "article",
+   "journal": "Heritage Science",
+   "authors": [
+    "Yu Cui",
+    "Shenjun Yao",
+    "Jianping Wu",
+    "Muhan Lv"
+   ],
+   "cited_by_count": 22,
+   "mapping": {
+    "source_ref": "https://openalex.org/W4404029799",
+    "oa_url": "https://doi.org/10.1186/s40494-024-01504-x",
+    "doi": "https://doi.org/10.1186/s40494-024-01504-x",
+    "landing_page_url": "https://doi.org/10.1186/s40494-024-01504-x",
+    "pdf_url": ""
+   },
+   "note": "题录索引；全文未下载、未入库。"
+  },
+  {
+   "id": "P-W7162670434",
+   "title": "Research on Digitization of Folk Belief Inheritance in Southern Fujian China",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "openalex:works",
+   "license": "UNKNOWN",
+   "lang": "en",
+   "enabled": true,
+   "local_body": false,
+   "year": 2026,
+   "work_type": "article",
+   "journal": "Economic society and humanities.",
+   "authors": [
+    "Xiuxing Cai"
+   ],
+   "cited_by_count": 0,
+   "mapping": {
+    "source_ref": "https://openalex.org/W7162670434",
+    "oa_url": "http://www.aeph.press/uploadfile/202604/0e12644dee4fdc2.pdf",
+    "doi": "https://doi.org/10.62381/e264113",
+    "landing_page_url": "https://doi.org/10.62381/e264113",
+    "pdf_url": "http://www.aeph.press/uploadfile/202604/0e12644dee4fdc2.pdf"
+   },
+   "note": "题录索引；全文未下载、未入库。"
+  },
+  {
+   "id": "P-W4411830789",
+   "title": "Measuring accommodation: a quantitative text-reuse analysis of Matteo Ricci’s reliance on chinese classics",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "openalex:works",
+   "license": "cc-by",
+   "lang": "en",
+   "enabled": true,
+   "local_body": false,
+   "year": 2025,
+   "work_type": "article",
+   "journal": "International Journal of Digital Humanities",
+   "authors": [
+    "Stuart M. McManus",
+    "Yuji Li",
+    "Leo Tam",
+    "Shuyang Qiu",
+    "Songyu Liu",
+    "Daniel Ng",
+    "Warner Wong",
+    "Letian Yu"
+   ],
+   "cited_by_count": 6,
+   "mapping": {
+    "source_ref": "https://openalex.org/W4411830789",
+    "oa_url": "https://link.springer.com/content/pdf/10.1007/s42803-025-00104-w.pdf",
+    "doi": "https://doi.org/10.1007/s42803-025-00104-w",
+    "landing_page_url": "https://doi.org/10.1007/s42803-025-00104-w",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s42803-025-00104-w.pdf"
+   },
+   "note": "题录索引；全文未下载、未入库。"
+  },
+  {
+   "id": "P-W7204631612",
+   "title": "The Digitization of an Archaeologist",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "openalex:works",
+   "license": "cc-by",
+   "lang": "en",
+   "enabled": true,
+   "local_body": false,
+   "year": 2026,
+   "work_type": "article",
+   "journal": "Primitive Tider",
+   "authors": [
+    "Alexis Pantos",
+    "Letizia Bonelli",
+    "Ingvild Solberg Andreassen",
+    "Sjoerd van Riel"
+   ],
+   "cited_by_count": 0,
+   "mapping": {
+    "source_ref": "https://openalex.org/W7204631612",
+    "oa_url": "https://journals.uio.no/PT/article/download/13547/11091",
+    "doi": "https://doi.org/10.5617/pt.13547",
+    "landing_page_url": "https://doi.org/10.5617/pt.13547",
+    "pdf_url": "https://journals.uio.no/PT/article/download/13547/11091"
+   },
+   "note": "题录索引；全文未下载、未入库。"
+  },
+  {
+   "id": "P-W3013004604",
+   "title": "Digitization – hopes and fears",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "openalex:works",
+   "license": "cc-by",
+   "lang": "de",
+   "enabled": true,
+   "local_body": false,
+   "year": 2020,
+   "work_type": "article",
+   "journal": "TATuP - Zeitschrift für Technikfolgenabschätzung in Theorie und Praxis",
+   "authors": [
+    "Paul Grünke",
+    "Aleksandra Kazakova"
+   ],
+   "cited_by_count": 0,
+   "mapping": {
+    "source_ref": "https://openalex.org/W3013004604",
+    "oa_url": "https://tatup.de/index.php/tatup/article/download/6798/11471",
+    "doi": "https://doi.org/10.14512/tatup.29.1.60",
+    "landing_page_url": "https://doi.org/10.14512/tatup.29.1.60",
+    "pdf_url": "https://tatup.de/index.php/tatup/article/download/6798/11471"
+   },
+   "note": "题录索引；全文未下载、未入库。"
+  },
+  {
+   "id": "P-W4408512001",
+   "title": "The Influence of Digital Education Technology on University Educators Teaching Chinese Classics and East Asian Studies: A Qualitative Analysis",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "openalex:works",
+   "license": "cc-by",
+   "lang": "en",
+   "enabled": true,
+   "local_body": false,
+   "year": 2024,
+   "work_type": "article",
+   "journal": "The Educational Review USA",
+   "authors": [
+    "Yanfeng Hu",
+    "Guitai Jin"
+   ],
+   "cited_by_count": 0,
+   "mapping": {
+    "source_ref": "https://openalex.org/W4408512001",
+    "oa_url": "https://www.hillpublisher.com/UpFile/202412/20241206175754.pdf",
+    "doi": "https://doi.org/10.26855/er.2024.11.011",
+    "landing_page_url": "https://doi.org/10.26855/er.2024.11.011",
+    "pdf_url": "https://www.hillpublisher.com/UpFile/202412/20241206175754.pdf"
+   },
+   "note": "题录索引；全文未下载、未入库。"
+  },
+  {
+   "id": "P-W4406100661",
+   "title": "Exploring the Promotion Mode of the Library of Chinese Classical Antiquities in the Context of Digitization",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "openalex:works",
+   "license": "cc-by",
+   "lang": "en",
+   "enabled": true,
+   "local_body": false,
+   "year": 2024,
+   "work_type": "article",
+   "journal": "Media and Communication Research",
+   "authors": [
+    "Liu Yu"
+   ],
+   "cited_by_count": 0,
+   "mapping": {
+    "source_ref": "https://openalex.org/W4406100661",
+    "oa_url": "https://www.clausiuspress.com/assets/default/article/2025/01/06/article_1736174452.pdf",
+    "doi": "https://doi.org/10.23977/mediacr.2024.050413",
+    "landing_page_url": "https://doi.org/10.23977/mediacr.2024.050413",
+    "pdf_url": "https://www.clausiuspress.com/assets/default/article/2025/01/06/article_1736174452.pdf"
+   },
+   "note": "题录索引；全文未下载、未入库。"
+  },
+  {
+   "id": "P-W4402932076",
+   "title": "Cataloging and the study of ancient Chinese book classification systems",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "openalex:works",
+   "license": "cc-by-nc",
+   "lang": "en",
+   "enabled": true,
+   "local_body": false,
+   "year": 2024,
+   "work_type": "article",
+   "journal": "Transactions on Social Science Education and Humanities Research",
+   "authors": [
+    "Qiaoxuan He"
+   ],
+   "cited_by_count": 0,
+   "mapping": {
+    "source_ref": "https://openalex.org/W4402932076",
+    "oa_url": "https://wepub.org/index.php/TSSEHR/article/download/3701/4048",
+    "doi": "https://doi.org/10.62051/jhf9wg08",
+    "landing_page_url": "https://doi.org/10.62051/jhf9wg08",
+    "pdf_url": "https://wepub.org/index.php/TSSEHR/article/download/3701/4048"
+   },
+   "note": "题录索引；全文未下载、未入库。"
+  },
+  {
+   "id": "P-W4405582404",
+   "title": "Construction and Application of a Corpus-based Teaching Platform for English Translation of Chinese Classics",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "openalex:works",
+   "license": "cc-by",
+   "lang": "en",
+   "enabled": true,
+   "local_body": false,
+   "year": 2024,
+   "work_type": "article",
+   "journal": "The Educational Review USA",
+   "authors": [
+    "LI Zhi-ping"
+   ],
+   "cited_by_count": 4,
+   "mapping": {
+    "source_ref": "https://openalex.org/W4405582404",
+    "oa_url": "https://www.hillpublisher.com/UpFile/202411/20241105111826.pdf",
+    "doi": "https://doi.org/10.26855/er.2024.10.003",
+    "landing_page_url": "https://doi.org/10.26855/er.2024.10.003",
+    "pdf_url": "https://www.hillpublisher.com/UpFile/202411/20241105111826.pdf"
+   },
+   "note": "题录索引；全文未下载、未入库。"
+  },
+  {
+   "id": "P-W7167702860",
+   "title": "The Art of Fluidity in Cultural Heritage Transmission – A Mixed-Methods Study of 'China in Classics'",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "openalex:works",
+   "license": "cc-by",
+   "lang": "en",
+   "enabled": true,
+   "local_body": false,
+   "year": 2026,
+   "work_type": "preprint",
+   "journal": "Research Square",
+   "authors": [
+    "Yuting Zheng",
+    "Sisi Zhang"
+   ],
+   "cited_by_count": 0,
+   "mapping": {
+    "source_ref": "https://openalex.org/W7167702860",
+    "oa_url": "https://www.researchsquare.com/article/rs-9603594/latest.pdf",
+    "doi": "https://doi.org/10.21203/rs.3.rs-9603594/v1",
+    "landing_page_url": "https://doi.org/10.21203/rs.3.rs-9603594/v1",
+    "pdf_url": "https://www.researchsquare.com/article/rs-9603594/latest.pdf"
+   },
+   "note": "题录索引；全文未下载、未入库。"
+  },
+  {
+   "id": "P-W4400463585",
+   "title": "The strategy of traditional Chinese settlement digitization: a landscape gene information chain theory-based perspective",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "openalex:works",
+   "license": "cc-by",
+   "lang": "en",
+   "enabled": true,
+   "local_body": false,
+   "year": 2024,
+   "work_type": "article",
+   "journal": "Heritage Science",
+   "authors": [
+    "Qier SA",
+    "Zaiming Qu",
+    "Yangyang Liu",
+    "Weilun Shan"
+   ],
+   "cited_by_count": 31,
+   "mapping": {
+    "source_ref": "https://openalex.org/W4400463585",
+    "oa_url": "https://heritagesciencejournal.springeropen.com/counter/pdf/10.1186/s40494-024-01342-x",
+    "doi": "https://doi.org/10.1186/s40494-024-01342-x",
+    "landing_page_url": "https://doi.org/10.1186/s40494-024-01342-x",
+    "pdf_url": "https://heritagesciencejournal.springeropen.com/counter/pdf/10.1186/s40494-024-01342-x"
+   },
+   "note": "题录索引；全文未下载、未入库。"
+  },
+  {
+   "id": "P-W3153293756",
+   "title": "Research on the Evolution of “Ren” and “Li” in SikuQuanshu Confucian Classics",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "openalex:works",
+   "license": "cc-by",
+   "lang": "en",
+   "enabled": true,
+   "local_body": false,
+   "year": 2021,
+   "work_type": "article",
+   "journal": "Frontiers in Psychology",
+   "authors": [
+    "Bo Hu",
+    "Fugui Xing",
+    "Miaorong Fan",
+    "Tingshao Zhu"
+   ],
+   "cited_by_count": 19,
+   "mapping": {
+    "source_ref": "https://openalex.org/W3153293756",
+    "oa_url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.603344/pdf",
+    "doi": "https://doi.org/10.3389/fpsyg.2021.603344",
+    "landing_page_url": "https://doi.org/10.3389/fpsyg.2021.603344",
+    "pdf_url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.603344/pdf"
+   },
+   "note": "题录索引；全文未下载、未入库。"
+  },
+  {
+   "id": "P-W7106105254",
+   "title": "A Quantitative Review of Ancient Chinese Book Digitization: Research Trends and Development Based on DeepSeek-V3 and BER Topic",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "openalex:works",
+   "license": "UNKNOWN",
+   "lang": "en",
+   "enabled": true,
+   "local_body": false,
+   "year": 2025,
+   "work_type": "article",
+   "journal": "International Journal of English Literature and Social Sciences",
+   "authors": [
+    "Li Mingxia",
+    "Li Wenke"
+   ],
+   "cited_by_count": 1,
+   "mapping": {
+    "source_ref": "https://openalex.org/W7106105254",
+    "oa_url": "https://ijels.com/upload_document/issue_files/17IJELS-111202521-AQuantitative.pdf",
+    "doi": "https://doi.org/10.22161/ijels.106.17",
+    "landing_page_url": "https://doi.org/10.22161/ijels.106.17",
+    "pdf_url": "https://ijels.com/upload_document/issue_files/17IJELS-111202521-AQuantitative.pdf"
+   },
+   "note": "题录索引；全文未下载、未入库。"
+  },
+  {
+   "id": "P-W4392013451",
+   "title": "Perspective of Digital Humanities On Person Names in Chinese Pre-Qin Classic",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "openalex:works",
+   "license": "UNKNOWN",
+   "lang": "en",
+   "enabled": true,
+   "local_body": false,
+   "year": 2024,
+   "work_type": "article",
+   "journal": "Journal on Computing and Cultural Heritage",
+   "authors": [
+    "Liu Liu",
+    "Chufei Liu",
+    "Wenqi Li",
+    "Dongbo Wang",
+    "Shuiqing Huang"
+   ],
+   "cited_by_count": 4,
+   "mapping": {
+    "source_ref": "https://openalex.org/W4392013451",
+    "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3647997",
+    "doi": "https://doi.org/10.1145/3647997",
+    "landing_page_url": "https://doi.org/10.1145/3647997",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3647997"
+   },
+   "note": "题录索引；全文未下载、未入库。"
+  },
+  {
+   "id": "P-W4388871001",
+   "title": "Asian Classics on the Victorian Bookshelf: Flights of Translation, by Alexander Bubb",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "openalex:works",
+   "license": "UNKNOWN",
+   "lang": "en",
+   "enabled": true,
+   "local_body": false,
+   "year": 2023,
+   "work_type": "book-review",
+   "journal": "Translation and Literature",
+   "authors": [
+    "Kathy Rees"
+   ],
+   "cited_by_count": 0,
+   "mapping": {
+    "source_ref": "https://openalex.org/W4388871001",
+    "oa_url": "https://www.euppublishing.com/doi/pdf/10.3366/tal.2023.0565?download=true",
+    "doi": "https://doi.org/10.3366/tal.2023.0565",
+    "landing_page_url": "http://dx.doi.org/10.3366/tal.2023.0565",
+    "pdf_url": "https://www.euppublishing.com/doi/pdf/10.3366/tal.2023.0565?download=true"
+   },
+   "note": "题录索引；全文未下载、未入库。"
+  },
+  {
+   "id": "P-W4414591483",
+   "title": "Benchmarking Vision-Language Models on Chinese Ancient Documents: From OCR to Knowledge Reasoning",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "openalex:works",
+   "license": "cc-by",
+   "lang": "en",
+   "enabled": true,
+   "local_body": false,
+   "year": 2026,
+   "work_type": "conference-paper",
+   "journal": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+   "authors": [
+    "Haiyang Yu",
+    "Yuchuan Wu",
+    "Fan Shi",
+    "Jinghui Lu",
+    "Ke Niu",
+    "Xiaodong Ge",
+    "Minghan Zhuo",
+    "Jingqun Tang",
+    "Bin Li"
+   ],
+   "cited_by_count": 35,
+   "mapping": {
+    "source_ref": "https://openalex.org/W4414591483",
+    "oa_url": "https://aclanthology.org/2026.findings-acl.1438.pdf",
+    "doi": "https://doi.org/10.18653/v1/2026.findings-acl.1438",
+    "landing_page_url": "https://doi.org/10.18653/v1/2026.findings-acl.1438",
+    "pdf_url": "https://aclanthology.org/2026.findings-acl.1438.pdf"
+   },
+   "note": "题录索引；全文未下载、未入库。"
+  },
+  {
+   "id": "P-W7131816433",
+   "title": "Revisiting the Classics: A Study on Identifying and Rectifying Gender Stereotypes in Rhymes and Poems",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "openalex:works",
+   "license": "cc-by-nc",
+   "lang": "en",
+   "enabled": true,
+   "local_body": false,
+   "year": 2024,
+   "work_type": "conference-paper",
+   "journal": "Language Resources and Evaluation Conference (LREC)",
+   "authors": [
+    "Aditya Narayan Sankaran",
+    "Vigneshwaran Shankaran",
+    "Sampath Lonka",
+    "Rajesh Sharma"
+   ],
+   "cited_by_count": 5,
+   "mapping": {
+    "source_ref": "https://openalex.org/W7131816433",
+    "oa_url": "http://www.lrec-conf.org/proceedings/lrec-coling-2024/pdf/2024.main-1.1228.pdf",
+    "doi": "https://doi.org/10.63317/2y5m8oiyctx3",
+    "landing_page_url": "https://doi.org/10.63317/2y5m8oiyctx3",
+    "pdf_url": "http://www.lrec-conf.org/proceedings/lrec-coling-2024/pdf/2024.main-1.1228.pdf"
+   },
+   "note": "题录索引；全文未下载、未入库。"
+  },
+  {
+   "id": "P-W4414615395",
+   "title": "AncientTRD: A Novel Text Reuse Detection Method for Ancient Chinese Literature",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "OA",
+   "access": "PUBLIC_OA_LINK_ONLY",
+   "granularity": "ARTICLE",
+   "source": "openalex:works",
+   "license": "cc-by",
+   "lang": "en",
+   "enabled": true,
+   "local_body": false,
+   "year": 2025,
+   "work_type": "article",
+   "journal": "Applied Sciences",
+   "authors": [
+    "Binghao Fu",
+    "Jun Wang"
+   ],
+   "cited_by_count": 3,
+   "mapping": {
+    "source_ref": "https://openalex.org/W4414615395",
+    "oa_url": "https://www.mdpi.com/2076-3417/15/19/10475/pdf?version=1758960982",
+    "doi": "https://doi.org/10.3390/app151910475",
+    "landing_page_url": "https://doi.org/10.3390/app151910475",
+    "pdf_url": "https://www.mdpi.com/2076-3417/15/19/10475/pdf?version=1758960982"
+   },
+   "note": "题录索引；全文未下载、未入库。"
   }
  ]
 }

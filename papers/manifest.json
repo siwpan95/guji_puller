@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "updated": "2026-12-07",
+  "source": "openalex",
+  "api": "https://api.openalex.org/works",
+  "query": "Chinese classics digitization",
+  "filter": "open_access.is_oa:true,from_publication_date:2020-01-01",
+  "mailto": "siwpan@users.noreply.gitee.com",
+  "per_page": 25,
+  "policy": "题录与 OA 链接入索引；全文不下载、不入库、不仓外存档",
+  "dimensions": {
+    "content_type": "PAPER",
+    "channel": "JSON_API",
+    "rights": "OA",
+    "access": "PUBLIC_OA_LINK_ONLY",
+    "granularity": "ARTICLE"
+  }
+}
