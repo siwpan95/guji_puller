@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "built_at": "2026-12-07 13:18:10",
+ "built_at": "2026-12-07 13:22:39",
  "policy": "只索引、不入库正文；不做仓外专门存档；测试样本可保留。每条记录均带 mapping，指向 manifest / 规则文件 / 源 URL，便于一一查找。",
  "dimensions": {
   "content_type": [
@@ -57,13 +57,14 @@
   ]
  },
  "summary": {
-  "total": 658,
-  "enabled": 620,
+  "total": 678,
+  "enabled": 640,
   "by_content_type": {
    "CLASSIC": 12,
    "DIARY": 5,
    "ESSAY": 300,
    "FICTION": 313,
+   "MAGAZINE": 20,
    "PAPER": 20,
    "POETRY": 4,
    "PROSE": 4
@@ -72,7 +73,7 @@
    "GIT_API": 310,
    "GIT_CLONE": 2,
    "HTML_ARCHIVE": 5,
-   "JSON_API": 20,
+   "JSON_API": 40,
    "MEDIAWIKI_API": 1,
    "RULE_SITE": 317,
    "SITEMAP_HTML": 3
@@ -82,10 +83,11 @@
    "MIT": 307,
    "OA": 20,
    "PD_CLAIM": 16,
-   "UNKNOWN": 312
+   "UNKNOWN": 332
   },
   "by_granularity": {
    "ARTICLE": 320,
+   "BOOK": 20,
    "CHAPTER": 323,
    "ENTRY": 14,
    "VOLUME": 1
@@ -15782,6 +15784,638 @@
     "essay_url": "https://github.com/declan-haojin/AES-Dataset/blob/master/essays/A-0300.txt"
    },
    "note": "题录索引；作文正文未下载、未入库；评分为数据集作者主观标注。"
+  },
+  {
+   "id": "M-S4210196450",
+   "title": "Chinese Literature Essays Articles Reviews (CLEAR)",
+   "content_type": "MAGAZINE",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "PUBLIC_METADATA",
+   "granularity": "BOOK",
+   "source": "openalex:sources",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "issn_l": "0161-9705",
+   "issn": [
+    "0161-9705",
+    "2330-4901"
+   ],
+   "publisher": "",
+   "country_code": "US",
+   "source_type": "journal",
+   "works_count": 795,
+   "cited_by_count": 3348,
+   "is_oa": false,
+   "mapping": {
+    "source_ref": "https://openalex.org/S4210196450",
+    "source_url": "https://openalex.org/S4210196450",
+    "homepage_url": "http://books.google.com/books?id=rlVkAAAAMAAJ",
+    "openalex_id": "https://openalex.org/S4210196450"
+   },
+   "note": "刊级题录索引；文章正文、PDF、影像未下载入库；文章权利另行判断。"
+  },
+  {
+   "id": "M-S4210172295",
+   "title": "Chinese Literature and Thought Today",
+   "content_type": "MAGAZINE",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "PUBLIC_METADATA",
+   "granularity": "BOOK",
+   "source": "openalex:sources",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "issn_l": "2151-4399",
+   "issn": [
+    "2151-4399",
+    "2156-8634",
+    "2768-3524",
+    "2768-3532"
+   ],
+   "publisher": "Taylor & Francis",
+   "country_code": "GB",
+   "source_type": "journal",
+   "works_count": 651,
+   "cited_by_count": 619,
+   "is_oa": false,
+   "mapping": {
+    "source_ref": "https://openalex.org/S4210172295",
+    "source_url": "https://openalex.org/S4210172295",
+    "homepage_url": "https://www.tandfonline.com/toc/uclt20/current",
+    "openalex_id": "https://openalex.org/S4210172295"
+   },
+   "note": "刊级题录索引；文章正文、PDF、影像未下载入库；文章权利另行判断。"
+  },
+  {
+   "id": "M-S2764509344",
+   "title": "CHINESE LITERATURE",
+   "content_type": "MAGAZINE",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "PUBLIC_METADATA",
+   "granularity": "BOOK",
+   "source": "openalex:sources",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "issn_l": "1226-2943",
+   "issn": [
+    "1226-2943",
+    "1975-1397",
+    "2733-628X"
+   ],
+   "publisher": "The Society for Chinese Language and Literature",
+   "country_code": "KR",
+   "source_type": "journal",
+   "works_count": 1068,
+   "cited_by_count": 255,
+   "is_oa": true,
+   "mapping": {
+    "source_ref": "https://openalex.org/S2764509344",
+    "source_url": "https://openalex.org/S2764509344",
+    "homepage_url": "",
+    "openalex_id": "https://openalex.org/S2764509344"
+   },
+   "note": "刊级题录索引；文章正文、PDF、影像未下载入库；文章权利另行判断。"
+  },
+  {
+   "id": "M-S2764739047",
+   "title": "Journal of Chinese Literature and Culture",
+   "content_type": "MAGAZINE",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "PUBLIC_METADATA",
+   "granularity": "BOOK",
+   "source": "openalex:sources",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "issn_l": "2329-0048",
+   "issn": [
+    "2329-0048",
+    "2329-0056"
+   ],
+   "publisher": "Duke University Press",
+   "country_code": "US",
+   "source_type": "journal",
+   "works_count": 239,
+   "cited_by_count": 625,
+   "is_oa": false,
+   "mapping": {
+    "source_ref": "https://openalex.org/S2764739047",
+    "source_url": "https://openalex.org/S2764739047",
+    "homepage_url": "",
+    "openalex_id": "https://openalex.org/S2764739047"
+   },
+   "note": "刊级题录索引；文章正文、PDF、影像未下载入库；文章权利另行判断。"
+  },
+  {
+   "id": "M-S158431635",
+   "title": "Modern Chinese Literature and Culture",
+   "content_type": "MAGAZINE",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "PUBLIC_METADATA",
+   "granularity": "BOOK",
+   "source": "openalex:sources",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "issn_l": "1520-9857",
+   "issn": [
+    "1520-9857",
+    "2328-966X"
+   ],
+   "publisher": "Edinburgh University Press",
+   "country_code": "GB",
+   "source_type": "journal",
+   "works_count": 160,
+   "cited_by_count": 294,
+   "is_oa": false,
+   "mapping": {
+    "source_ref": "https://openalex.org/S158431635",
+    "source_url": "https://openalex.org/S158431635",
+    "homepage_url": "https://u.osu.edu/mclc/journal/",
+    "openalex_id": "https://openalex.org/S158431635"
+   },
+   "note": "刊级题录索引；文章正文、PDF、影像未下载入库；文章权利另行判断。"
+  },
+  {
+   "id": "M-S2764398708",
+   "title": "Journal of Korean Classical Chinese Literature",
+   "content_type": "MAGAZINE",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "PUBLIC_METADATA",
+   "granularity": "BOOK",
+   "source": "openalex:sources",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "issn_l": "1975-521X",
+   "issn": [
+    "1975-521X"
+   ],
+   "publisher": "The Classical Chinese Literature Association of Korea",
+   "country_code": "KR",
+   "source_type": "journal",
+   "works_count": 331,
+   "cited_by_count": 101,
+   "is_oa": true,
+   "mapping": {
+    "source_ref": "https://openalex.org/S2764398708",
+    "source_url": "https://openalex.org/S2764398708",
+    "homepage_url": "",
+    "openalex_id": "https://openalex.org/S2764398708"
+   },
+   "note": "刊级题录索引；文章正文、PDF、影像未下载入库；文章权利另行判断。"
+  },
+  {
+   "id": "M-S7407057620",
+   "title": "Journal of Chinese Literature and Culture",
+   "content_type": "MAGAZINE",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "PUBLIC_METADATA",
+   "granularity": "BOOK",
+   "source": "openalex:sources",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "issn_l": "2821-3580",
+   "issn": [
+    "2821-3580"
+   ],
+   "publisher": "University of Malaya",
+   "country_code": "MY",
+   "source_type": "journal",
+   "works_count": 114,
+   "cited_by_count": 80,
+   "is_oa": false,
+   "mapping": {
+    "source_ref": "https://openalex.org/S7407057620",
+    "source_url": "https://openalex.org/S7407057620",
+    "homepage_url": "",
+    "openalex_id": "https://openalex.org/S7407057620"
+   },
+   "note": "刊级题录索引；文章正文、PDF、影像未下载入库；文章权利另行判断。"
+  },
+  {
+   "id": "M-S4210171210",
+   "title": "Journal of Chinese Language and Literature",
+   "content_type": "MAGAZINE",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "PUBLIC_METADATA",
+   "granularity": "BOOK",
+   "source": "openalex:sources",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "issn_l": "1226-4555",
+   "issn": [
+    "1226-4555",
+    "2765-4060"
+   ],
+   "publisher": "",
+   "country_code": "KR",
+   "source_type": "journal",
+   "works_count": 1889,
+   "cited_by_count": 284,
+   "is_oa": true,
+   "mapping": {
+    "source_ref": "https://openalex.org/S4210171210",
+    "source_url": "https://openalex.org/S4210171210",
+    "homepage_url": "",
+    "openalex_id": "https://openalex.org/S4210171210"
+   },
+   "note": "刊级题录索引；文章正文、PDF、影像未下载入库；文章权利另行判断。"
+  },
+  {
+   "id": "M-S4210217715",
+   "title": "Journal of Chinese Literature",
+   "content_type": "MAGAZINE",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "PUBLIC_METADATA",
+   "granularity": "BOOK",
+   "source": "openalex:sources",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "issn_l": "1226-6698",
+   "issn": [
+    "1226-6698",
+    "2733-8630"
+   ],
+   "publisher": "",
+   "country_code": "KR",
+   "source_type": "journal",
+   "works_count": 319,
+   "cited_by_count": 10,
+   "is_oa": false,
+   "mapping": {
+    "source_ref": "https://openalex.org/S4210217715",
+    "source_url": "https://openalex.org/S4210217715",
+    "homepage_url": "https://krchina1.jams.or.kr/co/com/EgovMenu.kci?s_url=/sj/search/sjSereClasList.kci&s_MenuId=MENU-000000000053000&accnId=",
+    "openalex_id": "https://openalex.org/S4210217715"
+   },
+   "note": "刊级题录索引；文章正文、PDF、影像未下载入库；文章权利另行判断。"
+  },
+  {
+   "id": "M-S4210202683",
+   "title": "Century Journal of Chinese Language Literature and Culture",
+   "content_type": "MAGAZINE",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "PUBLIC_METADATA",
+   "granularity": "BOOK",
+   "source": "openalex:sources",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "issn_l": "2657-098X",
+   "issn": [
+    "2657-098X"
+   ],
+   "publisher": "Petra Christian University",
+   "country_code": "ID",
+   "source_type": "journal",
+   "works_count": 93,
+   "cited_by_count": 169,
+   "is_oa": true,
+   "mapping": {
+    "source_ref": "https://openalex.org/S4210202683",
+    "source_url": "https://openalex.org/S4210202683",
+    "homepage_url": "http://century.petra.ac.id/index.php/sastra-tionghoa/index",
+    "openalex_id": "https://openalex.org/S4210202683"
+   },
+   "note": "刊级题录索引；文章正文、PDF、影像未下载入库；文章权利另行判断。"
+  },
+  {
+   "id": "M-S4306515886",
+   "title": "Journal of Modern Literature in Chinese 現代中文文學學報",
+   "content_type": "MAGAZINE",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "PUBLIC_METADATA",
+   "granularity": "BOOK",
+   "source": "openalex:sources",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "issn_l": "",
+   "issn": [],
+   "publisher": "",
+   "country_code": "",
+   "source_type": "journal",
+   "works_count": 267,
+   "cited_by_count": 353,
+   "is_oa": false,
+   "mapping": {
+    "source_ref": "https://openalex.org/S4306515886",
+    "source_url": "https://openalex.org/S4306515886",
+    "homepage_url": "",
+    "openalex_id": "https://openalex.org/S4306515886"
+   },
+   "note": "刊级题录索引；文章正文、PDF、影像未下载入库；文章权利另行判断。"
+  },
+  {
+   "id": "M-S4210203287",
+   "title": "Journal of Chinese Language and Literature",
+   "content_type": "MAGAZINE",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "PUBLIC_METADATA",
+   "granularity": "BOOK",
+   "source": "openalex:sources",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "issn_l": "1225-083X",
+   "issn": [
+    "1225-083X"
+   ],
+   "publisher": "Yeongnam Chinese Literature Society",
+   "country_code": "KR",
+   "source_type": "journal",
+   "works_count": 692,
+   "cited_by_count": 72,
+   "is_oa": true,
+   "mapping": {
+    "source_ref": "https://openalex.org/S4210203287",
+    "source_url": "https://openalex.org/S4210203287",
+    "homepage_url": "",
+    "openalex_id": "https://openalex.org/S4210203287"
+   },
+   "note": "刊级题录索引；文章正文、PDF、影像未下载入库；文章权利另行判断。"
+  },
+  {
+   "id": "M-S4210224980",
+   "title": "Journal of Korean Literature in Classical Chinese",
+   "content_type": "MAGAZINE",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "PUBLIC_METADATA",
+   "granularity": "BOOK",
+   "source": "openalex:sources",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "issn_l": "1228-128X",
+   "issn": [
+    "1228-128X",
+    "2733-4910"
+   ],
+   "publisher": "Society for Korean Literature in Classical Chinese",
+   "country_code": "KR",
+   "source_type": "journal",
+   "works_count": 598,
+   "cited_by_count": 67,
+   "is_oa": false,
+   "mapping": {
+    "source_ref": "https://openalex.org/S4210224980",
+    "source_url": "https://openalex.org/S4210224980",
+    "homepage_url": "https://kiss.kstudy.com/journal/journal-view.asp?key1=2192&key2=1008",
+    "openalex_id": "https://openalex.org/S4210224980"
+   },
+   "note": "刊级题录索引；文章正文、PDF、影像未下载入库；文章权利另行判断。"
+  },
+  {
+   "id": "M-S4306531161",
+   "title": "Studies in Chinese Literature",
+   "content_type": "MAGAZINE",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "PUBLIC_METADATA",
+   "granularity": "BOOK",
+   "source": "openalex:sources",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "issn_l": "",
+   "issn": [],
+   "publisher": "",
+   "country_code": "",
+   "source_type": "journal",
+   "works_count": 65,
+   "cited_by_count": 3,
+   "is_oa": false,
+   "mapping": {
+    "source_ref": "https://openalex.org/S4306531161",
+    "source_url": "https://openalex.org/S4306531161",
+    "homepage_url": "",
+    "openalex_id": "https://openalex.org/S4306531161"
+   },
+   "note": "刊级题录索引；文章正文、PDF、影像未下载入库；文章权利另行判断。"
+  },
+  {
+   "id": "M-S4306495151",
+   "title": "중국현대문학",
+   "content_type": "MAGAZINE",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "PUBLIC_METADATA",
+   "granularity": "BOOK",
+   "source": "openalex:sources",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "issn_l": "1225-0716",
+   "issn": [
+    "1225-0716",
+    "2733-7464"
+   ],
+   "publisher": "",
+   "country_code": "",
+   "source_type": "journal",
+   "works_count": 1119,
+   "cited_by_count": 165,
+   "is_oa": false,
+   "mapping": {
+    "source_ref": "https://openalex.org/S4306495151",
+    "source_url": "https://openalex.org/S4306495151",
+    "homepage_url": "",
+    "openalex_id": "https://openalex.org/S4306495151"
+   },
+   "note": "刊级题录索引；文章正文、PDF、影像未下载入库；文章权利另行判断。"
+  },
+  {
+   "id": "M-S4306517582",
+   "title": "Korea Journal of Chinese Language and Literature",
+   "content_type": "MAGAZINE",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "PUBLIC_METADATA",
+   "granularity": "BOOK",
+   "source": "openalex:sources",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "issn_l": "1226-2900",
+   "issn": [
+    "1226-2900",
+    "2733-8894"
+   ],
+   "publisher": "",
+   "country_code": "",
+   "source_type": "journal",
+   "works_count": 598,
+   "cited_by_count": 42,
+   "is_oa": false,
+   "mapping": {
+    "source_ref": "https://openalex.org/S4306517582",
+    "source_url": "https://openalex.org/S4306517582",
+    "homepage_url": "https://kacll.jams.or.kr/co/com/EgovMenu.kci?s_url=/sj/search/sjSereClasList.kci&s_MenuId=MENU-000000000053000&accnId",
+    "openalex_id": "https://openalex.org/S4306517582"
+   },
+   "note": "刊级题录索引；文章正文、PDF、影像未下载入库；文章权利另行判断。"
+  },
+  {
+   "id": "M-S5407054173",
+   "title": "Chinese Language and Literature",
+   "content_type": "MAGAZINE",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "PUBLIC_METADATA",
+   "granularity": "BOOK",
+   "source": "openalex:sources",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "issn_l": "2996-1548",
+   "issn": [
+    "2996-1548"
+   ],
+   "publisher": "International Science Group Inc.",
+   "country_code": "",
+   "source_type": "journal",
+   "works_count": 52,
+   "cited_by_count": 15,
+   "is_oa": false,
+   "mapping": {
+    "source_ref": "https://openalex.org/S5407054173",
+    "source_url": "https://openalex.org/S5407054173",
+    "homepage_url": "",
+    "openalex_id": "https://openalex.org/S5407054173"
+   },
+   "note": "刊级题录索引；文章正文、PDF、影像未下载入库；文章权利另行判断。"
+  },
+  {
+   "id": "M-S4210196149",
+   "title": "CHINOPERL",
+   "content_type": "MAGAZINE",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "PUBLIC_METADATA",
+   "granularity": "BOOK",
+   "source": "openalex:sources",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "issn_l": "0193-7774",
+   "issn": [
+    "0193-7774",
+    "2051-6150",
+    "2835-317X",
+    "2835-3188"
+   ],
+   "publisher": "Taylor & Francis",
+   "country_code": "US",
+   "source_type": "journal",
+   "works_count": 512,
+   "cited_by_count": 578,
+   "is_oa": false,
+   "mapping": {
+    "source_ref": "https://openalex.org/S4210196149",
+    "source_url": "https://openalex.org/S4210196149",
+    "homepage_url": "http://catalog.hathitrust.org/api/volumes/oclc/3400918.html",
+    "openalex_id": "https://openalex.org/S4210196149"
+   },
+   "note": "刊级题录索引；文章正文、PDF、影像未下载入库；文章权利另行判断。"
+  },
+  {
+   "id": "M-S4387998064",
+   "title": "CHANGLUN Chinese Language Literature Culture and Linguistic",
+   "content_type": "MAGAZINE",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "PUBLIC_METADATA",
+   "granularity": "BOOK",
+   "source": "openalex:sources",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "issn_l": "2987-4769",
+   "issn": [
+    "2987-4769"
+   ],
+   "publisher": "Universitas Jenderal Soedirman (UNSOED), Faculty of Animal Science",
+   "country_code": "ID",
+   "source_type": "journal",
+   "works_count": 40,
+   "cited_by_count": 20,
+   "is_oa": true,
+   "mapping": {
+    "source_ref": "https://openalex.org/S4387998064",
+    "source_url": "https://openalex.org/S4387998064",
+    "homepage_url": "",
+    "openalex_id": "https://openalex.org/S4387998064"
+   },
+   "note": "刊级题录索引；文章正文、PDF、影像未下载入库；文章权利另行判断。"
+  },
+  {
+   "id": "M-S4387281225",
+   "title": "Writing Chinese A Journal of Contemporary Sinophone Literature",
+   "content_type": "MAGAZINE",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "PUBLIC_METADATA",
+   "granularity": "BOOK",
+   "source": "openalex:sources",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "issn_l": "2633-8815",
+   "issn": [
+    "2633-8815"
+   ],
+   "publisher": "White Rose University Press",
+   "country_code": "GB",
+   "source_type": "journal",
+   "works_count": 32,
+   "cited_by_count": 17,
+   "is_oa": true,
+   "mapping": {
+    "source_ref": "https://openalex.org/S4387281225",
+    "source_url": "https://openalex.org/S4387281225",
+    "homepage_url": "",
+    "openalex_id": "https://openalex.org/S4387281225"
+   },
+   "note": "刊级题录索引；文章正文、PDF、影像未下载入库；文章权利另行判断。"
   }
  ]
 }

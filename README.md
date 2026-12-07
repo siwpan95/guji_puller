@@ -79,9 +79,9 @@ python -m unittest discover -s tests -v     # 分类 / 索引 / 题录 / 阅读�
 **入口改为 `索引阅读器.html`**（双击即用、按四维筛选、外链直达来源）。旧 `阅读器.html`
 依赖已剥离的语料目录，保留为历史构建脚本产物，不再作为当前入口。
 
-本机实测（2026-12-07）：索引共 **658 条 / 启用 620**，其中胡适日记 5、
-kanseki 21、noveldown 规则 312、论文 OA 题录 20、作文题录 300。索引记录禁止出现
-`body/text/content/fulltext/abstract_inverted_index/essay_text` 键；测试样本可保留，全文一律不入库。
+本机实测（2026-12-07）：索引共 **678 条 / 启用 640**，其中胡适日记 5、
+kanseki 21、noveldown 规则 312、论文 OA 题录 20、作文题录 300、期刊题录 20。索引记录禁止出现
+`body/text/content/fulltext/abstract_inverted_index/essay_text/article_text/journal_text` 键；测试样本可保留，全文一律不入库。
 
 ### 论文 OA 题录（P1）
 
@@ -109,6 +109,20 @@ python essays/pull.py verify
 题录落位 `ESSAY / GIT_API / MIT / ARTICLE`，`mapping.essay_url` 一一指向来源作文页；
 评分为数据集作者主观标注。许可证 MIT 经 API 实测确认。
 
+### 期刊 / 杂志题录（P2-A）
+
+`magazines/` 走 OpenAlex Sources API，只索引刊级元数据（刊名 / ISSN / 出版方 / 作品数），
+不抓文章正文、PDF 或影像：
+
+```bash
+python magazines/pull.py fetch --limit 20
+python magazines/pull.py verify
+```
+
+全国报刊索引本机 urllib 直连实测 HTTP 412，浏览器通道可读但本地不可复现，
+留作后续浏览器路线；本链路以 OpenAlex Sources 的可复现 200 响应为准。
+题录落位 `MAGAZINE / JSON_API / UNKNOWN / BOOK`（刊级记录，不是单篇）。
+
 ## 目录结构
 
 ```
@@ -121,7 +135,8 @@ guji_puller/
 ├── docs/内容分类体系.md         ← 分类口径与数据纪律
 ├── papers/                     ← 论文 OA 题录（只题录 + OA 链接）
 ├── essays/                     ← 作文题录（只 scores.txt，无正文）
-├── tests/                      ← 分类 / 索引 / 论文 / 作文 / 阅读器单元测试
+├── magazines/                  ← 期刊题录（刊级元数据，无正文/PDF/影像）
+├── tests/                      ← 分类 / 索引 / 论文 / 作文 / 期刊 / 阅读器测试
 ├── selfcheck.py                ← 无头自检（抓取器 + 索引 + 阅读器）
 ├── crawl/                      ← build_all.py（历史语料构建）+ build_index_reader.py
 ├── kanseki/                    ← 古籍拉取子系统（manifest 选书制）
@@ -153,6 +168,7 @@ guji_puller/
 ```bash
 python papers/pull.py fetch --limit 20   # 论文 OA 题录（只题录）
 python essays/pull.py fetch              # 作文题录（只 scores.txt）
+python magazines/pull.py fetch           # 期刊题录（刊级元数据）
 python index.py build                    # 统一索引清单
 python crawl/build_index_reader.py       # 索引阅读器
 python selfcheck.py                      # 全量自检

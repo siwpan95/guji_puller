@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "updated": "2026-12-07",
+  "source": "openalex-sources",
+  "api": "https://api.openalex.org/sources",
+  "query": "Chinese literature",
+  "filter": "type:journal",
+  "mailto": "siwpan@users.noreply.gitee.com",
+  "per_page": 25,
+  "expected_count": 20,
+  "policy": "只索引刊级元数据；文章正文、PDF、影像不下载不入库",
+  "dimensions": {
+    "content_type": "MAGAZINE",
+    "channel": "JSON_API",
+    "rights": "UNKNOWN",
+    "access": "PUBLIC_METADATA",
+    "granularity": "BOOK"
+  }
+}
