@@ -158,6 +158,37 @@ def fetch_reference(limit: int, cfg: dict) -> list[dict]:
     return out
 
 
+def fetch_runoob(limit: int, cfg: dict) -> list[dict]:
+    """菜鸟教程首页教程入口索引；只登记标题/链接，不抓正文。"""
+    url = "https://www.runoob.com/"
+    page = http_get(url, cfg).decode("utf-8", "replace")
+    pairs = re.findall(r'<a[^>]+href=["\']([^"\']+)["\'][^>]*>([^<]{2,60})</a>', page)
+    seen, out = set(), []
+    for href, title in pairs:
+        href = html.unescape(href).strip()
+        title = html.unescape(title).strip()
+        if not href or href.startswith(("javascript:", "#", "mailto:")):
+            continue
+        full = urllib.parse.urljoin(url, href)
+        if full in seen or full.rstrip("/") == url.rstrip("/"):
+            continue
+        if not full.startswith(("https://www.runoob.com/", "https://www.jyshare.com/")):
+            continue
+        if len(title) < 2:
+            continue
+        seen.add(full)
+        out.append(record(
+            f"RB-{len(out) + 1:04d}", title,
+            "TUTORIAL", "HTML_SITE", "SITE_TOS", "SITE_TOS_METADATA_ONLY",
+            "ARTICLE", "v2:runoob",
+            {"source_ref": full, "catalog_url": url},
+            "菜鸟教程入口索引；教程正文未下载、未入库，使用前核对站点条款。",
+        ))
+        if len(out) >= limit:
+            break
+    return out
+
+
 def fetch_arxiv(limit: int, cfg: dict) -> list[dict]:
     url = ("https://export.arxiv.org/api/query?search_query=all:China"
            f"&start=0&max_results={limit}")
@@ -220,6 +251,7 @@ def build(limit: int | None = None, cfg: dict | None = None) -> dict:
         "lyrics": fetch_lyrics(get("lyrics"), cfg),
         "scripts": fetch_scripts(get("scripts"), cfg),
         "reference": fetch_reference(get("reference"), cfg),
+        "tutorial": fetch_runoob(get("tutorial"), cfg),
         "arxiv": fetch_arxiv(get("arxiv"), cfg),
         "crossref": fetch_crossref(get("crossref"), cfg),
         "registry": taxonomy.classify_registry(),

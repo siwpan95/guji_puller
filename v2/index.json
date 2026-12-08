@@ -1,9 +1,9 @@
 {
  "schema_version": "2.0",
- "built_at": "2026-12-07 14:00:15",
+ "built_at": "2026-12-08 14:42:48",
  "policy": "扩展来源只索引元数据；正文/PDF/歌词全文/剧本全文一律不入库",
  "source_registry_status": {
-  "ACTIVE": 7,
+  "ACTIVE": 8,
   "REGISTER_ONLY": 9,
   "BLOCKED": 3
  },
@@ -11,11 +11,12 @@
   "lyrics": 20,
   "scripts": 50,
   "reference": 40,
+  "tutorial": 20,
   "arxiv": 20,
   "crossref": 20,
-  "registry": 19
+  "registry": 20
  },
- "count": 169,
+ "count": 190,
  "records": [
   {
    "id": "L-7800356",
@@ -1449,25 +1450,6 @@
   },
   {
    "id": "GE-0001",
-   "title": "白菜对我笑",
-   "content_type": "REFERENCE",
-   "channel": "HTML_SITE",
-   "rights": "SITE_TOS",
-   "access": "SITE_TOS_METADATA_ONLY",
-   "granularity": "ENTRY",
-   "source": "v2:geng8",
-   "license": "SITE_TOS",
-   "lang": "und",
-   "enabled": true,
-   "local_body": false,
-   "mapping": {
-    "source_ref": "https://www.geng8.com/word/baicaiduiwoxiao.html",
-    "catalog_url": "https://www.geng8.com/"
-   },
-   "note": "网络流行语词条索引；释义正文未下载、未入库。"
-  },
-  {
-   "id": "GE-0002",
    "title": "奶蛙",
    "content_type": "REFERENCE",
    "channel": "HTML_SITE",
@@ -1486,8 +1468,8 @@
    "note": "网络流行语词条索引；释义正文未下载、未入库。"
   },
   {
-   "id": "GE-0003",
-   "title": "灭建国",
+   "id": "GE-0002",
+   "title": "白菜对我笑",
    "content_type": "REFERENCE",
    "channel": "HTML_SITE",
    "rights": "SITE_TOS",
@@ -1499,13 +1481,13 @@
    "enabled": true,
    "local_body": false,
    "mapping": {
-    "source_ref": "https://www.geng8.com/word/miejianguo.html",
+    "source_ref": "https://www.geng8.com/word/baicaiduiwoxiao.html",
     "catalog_url": "https://www.geng8.com/"
    },
    "note": "网络流行语词条索引；释义正文未下载、未入库。"
   },
   {
-   "id": "GE-0004",
+   "id": "GE-0003",
    "title": "中国人会飞",
    "content_type": "REFERENCE",
    "channel": "HTML_SITE",
@@ -1524,8 +1506,8 @@
    "note": "网络流行语词条索引；释义正文未下载、未入库。"
   },
   {
-   "id": "GE-0005",
-   "title": "低山臭水遇知音",
+   "id": "GE-0004",
+   "title": "灭建国",
    "content_type": "REFERENCE",
    "channel": "HTML_SITE",
    "rights": "SITE_TOS",
@@ -1537,7 +1519,26 @@
    "enabled": true,
    "local_body": false,
    "mapping": {
-    "source_ref": "https://www.geng8.com/word/dishanchoushuiyuzhiyin.html",
+    "source_ref": "https://www.geng8.com/word/miejianguo.html",
+    "catalog_url": "https://www.geng8.com/"
+   },
+   "note": "网络流行语词条索引；释义正文未下载、未入库。"
+  },
+  {
+   "id": "GE-0005",
+   "title": "大牙膏时代",
+   "content_type": "REFERENCE",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ENTRY",
+   "source": "v2:geng8",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://www.geng8.com/word/dayagaoshidai.html",
     "catalog_url": "https://www.geng8.com/"
    },
    "note": "网络流行语词条索引；释义正文未下载、未入库。"
@@ -2208,6 +2209,386 @@
    "note": "萌娘百科公开条目索引；api.php 实测未授权，正文未下载、未入库。"
   },
   {
+   "id": "RB-0001",
+   "title": "菜鸟工具",
+   "content_type": "TUTORIAL",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:runoob",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://www.jyshare.com/",
+    "catalog_url": "https://www.runoob.com/"
+   },
+   "note": "菜鸟教程入口索引；教程正文未下载、未入库，使用前核对站点条款。"
+  },
+  {
+   "id": "RB-0002",
+   "title": "百科",
+   "content_type": "TUTORIAL",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:runoob",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://www.runoob.com/knowledge/",
+    "catalog_url": "https://www.runoob.com/"
+   },
+   "note": "菜鸟教程入口索引；教程正文未下载、未入库，使用前核对站点条款。"
+  },
+  {
+   "id": "RB-0003",
+   "title": "菜鸟笔记",
+   "content_type": "TUTORIAL",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:runoob",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://www.runoob.com/w3cnote/",
+    "catalog_url": "https://www.runoob.com/"
+   },
+   "note": "菜鸟教程入口索引；教程正文未下载、未入库，使用前核对站点条款。"
+  },
+  {
+   "id": "RB-0004",
+   "title": "用户笔记",
+   "content_type": "TUTORIAL",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:runoob",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://www.runoob.com/commentslist",
+    "catalog_url": "https://www.runoob.com/"
+   },
+   "note": "菜鸟教程入口索引；教程正文未下载、未入库，使用前核对站点条款。"
+  },
+  {
+   "id": "RB-0005",
+   "title": "测验/考试",
+   "content_type": "TUTORIAL",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:runoob",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://www.runoob.com/quiz/html-quiz.html",
+    "catalog_url": "https://www.runoob.com/"
+   },
+   "note": "菜鸟教程入口索引；教程正文未下载、未入库，使用前核对站点条款。"
+  },
+  {
+   "id": "RB-0006",
+   "title": "本地书签",
+   "content_type": "TUTORIAL",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:runoob",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://www.runoob.com/browser-history",
+    "catalog_url": "https://www.runoob.com/"
+   },
+   "note": "菜鸟教程入口索引；教程正文未下载、未入库，使用前核对站点条款。"
+  },
+  {
+   "id": "RB-0007",
+   "title": "HTML 手册",
+   "content_type": "TUTORIAL",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:runoob",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://www.runoob.com/tags/html-reference.html",
+    "catalog_url": "https://www.runoob.com/"
+   },
+   "note": "菜鸟教程入口索引；教程正文未下载、未入库，使用前核对站点条款。"
+  },
+  {
+   "id": "RB-0008",
+   "title": "Javascript",
+   "content_type": "TUTORIAL",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:runoob",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://www.runoob.com/jsref/jsref-tutorial.html",
+    "catalog_url": "https://www.runoob.com/"
+   },
+   "note": "菜鸟教程入口索引；教程正文未下载、未入库，使用前核对站点条款。"
+  },
+  {
+   "id": "RB-0009",
+   "title": "CSS 1,2,3",
+   "content_type": "TUTORIAL",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:runoob",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://www.runoob.com/cssref/css-reference.html",
+    "catalog_url": "https://www.runoob.com/"
+   },
+   "note": "菜鸟教程入口索引；教程正文未下载、未入库，使用前核对站点条款。"
+  },
+  {
+   "id": "RB-0010",
+   "title": "Zepto 中文手册",
+   "content_type": "TUTORIAL",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:runoob",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://www.runoob.com/manual/zeptojs.html",
+    "catalog_url": "https://www.runoob.com/"
+   },
+   "note": "菜鸟教程入口索引；教程正文未下载、未入库，使用前核对站点条款。"
+  },
+  {
+   "id": "RB-0011",
+   "title": "Flat UI",
+   "content_type": "TUTORIAL",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:runoob",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://www.runoob.com/manual/Flat-UI/",
+    "catalog_url": "https://www.runoob.com/"
+   },
+   "note": "菜鸟教程入口索引；教程正文未下载、未入库，使用前核对站点条款。"
+  },
+  {
+   "id": "RB-0012",
+   "title": "PostgreSQL 手册",
+   "content_type": "TUTORIAL",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:runoob",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://www.runoob.com/manual/PostgreSQL/",
+    "catalog_url": "https://www.runoob.com/"
+   },
+   "note": "菜鸟教程入口索引；教程正文未下载、未入库，使用前核对站点条款。"
+  },
+  {
+   "id": "RB-0013",
+   "title": "HTML5 测验",
+   "content_type": "TUTORIAL",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:runoob",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://www.runoob.com/quiz/html5-quiz.html",
+    "catalog_url": "https://www.runoob.com/"
+   },
+   "note": "菜鸟教程入口索引；教程正文未下载、未入库，使用前核对站点条款。"
+  },
+  {
+   "id": "RB-0014",
+   "title": "XHTML 测验",
+   "content_type": "TUTORIAL",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:runoob",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://www.runoob.com/quiz/xhtml-quiz.html",
+    "catalog_url": "https://www.runoob.com/"
+   },
+   "note": "菜鸟教程入口索引；教程正文未下载、未入库，使用前核对站点条款。"
+  },
+  {
+   "id": "RB-0015",
+   "title": "CSS 测验",
+   "content_type": "TUTORIAL",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:runoob",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://www.runoob.com/quiz/css-quiz.html",
+    "catalog_url": "https://www.runoob.com/"
+   },
+   "note": "菜鸟教程入口索引；教程正文未下载、未入库，使用前核对站点条款。"
+  },
+  {
+   "id": "RB-0016",
+   "title": "JavaScript 测验",
+   "content_type": "TUTORIAL",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:runoob",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://www.runoob.com/quiz/javascript-quiz.html",
+    "catalog_url": "https://www.runoob.com/"
+   },
+   "note": "菜鸟教程入口索引；教程正文未下载、未入库，使用前核对站点条款。"
+  },
+  {
+   "id": "RB-0017",
+   "title": "jQuery 测验",
+   "content_type": "TUTORIAL",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:runoob",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://www.runoob.com/quiz/jquery-quiz.html",
+    "catalog_url": "https://www.runoob.com/"
+   },
+   "note": "菜鸟教程入口索引；教程正文未下载、未入库，使用前核对站点条款。"
+  },
+  {
+   "id": "RB-0018",
+   "title": "XML 测验",
+   "content_type": "TUTORIAL",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:runoob",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://www.runoob.com/quiz/xml-quiz.html",
+    "catalog_url": "https://www.runoob.com/"
+   },
+   "note": "菜鸟教程入口索引；教程正文未下载、未入库，使用前核对站点条款。"
+  },
+  {
+   "id": "RB-0019",
+   "title": "ASP 测验",
+   "content_type": "TUTORIAL",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:runoob",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://www.runoob.com/quiz/asp-quiz.html",
+    "catalog_url": "https://www.runoob.com/"
+   },
+   "note": "菜鸟教程入口索引；教程正文未下载、未入库，使用前核对站点条款。"
+  },
+  {
+   "id": "RB-0020",
+   "title": "PHP 测验",
+   "content_type": "TUTORIAL",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ARTICLE",
+   "source": "v2:runoob",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://www.runoob.com/quiz/php-quiz.html",
+    "catalog_url": "https://www.runoob.com/"
+   },
+   "note": "菜鸟教程入口索引；教程正文未下载、未入库，使用前核对站点条款。"
+  },
+  {
    "id": "AX-2206.13022v3",
    "title": "Status and progress of China SKA Regional Centre prototype",
    "content_type": "PAPER",
@@ -2725,6 +3106,28 @@
    ]
   },
   {
+   "id": "CR-10.30632/spwla-2022-0093",
+   "title": "A Well Cementation Evaluation Method by the Azimuthal Gamma Combination With the Acoustic Logging in Horizontal Well",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:crossref",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://doi.org/10.30632/spwla-2022-0093",
+    "doi": "10.30632/spwla-2022-0093"
+   },
+   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
+   "year": "2022",
+   "publisher": "Society of Petrophysicists and Well Log Analysts",
+   "work_type": "proceedings-article"
+  },
+  {
    "id": "CR-10.17660/ejhs.2019/84.1.6",
    "title": "Effects of partial root drying on strawberry fruit",
    "content_type": "PAPER",
@@ -2769,28 +3172,6 @@
    "work_type": "journal-article"
   },
   {
-   "id": "CR-10.1155/2017/2498957",
-   "title": "miRNA-Disease Association Prediction with Collaborative Matrix Factorization",
-   "content_type": "PAPER",
-   "channel": "JSON_API",
-   "rights": "UNKNOWN",
-   "access": "UNVERIFIED",
-   "granularity": "ARTICLE",
-   "source": "v2:crossref",
-   "license": "UNKNOWN",
-   "lang": "und",
-   "enabled": true,
-   "local_body": false,
-   "mapping": {
-    "source_ref": "https://doi.org/10.1155/2017/2498957",
-    "doi": "10.1155/2017/2498957"
-   },
-   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
-   "year": "2017",
-   "publisher": "Wiley",
-   "work_type": "journal-article"
-  },
-  {
    "id": "CR-10.1186/s12889-022-14187-5",
    "title": "Association between sleep quality and urolithiasis among general population in Western China: a cross-sectional study",
    "content_type": "PAPER",
@@ -2813,8 +3194,8 @@
    "work_type": "journal-article"
   },
   {
-   "id": "CR-10.30632/spwla-2022-0077",
-   "title": "A Monitoring CO2 Method by the Dual Cross Section Pulsed Neutron Logging Technology in Heavy Oil Reservoirs",
+   "id": "CR-10.1155/2014/246791",
+   "title": "Synthetic Optimization Model and Algorithm for Railway Freight Center Station Location and Wagon Flow Organization Problem",
    "content_type": "PAPER",
    "channel": "JSON_API",
    "rights": "UNKNOWN",
@@ -2826,100 +3207,12 @@
    "enabled": true,
    "local_body": false,
    "mapping": {
-    "source_ref": "https://doi.org/10.30632/spwla-2022-0077",
-    "doi": "10.30632/spwla-2022-0077"
-   },
-   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
-   "year": "2022",
-   "publisher": "Society of Petrophysicists and Well Log Analysts",
-   "work_type": "proceedings-article"
-  },
-  {
-   "id": "CR-10.1186/s12931-024-02743-z",
-   "title": "Dectin-1 aggravates neutrophil inflammation through caspase-11/4-mediated macrophage pyroptosis in asthma",
-   "content_type": "PAPER",
-   "channel": "JSON_API",
-   "rights": "UNKNOWN",
-   "access": "UNVERIFIED",
-   "granularity": "ARTICLE",
-   "source": "v2:crossref",
-   "license": "UNKNOWN",
-   "lang": "und",
-   "enabled": true,
-   "local_body": false,
-   "mapping": {
-    "source_ref": "https://doi.org/10.1186/s12931-024-02743-z",
-    "doi": "10.1186/s12931-024-02743-z"
-   },
-   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
-   "year": "2024",
-   "publisher": "Springer Science and Business Media LLC",
-   "work_type": "journal-article"
-  },
-  {
-   "id": "CR-10.1155/2014/975456",
-   "title": "A Survey of Partition-Based Techniques for Copy-Move Forgery Detection",
-   "content_type": "PAPER",
-   "channel": "JSON_API",
-   "rights": "UNKNOWN",
-   "access": "UNVERIFIED",
-   "granularity": "ARTICLE",
-   "source": "v2:crossref",
-   "license": "UNKNOWN",
-   "lang": "und",
-   "enabled": true,
-   "local_body": false,
-   "mapping": {
-    "source_ref": "https://doi.org/10.1155/2014/975456",
-    "doi": "10.1155/2014/975456"
+    "source_ref": "https://doi.org/10.1155/2014/246791",
+    "doi": "10.1155/2014/246791"
    },
    "note": "Crossref DOI 题录索引；摘要与全文未入库。",
    "year": "2014",
    "publisher": "Wiley",
-   "work_type": "journal-article"
-  },
-  {
-   "id": "CR-10.19103/as.2023.0122.18",
-   "title": "Improving agri-food supply chains in Asia",
-   "content_type": "PAPER",
-   "channel": "JSON_API",
-   "rights": "UNKNOWN",
-   "access": "UNVERIFIED",
-   "granularity": "ARTICLE",
-   "source": "v2:crossref",
-   "license": "UNKNOWN",
-   "lang": "und",
-   "enabled": true,
-   "local_body": false,
-   "mapping": {
-    "source_ref": "https://doi.org/10.19103/as.2023.0122.18",
-    "doi": "10.19103/as.2023.0122.18"
-   },
-   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
-   "year": "2024",
-   "publisher": "Burleigh Dodds Science Publishing",
-   "work_type": "book-chapter"
-  },
-  {
-   "id": "CR-10.1016/j.na.2020.111999",
-   "title": "Index iteration theories for periodic orbits: Old and new",
-   "content_type": "PAPER",
-   "channel": "JSON_API",
-   "rights": "UNKNOWN",
-   "access": "UNVERIFIED",
-   "granularity": "ARTICLE",
-   "source": "v2:crossref",
-   "license": "UNKNOWN",
-   "lang": "und",
-   "enabled": true,
-   "local_body": false,
-   "mapping": {
-    "source_ref": "https://doi.org/10.1016/j.na.2020.111999",
-    "doi": "10.1016/j.na.2020.111999"
-   },
-   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
-   "year": "2020",
-   "publisher": "Elsevier BV",
    "work_type": "journal-article"
   },
   {
@@ -2967,6 +3260,50 @@
    "work_type": "proceedings-article"
   },
   {
+   "id": "CR-10.1155/2017/2498957",
+   "title": "miRNA-Disease Association Prediction with Collaborative Matrix Factorization",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:crossref",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://doi.org/10.1155/2017/2498957",
+    "doi": "10.1155/2017/2498957"
+   },
+   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
+   "year": "2017",
+   "publisher": "Wiley",
+   "work_type": "journal-article"
+  },
+  {
+   "id": "CR-10.19103/as.2023.0122.18",
+   "title": "Improving agri-food supply chains in Asia",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:crossref",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://doi.org/10.19103/as.2023.0122.18",
+    "doi": "10.19103/as.2023.0122.18"
+   },
+   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
+   "year": "2024",
+   "publisher": "Burleigh Dodds Science Publishing",
+   "work_type": "book-chapter"
+  },
+  {
    "id": "CR-10.17660/ejhs.2021/86.2.5",
    "title": "Size-controlling interstocks affect growth vigour by downregulating photosynthesis in eight-year-old ‘Red Fuji’ apple trees",
    "content_type": "PAPER",
@@ -2986,6 +3323,138 @@
    "note": "Crossref DOI 题录索引；摘要与全文未入库。",
    "year": "2021",
    "publisher": "CABI Publishing",
+   "work_type": "journal-article"
+  },
+  {
+   "id": "CR-10.30632/spwla-2024-0117",
+   "title": "A Novel Determining Borehole Fluid Density and Imaging Method Using X-ray Source",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:crossref",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://doi.org/10.30632/spwla-2024-0117",
+    "doi": "10.30632/spwla-2024-0117"
+   },
+   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
+   "year": "2024",
+   "publisher": "Society of Petrophysicists and Well Log Analysts",
+   "work_type": "proceedings-article"
+  },
+  {
+   "id": "CR-10.30632/spwla-2022-0077",
+   "title": "A Monitoring CO2 Method by the Dual Cross Section Pulsed Neutron Logging Technology in Heavy Oil Reservoirs",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:crossref",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://doi.org/10.30632/spwla-2022-0077",
+    "doi": "10.30632/spwla-2022-0077"
+   },
+   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
+   "year": "2022",
+   "publisher": "Society of Petrophysicists and Well Log Analysts",
+   "work_type": "proceedings-article"
+  },
+  {
+   "id": "CR-10.1155/2017/3892193",
+   "title": "Unified Description of the Mechanical Properties of Typical Marine Soil and Its Application",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:crossref",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://doi.org/10.1155/2017/3892193",
+    "doi": "10.1155/2017/3892193"
+   },
+   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
+   "year": "2017",
+   "publisher": "Wiley",
+   "work_type": "journal-article"
+  },
+  {
+   "id": "CR-10.3390/rs15143623",
+   "title": "An Effective Method of Infrared Maritime Target Enhancement and Detection with Multiple Maritime Scene",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:crossref",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://doi.org/10.3390/rs15143623",
+    "doi": "10.3390/rs15143623"
+   },
+   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
+   "year": "2023",
+   "publisher": "MDPI AG",
+   "work_type": "journal-article"
+  },
+  {
+   "id": "CR-10.1155/2016/8927169",
+   "title": "SDN-Based Double Hopping Communication against Sniffer Attack",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:crossref",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://doi.org/10.1155/2016/8927169",
+    "doi": "10.1155/2016/8927169"
+   },
+   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
+   "year": "2016",
+   "publisher": "Wiley",
+   "work_type": "journal-article"
+  },
+  {
+   "id": "CR-10.1155/2013/690341",
+   "title": "The Viro Method for Construction of Piecewise Algebraic Hypersurfaces",
+   "content_type": "PAPER",
+   "channel": "JSON_API",
+   "rights": "UNKNOWN",
+   "access": "UNVERIFIED",
+   "granularity": "ARTICLE",
+   "source": "v2:crossref",
+   "license": "UNKNOWN",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "mapping": {
+    "source_ref": "https://doi.org/10.1155/2013/690341",
+    "doi": "10.1155/2013/690341"
+   },
+   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
+   "year": "2013",
+   "publisher": "Wiley",
    "work_type": "journal-article"
   },
   {
@@ -3011,8 +3480,8 @@
    "work_type": "journal-article"
   },
   {
-   "id": "CR-10.1038/s41541-024-01041-5",
-   "title": "Persistence of hepatitis E vaccine-induced antibody response across different dosage schedules and baseline serostatus",
+   "id": "CR-10.1155/2014/975456",
+   "title": "A Survey of Partition-Based Techniques for Copy-Move Forgery Detection",
    "content_type": "PAPER",
    "channel": "JSON_API",
    "rights": "UNKNOWN",
@@ -3024,61 +3493,17 @@
    "enabled": true,
    "local_body": false,
    "mapping": {
-    "source_ref": "https://doi.org/10.1038/s41541-024-01041-5",
-    "doi": "10.1038/s41541-024-01041-5"
+    "source_ref": "https://doi.org/10.1155/2014/975456",
+    "doi": "10.1155/2014/975456"
    },
    "note": "Crossref DOI 题录索引；摘要与全文未入库。",
-   "year": "2024",
-   "publisher": "Springer Science and Business Media LLC",
-   "work_type": "journal-article"
-  },
-  {
-   "id": "CR-10.30632/spwla-2022-0093",
-   "title": "A Well Cementation Evaluation Method by the Azimuthal Gamma Combination With the Acoustic Logging in Horizontal Well",
-   "content_type": "PAPER",
-   "channel": "JSON_API",
-   "rights": "UNKNOWN",
-   "access": "UNVERIFIED",
-   "granularity": "ARTICLE",
-   "source": "v2:crossref",
-   "license": "UNKNOWN",
-   "lang": "und",
-   "enabled": true,
-   "local_body": false,
-   "mapping": {
-    "source_ref": "https://doi.org/10.30632/spwla-2022-0093",
-    "doi": "10.30632/spwla-2022-0093"
-   },
-   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
-   "year": "2022",
-   "publisher": "Society of Petrophysicists and Well Log Analysts",
-   "work_type": "proceedings-article"
-  },
-  {
-   "id": "CR-10.1155/2013/368202",
-   "title": "Diarylfluorene‐Based Shape‐Persistent Organic Nanomolecular Frameworks via Iterative Friedel‐Crafts Protocol toward Multicomponent Organic Semiconductors",
-   "content_type": "PAPER",
-   "channel": "JSON_API",
-   "rights": "UNKNOWN",
-   "access": "UNVERIFIED",
-   "granularity": "ARTICLE",
-   "source": "v2:crossref",
-   "license": "UNKNOWN",
-   "lang": "und",
-   "enabled": true,
-   "local_body": false,
-   "mapping": {
-    "source_ref": "https://doi.org/10.1155/2013/368202",
-    "doi": "10.1155/2013/368202"
-   },
-   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
-   "year": "2013",
+   "year": "2014",
    "publisher": "Wiley",
    "work_type": "journal-article"
   },
   {
-   "id": "CR-10.1016/j.neuroimage.2018.10.063",
-   "title": "People got lost in solving a set of similar problems",
+   "id": "CR-10.1016/j.na.2020.111999",
+   "title": "Index iteration theories for periodic orbits: Old and new",
    "content_type": "PAPER",
    "channel": "JSON_API",
    "rights": "UNKNOWN",
@@ -3090,17 +3515,17 @@
    "enabled": true,
    "local_body": false,
    "mapping": {
-    "source_ref": "https://doi.org/10.1016/j.neuroimage.2018.10.063",
-    "doi": "10.1016/j.neuroimage.2018.10.063"
+    "source_ref": "https://doi.org/10.1016/j.na.2020.111999",
+    "doi": "10.1016/j.na.2020.111999"
    },
    "note": "Crossref DOI 题录索引；摘要与全文未入库。",
-   "year": "2019",
+   "year": "2020",
    "publisher": "Elsevier BV",
    "work_type": "journal-article"
   },
   {
-   "id": "CR-10.1155/2013/867426",
-   "title": "Effect of Gold/Fe<sub>3</sub>O<sub>4</sub> Nanoparticles on Biocompatibility and Neural Differentiation of Rat Olfactory Bulb Neural Stem Cells",
+   "id": "CR-10.1016/j.jclepro.2020.121852",
+   "title": "Treatment of digestate residues for energy recovery and biochar production: From lab to pilot-scale verification",
    "content_type": "PAPER",
    "channel": "JSON_API",
    "rights": "UNKNOWN",
@@ -3112,56 +3537,12 @@
    "enabled": true,
    "local_body": false,
    "mapping": {
-    "source_ref": "https://doi.org/10.1155/2013/867426",
-    "doi": "10.1155/2013/867426"
+    "source_ref": "https://doi.org/10.1016/j.jclepro.2020.121852",
+    "doi": "10.1016/j.jclepro.2020.121852"
    },
    "note": "Crossref DOI 题录索引；摘要与全文未入库。",
-   "year": "2013",
-   "publisher": "Wiley",
-   "work_type": "journal-article"
-  },
-  {
-   "id": "CR-10.1038/s41438-021-00491-5",
-   "title": "PbEIL1 acts upstream of<i>PbCysp1</i>to regulate ovule senescence in seedless pear",
-   "content_type": "PAPER",
-   "channel": "JSON_API",
-   "rights": "UNKNOWN",
-   "access": "UNVERIFIED",
-   "granularity": "ARTICLE",
-   "source": "v2:crossref",
-   "license": "UNKNOWN",
-   "lang": "und",
-   "enabled": true,
-   "local_body": false,
-   "mapping": {
-    "source_ref": "https://doi.org/10.1038/s41438-021-00491-5",
-    "doi": "10.1038/s41438-021-00491-5"
-   },
-   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
-   "year": "2021",
-   "publisher": "Oxford University Press (OUP)",
-   "work_type": "journal-article"
-  },
-  {
-   "id": "CR-10.3390/cryst13030545",
-   "title": "Temperature Dependence of Optical Bistability in Superconductor–Semiconductor Photonic Crystals Embedded with Graphene",
-   "content_type": "PAPER",
-   "channel": "JSON_API",
-   "rights": "UNKNOWN",
-   "access": "UNVERIFIED",
-   "granularity": "ARTICLE",
-   "source": "v2:crossref",
-   "license": "UNKNOWN",
-   "lang": "und",
-   "enabled": true,
-   "local_body": false,
-   "mapping": {
-    "source_ref": "https://doi.org/10.3390/cryst13030545",
-    "doi": "10.3390/cryst13030545"
-   },
-   "note": "Crossref DOI 题录索引；摘要与全文未入库。",
-   "year": "2023",
-   "publisher": "MDPI AG",
+   "year": "2020",
+   "publisher": "Elsevier BV",
    "work_type": "journal-article"
   },
   {
@@ -3486,6 +3867,25 @@
     "source_ref": "https://patents.google.com/"
    },
    "note": "本机 xhr 查询超时；只登记"
+  },
+  {
+   "id": "SRC-runoob",
+   "title": "菜鸟教程 runoob.com",
+   "content_type": "TUTORIAL",
+   "channel": "HTML_SITE",
+   "rights": "SITE_TOS",
+   "access": "SITE_TOS_METADATA_ONLY",
+   "granularity": "ARTICLE",
+   "source": "registry:v2",
+   "license": "SITE_TOS",
+   "lang": "und",
+   "enabled": true,
+   "local_body": false,
+   "status": "ACTIVE",
+   "mapping": {
+    "source_ref": "https://www.runoob.com/"
+   },
+   "note": "本机实测首页 200；首页教程入口索引，正文不下载、不入库"
   },
   {
    "id": "SRC-jdhao-blog",

@@ -221,6 +221,8 @@ SOURCE_REGISTRY = (
      "https://data.uspto.gov/"),
     ("google-patents", "Google Patents", "PATENT", "HTML_SITE", "UNKNOWN", "ARTICLE", "BLOCKED",
      "本机 xhr 查询超时；只登记", "https://patents.google.com/"),
+    ("runoob", "菜鸟教程 runoob.com", "TUTORIAL", "HTML_SITE", "SITE_TOS", "ARTICLE", "ACTIVE",
+     "本机实测首页 200；首页教程入口索引，正文不下载、不入库", "https://www.runoob.com/"),
     ("jdhao-blog", "jdhao.github.io 技术博客", "TUTORIAL", "HTML_SITE", "SITE_TOS", "ARTICLE", "REGISTER_ONLY",
      "用户点名的个人技术站样本；未纳入自动链路", "https://jdhao.github.io/"),
     ("paper-reading-skills", "用户榜单：论文阅读 Skill / 仓库", "CODE_REPO", "GIT_API", "UNKNOWN", "BOOK", "REGISTER_ONLY",
